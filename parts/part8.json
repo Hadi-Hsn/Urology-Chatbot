@@ -1,0 +1,218 @@
+[
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "complications",
+    "question": "What complications might develop after hydrocele surgery?",
+    "answer": "IMMEDIATE: infection (1-5%), hematoma (up to 5%), swelling (universal — scrotum may temporarily be larger than pre-op). SHORT-TERM: bruising (1-3 weeks, may extend to perineum/inner thigh), seroma (fluid collection). LONG-TERM: recurrence (1-2% with excisional hydrocelectomy, up to 5-9% with plication techniques per EAU), chronic pain (rare), testicular atrophy (<1%), wound healing issues. Source: AUA, EAU, Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "fever",
+    "question": "Is it normal to have a fever after hydrocele surgery?",
+    "answer": "NORMAL: slight temperature elevation (up to 100\u00b0F/37.8\u00b0C) in first 24-48 hours from surgical stress. WARNING: temperature above 100.4\u00b0F (38\u00b0C) \u2014 call your surgeon. URGENT: fever above 101.5\u00b0F (38.6\u00b0C) with chills or worsening pain \u2014 seek emergency care. Fever may indicate wound infection or systemic infection requiring antibiotics. Source: Cleveland Clinic, NHS, AUA."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "fever",
+    "question": "Should I be alarmed if I am having chills after hydrocele surgery?",
+    "answer": "Chills can be a sign of systemic infection and require prompt medical attention. If chills are accompanied by fever above 100.4\u00b0F, wound redness, or drainage, contact your surgeon immediately. If fever is above 101.5\u00b0F with shaking chills \u2014 go to the emergency room. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "pain",
+    "question": "Is having testicular or scrotal pain normal after hydrocele surgery?",
+    "answer": "Yes. NORMAL: moderate pain for 2-7 days (peak days 1-3), significant improvement by 1-2 weeks, mild residual discomfort up to 4-6 weeks. MANAGEMENT: acetaminophen 500-1000mg every 6-8 hours + ibuprofen 400-600mg every 6-8 hours with food, ice packs 20 min on/20 off for first 48-72 hours, scrotal elevation with supportive underwear. WARNING: severe pain that worsens after initial improvement, or pain with firmness/swelling (possible hematoma). Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "complications",
+    "question": "Is scrotal swelling normal after hydrocele surgery?",
+    "answer": "Yes. NORMAL: swelling peaks at 2-4 days post-op and gradually resolves over 4-8 weeks. Some mild swelling may persist up to 3 months. The scrotum may initially look larger than before surgery \u2014 this is temporary. TIPS: scrotal elevation with supportive underwear, ice packs first 48-72 hours. WARNING: rapidly increasing swelling with severe pain may indicate a hematoma (blood collection) \u2014 contact your surgeon promptly. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "complications",
+    "question": "Is bruising normal after hydrocele surgery?",
+    "answer": "Yes. Bruising lasting 1-3 weeks is normal. It can be extensive, spreading to the perineum, inner thighs, and even the lower penis. Color progression (purple \u2192 green \u2192 yellow) over days to weeks is the normal healing pattern. This looks alarming but is not dangerous. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "wound_care",
+    "question": "Is it normal to see yellow fluid from the scrotum after hydrocele surgery?",
+    "answer": "NORMAL: small amounts of clear-to-yellowish (serous) drainage from the incision for 2-5 days. This is normal wound healing fluid. CONCERNING: thick, cloudy, purulent (pus-like), or foul-smelling drainage at any time may indicate infection \u2014 contact your surgeon. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "wound_care",
+    "question": "Is it normal to see bloody fluid from the scrotum after hydrocele surgery?",
+    "answer": "NORMAL: light blood-tinged drainage for the first 24-48 hours. CONCERNING: increasing drainage after 48 hours, or persistent bloody drainage beyond 7 days. Heavy or pulsatile bleeding \u2014 apply gentle pressure and seek medical attention. Source: Mayo Clinic, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "wound_care",
+    "question": "What does an infected wound look like after hydrocele surgery?",
+    "answer": "Signs of wound infection: increasing redness/warmth spreading beyond 1 cm from incision edges, purulent (thick yellow/green) or foul-smelling discharge, fever above 100.4\u00b0F (38\u00b0C), increasing pain after initial improvement (pain should be getting better not worse), red streaking from wound toward groin (lymphangitis \u2014 seek immediate care). WHEN TO CALL: any of these signs warrant contacting your surgeon. Source: Mayo Clinic, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "wound_care",
+    "question": "How can I prevent wound infection after hydrocele surgery?",
+    "answer": "Keep incision clean and dry for 24-48 hours. After 48 hours, gently clean daily with mild soap and water, pat dry. Apply clean dressing as directed. Do not apply ointments/creams unless instructed. Avoid baths/pools/hot tubs until wound fully healed (2-4 weeks). Wear clean, supportive underwear. Wash hands before touching the area. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "pain",
+    "question": "How long will my pain last after hydrocele surgery?",
+    "answer": "Moderate pain typically lasts about 1 week. Mild discomfort may persist for several more weeks. Most patients transition from prescription pain medication to over-the-counter by day 3-5. Scrotal support and ice packs significantly help comfort. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "pain",
+    "question": "Is it fine to be constipated after hydrocele surgery?",
+    "answer": "Constipation is common from anesthesia and opioid pain medications. IMPORTANT: straining can increase scrotal swelling and pain. TREATMENT: docusate sodium (stool softener) 100mg twice daily, high-fiber diet (25-30g/day), drink 2-2.5 liters daily, walk regularly. MiraLAX if stool softeners insufficient. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "medications",
+    "question": "What medications should I take for pain after hydrocele surgery?",
+    "answer": "FIRST-LINE: acetaminophen 500-1000mg every 6-8 hours + ibuprofen 400-600mg every 6-8 hours with food (can alternate). SHORT-TERM: opioids if needed (2-3 days). AVOID: aspirin for 1-2 weeks (bleeding risk). Always take stool softeners with opioids. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "medications",
+    "question": "How long can I use ice packs after hydrocele surgery?",
+    "answer": "Use ice packs for the first 48-72 hours: 20 minutes on, 20 minutes off. Always wrap ice in a cloth or towel \u2014 never directly on skin. Ice reduces swelling and pain significantly. After 72 hours, ice is less beneficial but can still be used for comfort. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "medications",
+    "question": "When can I resume blood-thinning medications after hydrocele surgery?",
+    "answer": "Aspirin 81mg: typically 24-48 hours post-op. Warfarin/DOACs: 24-48 hours. Clopidogrel: 5-7 days. Always confirm with BOTH your surgeon and the prescribing physician. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "diet",
+    "question": "How much water should I drink after hydrocele surgery?",
+    "answer": "2-2.5 liters (8-10 glasses) daily. Extra hydration is especially important if taking opioid pain medications (to help prevent constipation). Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "diet",
+    "question": "Can I drink alcohol after hydrocele surgery?",
+    "answer": "Avoid alcohol for 48-72 hours post-op (anesthesia interaction). Do NOT drink alcohol while taking opioid pain medications (dangerous interaction). Moderate alcohol after 1-2 weeks when off prescription pain meds. Source: NHS, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "activity",
+    "question": "How soon can I resume regular activities after hydrocele surgery?",
+    "answer": "TIMELINE: First 24-48 hours: bed rest with scrotal elevation. Day 1+: walking. Weeks 1-2: light activities, no strenuous exertion. Weeks 4-6: no heavy lifting >10 lbs or strenuous exercise. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "activity",
+    "question": "When can I go back to working out after hydrocele surgery?",
+    "answer": "No strenuous exercise, heavy lifting (>10 lbs), or groin-straining activities for 4-6 weeks. Light walking is encouraged from day 1. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "activity",
+    "question": "When can I go back to work after hydrocele surgery?",
+    "answer": "Sedentary/desk work: 1-2 weeks. Physical/manual labor: 4-6 weeks. Source: NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after hydrocele surgery?",
+    "answer": "Abstain for 2-4 weeks to allow healing. Some sources recommend 2-3 weeks (Cleveland Clinic), others 4 weeks (Mayo Clinic). Follow your surgeon's specific guidance. Resume when comfortable. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from hydrocele surgery?",
+    "answer": "Most patients feel significantly better by 2-3 weeks. Full recovery: 4-6 weeks. Complete swelling resolution may take up to 8-12 weeks. Source: Cleveland Clinic, NHS, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "recovery",
+    "question": "When can I shower or bathe after hydrocele surgery?",
+    "answer": "Shower: 24-48 hours post-op (let water run over incision, don't scrub, pat dry). Avoid baths, pools, hot tubs: 2-4 weeks until wound is fully healed. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "recovery",
+    "question": "When will stitches be removed after hydrocele surgery?",
+    "answer": "Dissolvable sutures: dissolve on their own in 2-4 weeks. Non-absorbable sutures: removed at follow-up (7-14 days). Steri-Strips/tape: fall off in 7-10 days \u2014 don't peel them early. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "recovery",
+    "question": "What should I wear after hydrocele surgery?",
+    "answer": "Wear snug, supportive underwear (briefs, not boxers) or an athletic supporter (jockstrap) for 1-4 weeks. This provides scrotal support, reduces swelling, and improves comfort. Wear 24/7 initially, including while sleeping, for the first 1-2 weeks. Source: Cleveland Clinic, NHS, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "follow_up",
+    "question": "Do I need follow-up after hydrocele surgery?",
+    "answer": "Yes. First visit: 1-2 weeks (wound check, suture removal if needed). Second visit: 4-6 weeks (healing assessment). Contact surgeon sooner if concerning symptoms develop. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "follow_up",
+    "question": "Will the hydrocele come back after surgery?",
+    "answer": "Recurrence is uncommon: 1-2% with excisional hydrocelectomy (most common technique), 5-9% with plication techniques (Lord's plication). If recurrence occurs, repeat surgery can be performed. Source: Mayo Clinic, EAU."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "fertility",
+    "question": "Is my fertility affected by hydrocele surgery?",
+    "answer": "Fertility is rarely affected. The risk of damage to the vas deferens or epididymis is <1%. In some cases, a large hydrocele can impair fertility by raising scrotal temperature, so surgery may actually improve fertility. Source: AUA, UrologyHealth.org."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "complications",
+    "question": "What complications might develop after varicocele repair?",
+    "answer": "VARIES BY TECHNIQUE. MICROSURGICAL SUBINGUINAL (gold standard): hydrocele formation 0.4-1%, recurrence 0.4-2%, testicular artery injury <1%, infection 1-3%, hematoma 2-3%. INGUINAL (non-micro): hydrocele 3-7%, recurrence 5-15%, artery injury 1-5%. LAPAROSCOPIC: hydrocele 5-10%, recurrence 3-7%. RETROPERITONEAL: hydrocele 7-10%, recurrence 10-15%. Other: chronic pain (5-10%), testicular atrophy (<1% microsurgical). Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "pain",
+    "question": "How long will scrotal pain last after varicocele repair?",
+    "answer": "Significant pain: 3-7 days (mild to moderate). Mild discomfort: 1-2 weeks. Pain is typically less than hydrocele surgery. Microsurgical approach may have less pain than open inguinal. MANAGEMENT: acetaminophen + ibuprofen, ice packs first 48 hours, scrotal support. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "complications",
+    "question": "Is scrotal swelling normal after varicocele repair?",
+    "answer": "Yes, some swelling for 1-2 weeks. IMPORTANT: complete resolution of the pre-operative varicocele swelling (the \"bag of worms\" feeling) takes 3-6 months as the dilated veins thrombose, scar, and are reabsorbed. A firm or hard area above the testicle is normal \u2014 this represents the ligated veins. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "activity",
+    "question": "When can I resume normal activities after varicocele repair?",
+    "answer": "MICROSURGICAL: light activities 2-3 days, desk work 3-5 days, strenuous exercise 2-3 weeks, full recovery 2-3 weeks. OTHER APPROACHES: light activities 5-7 days, desk work 1 week, strenuous exercise 3-4 weeks, full recovery 3-4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after varicocele repair?",
+    "answer": "Microsurgical: 1-2 weeks. Other approaches: 2-3 weeks. Resume when comfortable. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "follow_up",
+    "question": "What follow-up is needed after varicocele repair?",
+    "answer": "WOUND CHECK: 1-2 weeks. FERTILITY patients: semen analysis at 3-4 months and 6 months post-op (spermatogenesis takes ~72-74 days). Ultrasound if recurrence suspected. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "fertility",
+    "question": "Will varicocele repair improve my fertility?",
+    "answer": "LIKELY YES: 60-80% of men show improvement in at least one semen parameter after varicocelectomy. Average improvements: sperm concentration increases by 9.7-12 million/mL, motility increases 9-11 percentage points. TIME: initial improvement at 3-4 months, maximum at 6-12 months (spermatogenesis cycle \u224872-74 days). Spontaneous pregnancy rates: 30-50% within 1-2 years. Microsurgical approach has the best fertility outcomes. Source: AUA Best Practice Statement on Varicocele, EAU."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from varicocele repair?",
+    "answer": "Microsurgical: 2-3 weeks. Open inguinal/laparoscopic: 3-4 weeks. Full varicocele resolution (vein reabsorption): 3-6 months. Source: AUA, Cleveland Clinic."
+  }
+]

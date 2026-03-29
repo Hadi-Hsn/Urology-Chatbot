@@ -1,0 +1,212 @@
+[
+  {
+    "procedure": "UroLift",
+    "category": "complications",
+    "question": "What complications might develop after the UroLift procedure?",
+    "answer": "Common: dysuria/burning (30-50% first 2 weeks), urgency/frequency (25-40% for 2-4 weeks), hematuria (blood in urine, 20-40% for 1-2 weeks), pelvic pain/discomfort (15-30% for 1-2 weeks). Uncommon: urinary tract infection (3-5%), urinary retention (2-5%), implant encrustation (<2%), need for retreatment (13-14% at 5 years). Rare: implant migration (<1%). Key advantage: retrograde ejaculation rate is near 0% (compared to 65-75% with TURP), and ED rates are very low (<1%). Source: AUA, Roehrborn et al. (L.I.F.T. study), Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "catheter",
+    "question": "Will I need a catheter after UroLift?",
+    "answer": "Most patients do NOT need a catheter after UroLift, which is one of its advantages. About 30-40% of patients may have a catheter placed briefly (overnight to a few days) if there is significant swelling or urinary retention after the procedure. If your doctor places a catheter, it is typically removed within 1-3 days. Source: AUA, Cleveland Clinic, NeoTract (manufacturer data)."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after UroLift?",
+    "answer": "Yes. NORMAL: pink to light red urine for 1-2 weeks is common. Blood may increase briefly with activity or bowel movements. WARNING: heavy bleeding, large clots, or blood making it difficult to urinate. URGENT: inability to urinate \u2014 seek emergency care. Drink plenty of fluids (2-3 liters/day) to keep urine dilute. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after UroLift?",
+    "answer": "Yes, burning (dysuria) affects 30-50% of patients and typically lasts 1-2 weeks. TIPS: drink extra water, avoid caffeine and alcohol, acetaminophen or ibuprofen can help. WARNING: if burning persists beyond 2-3 weeks or is accompanied by fever/cloudy urine, contact your doctor \u2014 this may indicate a UTI. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "pain",
+    "question": "Is it normal to urinate frequently after UroLift?",
+    "answer": "Yes, urgency and frequency are common for 2-4 weeks due to inflammation from the implants. This gradually improves. TIPS: avoid bladder irritants (caffeine, alcohol, spicy foods), pelvic floor exercises can help. Contact your doctor if symptoms worsen or don't improve after 4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "activity",
+    "question": "How soon can I resume regular activities after UroLift?",
+    "answer": "UroLift has one of the fastest recoveries of BPH procedures. Most patients return to normal activities within 2-4 days. Light activities same day or next day, no heavy lifting (>10 lbs) for 2 weeks, strenuous exercise after 2 weeks. Some patients return to work within 2-3 days. Source: AUA, Cleveland Clinic, NeoTract."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "activity",
+    "question": "When can I go back to work after UroLift?",
+    "answer": "Most patients can return to desk work within 2-3 days. Light physical work within 1 week. Heavy physical labor after 2 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after UroLift?",
+    "answer": "Most surgeons recommend waiting 1-2 weeks. The key advantage of UroLift is that it preserves sexual function. Retrograde ejaculation rate is near 0% (vs 65-75% with TURP). Erectile dysfunction risk is <1%. Ejaculatory function is preserved in essentially all patients. This makes UroLift particularly suitable for men who want to preserve sexual function. Source: AUA, Roehrborn et al. (L.I.F.T. study), Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "sexual_health",
+    "question": "Is it normal to see blood in ejaculate after UroLift?",
+    "answer": "Yes, blood in the semen (hematospermia) can occur for a few weeks after UroLift as part of normal healing. This is harmless and temporary, typically resolving within 2-4 weeks. If it persists beyond 6 weeks, consult your doctor. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "follow_up",
+    "question": "What happens if the UroLift implants need to be removed?",
+    "answer": "UroLift implants are designed to be permanent, but they can be removed if necessary. Removal involves cutting the suture thread and retrieving the urethral end-piece (tab) with a grasper during a cystoscopy. The capsular tab outside the prostate capsule remains in place. This makes UroLift reversible and does not prevent future BPH treatments. Source: AUA, Cleveland Clinic, NeoTract."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "follow_up",
+    "question": "Will the UroLift implants interfere with having an MRI?",
+    "answer": "UroLift implants are MR Conditional, meaning MRI is safe under specific conditions: magnetic field strength up to 3.0 Tesla, spatial gradient up to 4000 Gauss/cm, and specific absorption rate limits. In practice, this covers virtually all standard clinical MRI scanners. Inform the MRI technician that you have UroLift implants. Carry your implant card. Source: AUA, NeoTract (manufacturer guidelines)."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "follow_up",
+    "question": "Will the UroLift implants affect a digital rectal exam (DRE)?",
+    "answer": "No. UroLift implants are placed on the anterior (front) side of the prostate to hold open the urethra. A DRE examines the posterior (back) side of the prostate. The implants do not interfere with DRE accuracy for prostate cancer screening. Source: AUA, NeoTract."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "follow_up",
+    "question": "If UroLift doesn't work, can I still have other treatments like TURP or laser?",
+    "answer": "Yes. One advantage of UroLift is that it does not burn or remove prostate tissue, so all other BPH treatment options remain available if needed. You can undergo TURP, laser therapy (HoLEP, GreenLight), Rezum, or other procedures. About 13-14% of patients may need retreatment within 5 years. Source: AUA, Cleveland Clinic, Roehrborn et al."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from UroLift?",
+    "answer": "TIMELINE: Days 1-3: mild discomfort, urgency, some burning. Week 1-2: most irritative symptoms improve. Week 2-4: most patients feel back to normal. Most patients notice improvement in urinary flow within 2 weeks. Maximum benefit typically seen by 4-6 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "medications",
+    "question": "What medications should I take for pain after UroLift?",
+    "answer": "First-line: acetaminophen (Tylenol) 500-1000mg every 6-8 hours and/or ibuprofen (Advil) 400-600mg every 6-8 hours with food. Most patients do not need prescription pain medications. Your doctor may also prescribe an alpha-blocker (tamsulosin) or anticholinergic to help with urinary symptoms during recovery. Avoid aspirin for 1-2 weeks unless advised otherwise. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "complications",
+    "question": "What complications might develop after the Rezum procedure?",
+    "answer": "Common: dysuria (50-75% for 2-4 weeks), urgency/frequency (60-80% for 2-4 weeks), hematuria (30-50% for 1-3 weeks), urinary retention requiring catheter (most patients need catheter for 3-7 days). Uncommon: UTI (3-7%), gross hematuria requiring intervention (<2%), epididymitis (<1%). Rare: urethral injury (<1%). Ejaculatory preservation: 90-97% of patients maintain normal ejaculation. ED risk: very low (<1% new onset). Source: AUA, McVary et al. (first RCT), Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "catheter",
+    "question": "How long do I need to keep the Foley catheter after the Rezum procedure?",
+    "answer": "Most patients need a catheter for 3-7 days after Rezum. The steam treatment causes prostate swelling that peaks around days 3-5, temporarily blocking urine flow. Some patients may need the catheter for up to 2 weeks, particularly if the prostate is large (>80cc). Your doctor will arrange catheter removal based on your individual healing. You may have a voiding trial (catheter is removed and you attempt to urinate) to confirm you can void before going home without it. Source: AUA, Cleveland Clinic, BAUS."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "catheter",
+    "question": "What are the care instructions for my catheter after Rezum?",
+    "answer": "HYGIENE: clean insertion site daily with mild soap and water. BAGS: use a leg bag during the day (secure to thigh), switch to larger overnight bag before bed. Always keep bag below bladder level. HYDRATION: drink 2-3 liters of water daily. SECURING: tape or strap catheter to thigh to prevent pulling. ACTIVITY: gentle walking is fine, avoid strenuous activity. DO NOT: pull on catheter, try to remove it yourself, or clamp it. CONTACT DOCTOR: if catheter stops draining, persistent leaking, fever, severe pain. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "catheter",
+    "question": "What are the signs of a catheter infection after the Rezum procedure?",
+    "answer": "WARNING SIGNS: cloudy or foul-smelling urine, fever above 100.4\u00b0F (38\u00b0C), increasing pain around catheter, new lower abdominal pain, feeling generally unwell, thick purulent discharge around catheter. NORMAL: mild mucus around catheter, mild irritation at insertion site. URGENT: fever >101.5\u00b0F with chills, confusion \u2014 seek emergency care. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "catheter",
+    "question": "Is it normal to have urine leak around the Foley catheter after the Rezum procedure?",
+    "answer": "Yes. Bladder spasms commonly cause urine to leak around the catheter. This is not a catheter malfunction. Spasms are more common with Rezum because the swollen prostate can irritate the bladder. Medications (anticholinergics like oxybutynin) can help. CONCERN: if the bag is not filling at all AND you feel bladder fullness \u2014 the catheter may be blocked. Contact your doctor. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "emergency",
+    "question": "When should I visit the ER while having the Foley catheter after the Rezum procedure?",
+    "answer": "Go to the ER for: (1) catheter completely stops draining and bladder feels full/painful, (2) high fever >101.5\u00b0F (38.6\u00b0C) or fever with chills, (3) severe pain not controlled by medications, (4) significant bleeding with large clots blocking catheter, (5) catheter accidentally pulled out. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after Rezum?",
+    "answer": "Yes. Pink to red urine is common for 1-3 weeks. May be intermittent and increase slightly with activity. Drink plenty of water (2-3L/day). WARNING: persistent dark red urine, large clots, difficulty urinating. URGENT: inability to urinate \u2014 seek medical care immediately. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "sexual_health",
+    "question": "Is it normal to see blood in ejaculate after the Rezum procedure?",
+    "answer": "Yes, blood in semen (hematospermia) is normal during healing and may last several weeks to a couple of months. This is harmless and resolves as the prostate tissue heals. If it persists beyond 2-3 months, mention it at your follow-up. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "sexual_health",
+    "question": "Will Rezum affect my ejaculation?",
+    "answer": "One of Rezum's key advantages is ejaculatory preservation. Clinical studies show 90-97% of men maintain normal ejaculation after Rezum, compared to only 25-35% after TURP. Erectile function is also well-preserved with <1% new ED. This makes Rezum an excellent option for men who prioritize preserving sexual function. Source: AUA, McVary et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after Rezum?",
+    "answer": "Yes, dysuria (burning) is the most common symptom after Rezum, affecting 50-75% of patients. It typically lasts 2-4 weeks as the treated prostate tissue heals. TIPS: drink plenty of water, avoid caffeine/alcohol, use acetaminophen or ibuprofen. WARNING: if burning worsens after the first week or is accompanied by fever/cloudy urine, contact your doctor \u2014 possible UTI. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from Rezum?",
+    "answer": "TIMELINE: Week 1-2: catheter period, most discomfort. Week 2-4: after catheter removal, irritative symptoms gradually improve. Month 1-3: progressive improvement in urinary flow and symptoms. Month 3-6: maximum benefit usually achieved. Most patients notice significant improvement by 3 months. Benefits continue to improve up to 6 months. 5-year durability data shows 90%+ of patients avoid surgical retreatment. Source: AUA, McVary et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "activity",
+    "question": "When can I resume normal activities after Rezum?",
+    "answer": "While catheter is in place: gentle walking, no strenuous activity, no heavy lifting. After catheter removal: light activities within a few days. Desk work: 3-5 days after catheter removal. Strenuous exercise: 2-4 weeks after procedure. Sexual activity: 2-4 weeks. Most patients feel close to normal within 2-3 weeks after catheter removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "iTind",
+    "category": "complications",
+    "question": "What are the expected symptoms while the iTind device is in place?",
+    "answer": "While the iTind device is in place (5-7 days), expect: mild to moderate pelvic discomfort/pressure, increased urgency and frequency of urination, mild burning during urination, occasional light blood in urine, and difficulty sleeping due to discomfort. These symptoms are expected because the device is actively reshaping the prostate tissue. Pain medications (acetaminophen, ibuprofen, and sometimes a short opioid course) can help manage discomfort. Symptoms resolve significantly after device removal. Source: AUA, Porpiglia et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "iTind",
+    "category": "recovery",
+    "question": "How long should the iTind device remain in place?",
+    "answer": "The iTind device remains in place for 5-7 days. During this time, the nitinol (shape-memory alloy) struts expand to create incisions in the prostatic tissue at the bladder neck and lateral lobes, widening the urethral channel. The device does ALL its work during this period and is then completely removed, leaving no permanent implant behind. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "iTind",
+    "category": "recovery",
+    "question": "How is the iTind device removed?",
+    "answer": "Removal is performed in a clinical setting (office or outpatient), typically taking 5-10 minutes. A flexible cystoscope is used to visualize the device, which is then collapsed and withdrawn through the urethra. Light sedation or local anesthesia may be used. Most patients tolerate removal well with minimal discomfort. After removal, you may experience mild burning for a few days. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "iTind",
+    "category": "follow_up",
+    "question": "Can I undergo an MRI while having the iTind device in place?",
+    "answer": "No. The iTind device is made of nitinol (a nickel-titanium alloy). While nitinol is generally MR Conditional, you should NOT undergo MRI while the device is implanted (during the 5-7 day treatment period). After the device is removed, there are NO restrictions on MRI or any other imaging, as nothing remains in your body. Source: Medi-Tate (manufacturer guidelines)."
+  },
+  {
+    "procedure": "iTind",
+    "category": "follow_up",
+    "question": "How many iTind treatments do I need?",
+    "answer": "Typically only ONE treatment is needed. Clinical studies show sustained symptom improvement at 3 years. The reshaping of the prostatic tissue during the 5-7 day treatment period provides lasting relief. However, some patients may need retreatment if symptoms return, and all other BPH treatment options remain available since iTind leaves no permanent implant. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "iTind",
+    "category": "sexual_health",
+    "question": "Is it normal to see blood in ejaculate after iTind?",
+    "answer": "Yes, temporary hematospermia (blood in semen) can occur after iTind due to the urethral manipulation during device placement and the tissue remodeling. This should resolve within a few weeks after device removal. iTind is designed to preserve ejaculatory function \u2014 clinical data shows very low rates of retrograde ejaculation. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "iTind",
+    "category": "follow_up",
+    "question": "Can I still have other BPH treatments if iTind doesn't work?",
+    "answer": "Yes. One of iTind's advantages is that it leaves NO permanent implant in your body after removal. This means all other BPH treatments (TURP, laser therapy, UroLift, Rezum, etc.) remain fully available if further treatment is needed. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "iTind",
+    "category": "activity",
+    "question": "When can I resume normal activities after iTind?",
+    "answer": "WHILE DEVICE IS IN PLACE (5-7 days): rest recommended, light walking, no strenuous activity, no sexual activity, avoid heavy lifting. AFTER REMOVAL: light activities within 2-3 days, most patients return to work within 3-5 days, strenuous exercise after 1-2 weeks, sexual activity after 1-2 weeks. Full symptom improvement gradually develops over 4-12 weeks after removal. Source: AUA, Porpiglia et al."
+  }
+]

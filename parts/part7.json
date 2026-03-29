@@ -1,0 +1,242 @@
+[
+  {
+    "procedure": "ESWL",
+    "category": "complications",
+    "question": "What complications might develop after ESWL?",
+    "answer": "COMMON: hematuria (blood in urine, nearly universal for 1-3 days), bruising/skin redness at treatment site (common), flank pain as fragments pass (common, days to weeks). LESS COMMON: steinstrasse (stone fragment 'street' blocking ureter, 2-5%), UTI (2-4%), need for ureteral stent placement (5-10%), need for repeat ESWL or ureteroscopy (15-30% for stones >10mm). RARE: subcapsular renal hematoma (perirenal hematoma, <1% clinically significant but up to 4% on imaging), hypertension (long-term risk debated but generally not considered significant), kidney damage (very rare with modern machines). SUCCESS RATES: 70-90% for stones <10mm, 50-70% for 10-20mm, lower for >20mm or lower pole stones. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "fever",
+    "question": "At what temperature is a fever dangerous after ESWL?",
+    "answer": "Temperature above 100.4\u00b0F (38\u00b0C): call your doctor. Temperature above 101.5\u00b0F (38.6\u00b0C) or fever with chills: seek URGENT care. Fever after ESWL may indicate UTI or obstruction by stone fragments with secondary infection. This requires prompt antibiotic treatment. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "fever",
+    "question": "Should I be alarmed if I am having fever or chills after ESWL?",
+    "answer": "Yes. NORMAL: slight temperature elevation first 24 hours from procedure stress. WARNING: fever above 100.4\u00b0F \u2014 call doctor. URGENT: fever >101.5\u00b0F with chills, rigors, or feeling very unwell \u2014 emergency care needed (possible infected hydronephrosis if fragments block ureter). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it fine to have vomiting after ESWL?",
+    "answer": "Occasional nausea/vomiting in the first 24 hours is common from anesthesia/sedation. TIPS: small sips of clear fluids, anti-nausea medication. WARNING: persistent vomiting beyond 24 hours, especially with fever or severe pain \u2014 contact your doctor. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after ESWL?",
+    "answer": "Yes, blood in urine is nearly universal after ESWL and typically lasts 1-3 days. The shock waves cause minor kidney bruising. NORMAL: pink to light red urine for 1-3 days. TIPS: drink 2-3 liters of water daily. WARNING: heavy bleeding with clots lasting more than a few days. URGENT: inability to urinate due to clots \u2014 seek emergency care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "bleeding",
+    "question": "When is the blood in urine expected to resolve after ESWL?",
+    "answer": "Usually within 1-3 days, occasionally up to 1 week. If a stent was placed alongside ESWL, blood may persist until stent removal. Drink plenty of fluids to help clear it. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "bleeding",
+    "question": "What should I do if I see blood clots in urine after ESWL?",
+    "answer": "Small clots can occur. Increase fluid intake, avoid strenuous activity. CONCERNING: significant clots making it difficult to urinate. URGENT: inability to urinate \u2014 seek emergency care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "emergency",
+    "question": "What should I do if I cannot urinate after ESWL?",
+    "answer": "This is a MEDICAL EMERGENCY. Stone fragments may be blocking the ureter. Go to the ER immediately. You may need a ureteral stent or catheter placement. Do not wait. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it normal to have difficulty urinating after ESWL?",
+    "answer": "Mild difficulty can occur from swelling or passing fragments. If it persists, contact your doctor. URGENT: complete inability to urinate \u2014 ER immediately. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it normal to have a burning sensation when urinating after ESWL?",
+    "answer": "Mild burning can occur for 1-3 days, especially as gritty stone fragments pass. Drink plenty of water. WARNING: persistent burning beyond 3-5 days with cloudy/foul-smelling urine may indicate UTI. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it normal to urinate frequently after ESWL?",
+    "answer": "Yes, frequency can occur as fragments pass and irritate the urinary tract. If a stent was placed, frequency will persist until removal. Should improve within a few days to a week (without stent). Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it normal to have bladder spasms after ESWL?",
+    "answer": "Spasms can occur as stone fragments pass into the bladder. This is normal and temporary. Medications (anticholinergics, tamsulosin) can help. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is having flank and groin pain normal after ESWL?",
+    "answer": "Yes, very common. Flank pain occurs as stone fragments travel down the ureter (renal colic). This can be moderate to severe and come in waves. NORMAL: episodic pain lasting days to weeks as fragments pass. TIPS: ibuprofen is excellent for renal colic, tamsulosin helps fragment passage, use heating pad. WARNING: severe unrelenting pain with fever \u2014 seek urgent care (possible obstruction with infection). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "How long will my pain last after ESWL?",
+    "answer": "Flank/treatment site soreness: 1-3 days. Pain from passing stone fragments: days to several weeks depending on stone burden. Some fragments pass painlessly, others cause colicky episodes. After all fragments pass, pain resolves. If significant fragments remain at follow-up, additional treatment may be needed. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it fine to be constipated after ESWL? What should I do?",
+    "answer": "Constipation can occur from pain medications. Use stool softeners, increase fiber and fluids, walk regularly. Avoid straining. Contact doctor if no bowel movement in 3+ days. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "wound_care",
+    "question": "Is it normal to have redness and bruising over the treatment area after ESWL?",
+    "answer": "Yes. Skin redness and bruising (ecchymosis) at the shock wave entry site (usually the flank/back) is a common and expected side effect. It typically resolves within 5-10 days, similar to any bruise. The bruising reflects the shock wave path through the skin. No specific treatment needed \u2014 it heals on its own. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "medications",
+    "question": "What medications should I take for pain after ESWL?",
+    "answer": "FIRST-LINE: ibuprofen 400-600mg every 6-8 hours (excellent for renal colic) + acetaminophen. Opioids for short-term if needed. MEDICAL EXPULSIVE THERAPY: tamsulosin 0.4mg daily (helps relax ureter and aid fragment passage \u2014 AUA recommends for distal ureteral stones, may help after ESWL). Stool softener if using opioids. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "medications",
+    "question": "What should I do if pain persists even with medications after ESWL?",
+    "answer": "Contact your doctor. Persistent severe pain may indicate: steinstrasse (column of stone fragments blocking ureter), ureteral obstruction, or infection. You may need imaging and possibly a stent or ureteroscopy. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "medications",
+    "question": "When can I resume my blood-thinning medications after ESWL?",
+    "answer": "CRITICAL: blood thinners are usually stopped BEFORE ESWL (ESWL causes kidney bruising). Aspirin 81mg: typically resume 3-7 days post-ESWL. Warfarin/DOACs: 24-72 hours depending on bleeding and kidney hematoma risk. Clopidogrel: 5-7 days. ALWAYS follow your surgeon's specific instructions and coordinate with the doctor who prescribes the blood thinner. Some surgeons avoid ESWL entirely in patients on blood thinners. Source: AUA, EAU."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "diet",
+    "question": "How much water should I drink after ESWL?",
+    "answer": "Drink 2-3 liters (8-12 glasses) daily to help flush stone fragments. More is better in the first few weeks. Long-term: aim for enough to produce 2.5+ liters of urine daily to prevent new stones. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "diet",
+    "question": "Can I drink alcohol after ESWL?",
+    "answer": "Avoid alcohol for 48 hours post-procedure and while on pain medications. After that, moderate alcohol is generally acceptable if feeling well. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "activity",
+    "question": "How soon can I resume regular activities after ESWL?",
+    "answer": "Light activities: within 1-2 days. Most people feel well enough for desk work within 1-3 days. Strenuous exercise: avoid for 1-2 weeks. Driving: once off opioids (1-2 days). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "activity",
+    "question": "When can I go back to work after ESWL?",
+    "answer": "Most patients return to desk work within 1-3 days. Physical labor: 1-2 weeks. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after ESWL?",
+    "answer": "Once comfortable, typically 1-2 weeks. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "activity",
+    "question": "Are there any activity limitations after ESWL?",
+    "answer": "Avoid heavy lifting and strenuous activity for 1-2 weeks. Gentle walking is encouraged to help stone fragment passage. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from ESWL?",
+    "answer": "Most patients feel recovered within 1-2 weeks. However, stone fragments may continue passing for several weeks. Full stone clearance may take 4-12 weeks depending on stone size and burden. Follow-up imaging confirms clearance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "follow_up",
+    "question": "Do I need follow-up after ESWL?",
+    "answer": "Yes. Follow-up imaging (KUB X-ray, ultrasound, or CT) typically at 2-4 weeks and possibly again at 6-12 weeks to confirm all fragments have passed. Your doctor may check imaging sooner if you have persistent symptoms. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "follow_up",
+    "question": "Will there be any imaging after the ESWL procedure?",
+    "answer": "Yes. Imaging is essential to confirm stone clearance. KUB X-ray or ultrasound is usually done at 2-4 weeks. If fragments remain, additional imaging and possibly repeat ESWL or ureteroscopy may be needed. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "How long does it take to pass stones after ESWL?",
+    "answer": "Small fragments (<4mm) usually pass within days to 2 weeks. Larger fragments (4-6mm) may take 2-6 weeks. Fragments >6mm may not pass on their own. Drinking plenty of water and walking regularly help. Tamsulosin (medical expulsive therapy) may facilitate passage. Follow-up imaging confirms clearance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "Can stone fragments pass without causing pain after ESWL?",
+    "answer": "Yes. Small fragments (sand-like, <2mm) may pass painlessly. You may notice gritty particles in your urine. Larger fragments may cause colicky pain as they travel down the ureter. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "Should I save stone fragments after ESWL?",
+    "answer": "YES! Save any stone fragments you pass by straining your urine through a filter/strainer (your doctor should provide one). Bring fragments to your follow-up appointment. Stone analysis determines composition (calcium oxalate, uric acid, etc.) and guides prevention strategies to reduce recurrence. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "How effective is ESWL at treating kidney stones?",
+    "answer": "Success rates depend on stone size, location, and composition. <10mm: 70-90% stone-free (best results). 10-20mm: 50-70%. >20mm: generally NOT recommended (ureteroscopy or PCNL preferred). LOWER POLE stones: 30-60% (less effective due to gravity \u2014 fragments have difficulty clearing). HARD STONES (calcium oxalate monohydrate, cystine, brushite): lower success rates. BEST CANDIDATES: stones <15mm in upper/mid kidney or proximal ureter, soft stones (uric acid, calcium oxalate dihydrate), BMI <30. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "follow_up",
+    "question": "What if ESWL doesn't work?",
+    "answer": "If significant fragments remain after ESWL, options include: (1) repeat ESWL (up to 2-3 sessions total), (2) ureteroscopy with laser lithotripsy (higher success rate), (3) PCNL for large residual burden. Your doctor will recommend based on fragment size, location, and your symptoms. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "complications",
+    "question": "How serious is the radiation dose from X-ray during ESWL?",
+    "answer": "The radiation dose from fluoroscopy used during ESWL is low \u2014 typically equivalent to a few X-rays (1-5 mSv range). For context, a standard CT scan of the abdomen is about 10 mSv, and natural background radiation is ~3 mSv/year. The dose is considered safe for occasional procedures. If you need multiple ESWL sessions, discuss cumulative radiation with your doctor. Some centers use ultrasound guidance to reduce radiation. Source: AUA, Cleveland Clinic, ACR."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "complications",
+    "question": "What complications might develop after PCNL?",
+    "answer": "COMMON: hematuria (universal, 1-2 weeks), flank pain (from nephrostomy tube and surgery), fever (10-15%, requiring evaluation). LESS COMMON: bleeding requiring transfusion (5-10%), UTI/sepsis (2-5%), pleural injury (pneumothorax/hydrothorax 2-5%, especially for upper pole access), residual stone fragments requiring second-look procedure (10-20%). RARE: bowel injury (<1%), significant renal hemorrhage requiring embolization (0.5-1.5%), renal loss (<0.1%). PCNL is the gold standard for large kidney stones (>20mm), staghorn calculi, and complex lower pole stones. Stone-free rate: 75-90%. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "catheter",
+    "question": "What tubes will I have after PCNL?",
+    "answer": "You will likely have: (1) NEPHROSTOMY TUBE: drains urine from kidney directly through your back/flank \u2014 typically removed 1-5 days post-op after clamping trial. (2) FOLEY CATHETER: drains urine from bladder \u2014 typically removed 1-2 days. (3) URETERAL STENT (possibly): placed internally, removed at follow-up 1-2 weeks later. Some surgeons do 'tubeless PCNL' (no nephrostomy tube) for select patients. Care: keep tubes secure, clean insertion sites daily, keep drainage bags below kidney/bladder level, report fever, increased pain, or tube dislodgment. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from PCNL?",
+    "answer": "HOSPITAL: 1-3 days (occasionally longer). NEPHROSTOMY TUBE: removed 1-5 days (may be removed before discharge or at follow-up). STENT: removed 1-2 weeks at follow-up. RETURN TO DESK WORK: 1-2 weeks. STRENUOUS ACTIVITY: 4-6 weeks. FULL RECOVERY: 4-6 weeks. Flank incision site may be sore for 2-4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "activity",
+    "question": "When can I resume normal activities after PCNL?",
+    "answer": "Gentle walking: day 1. Desk work: 1-2 weeks. Light exercise: 2-3 weeks. Heavy lifting/strenuous exercise: 4-6 weeks. Sexual activity: 2-4 weeks. Driving: 1-2 weeks (off opioids). Swimming/baths: after tubes removed and incision healed (2-3 weeks). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "emergency",
+    "question": "When should I seek emergency care after PCNL?",
+    "answer": "GO TO ER FOR: (1) fever >101.5\u00b0F with chills (infection/sepsis), (2) heavy bleeding from nephrostomy site or in urine, (3) nephrostomy tube falls out in first 48 hours (tract may not yet be mature), (4) severe shortness of breath or chest pain (possible pneumothorax from upper pole access, or DVT/PE), (5) severe abdominal pain, (6) inability to urinate after catheter removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "follow_up",
+    "question": "What follow-up is needed after PCNL?",
+    "answer": "TUBES: nephrostomy tube removal 1-5 days, ureteral stent removal 1-2 weeks. IMAGING: CT or X-ray at 1-4 weeks to assess for residual fragments. If fragments remain, a 'second look' nephroscopy through the same tract may be done. STONE ANALYSIS: fragments are sent for analysis \u2014 critical for prevention planning. METABOLIC WORKUP: 24-hour urine collection at 6-8 weeks. Source: AUA Stone Guideline, Cleveland Clinic."
+  }
+]

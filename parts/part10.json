@@ -1,0 +1,248 @@
+[
+  {
+    "procedure": "Vasectomy",
+    "category": "complications",
+    "question": "What complications might develop after vasectomy?",
+    "answer": "COMMON: pain/discomfort (mild, 2-7 days), swelling/bruising (1-2 weeks). LESS COMMON: hematoma (1-6%, lower with no-scalpel 1-2%), infection (1-4%), sperm granuloma (symptomatic 2-3%), epididymitis (1-3%). LONG-TERM: post-vasectomy pain syndrome (PVPS \u2014 significant chronic pain needing treatment 1-2%, mild discomfort up to 5-15%). RARE: failed vasectomy/recanalization (0.03-1%). Source: AUA Vasectomy Guideline, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "fever",
+    "question": "At what temperature is a fever concerning after vasectomy?",
+    "answer": "Above 100.4\u00b0F (38\u00b0C): contact your doctor. Fever with redness, swelling, or warmth at incision may indicate infection. URGENT: fever >101\u00b0F with chills \u2014 seek prompt care. Source: AUA, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "pain",
+    "question": "Is scrotal pain and swelling normal after vasectomy?",
+    "answer": "Yes. NORMAL: mild to moderate pain for 2-7 days, swelling and bruising 1-2 weeks. Peak discomfort days 2-3. MANAGEMENT: ibuprofen 400-600mg every 6-8h (preferred), acetaminophen, ice packs 15-20 min on/off for 48-72 hours (frozen peas work well), snug supportive underwear, rest. WARNING: rapidly increasing swelling, severe pain, or growing hard lump (possible hematoma) \u2014 contact surgeon. Source: AUA Vasectomy Guideline, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "medications",
+    "question": "What pain medications should I take after vasectomy?",
+    "answer": "FIRST-LINE: ibuprofen 400-600mg every 6-8h with food (preferred \u2014 also reduces inflammation). Acetaminophen 500-1000mg as supplement. AVOID: aspirin for 48-72 hours. Opioids rarely needed. Source: AUA Vasectomy Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "medications",
+    "question": "How long can I use ice packs after vasectomy?",
+    "answer": "15-20 minutes on, 15-20 off, for the first 48-72 hours. Frozen peas make excellent conforming ice packs. Always wrap in cloth. After 72 hours, use as needed. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "activity",
+    "question": "How soon can I resume activities after vasectomy?",
+    "answer": "Rest and ice: first 24-48 hours. Light walking: immediately. Desk work: 1-3 days. Light physical activity: 3-5 days. Strenuous exercise/heavy lifting: 1-2 weeks. Swimming/baths: 5-7 days. Driving: 2-3 days when comfortable. Source: AUA, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after vasectomy?",
+    "answer": "Most doctors recommend waiting at least 7 days. CRITICAL: you are NOT sterile immediately. You MUST use contraception until semen analysis confirms zero sperm (azoospermia). This requires at least 20 ejaculations AND 8-16 weeks, then a lab semen analysis. Do NOT assume sterility without confirmed test. Source: AUA Vasectomy Guideline, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "sexual_health",
+    "question": "When am I considered sterile after vasectomy?",
+    "answer": "After semen analysis shows azoospermia (zero sperm). TIMING: at least 8-16 weeks AND 20+ ejaculations. AUA accepts a single azoospermic sample. Until confirmed, use birth control. About 1 in 2000 vasectomies fail due to late recanalization even after confirmed azoospermia (0.03-0.05%). Source: AUA Vasectomy Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "sexual_health",
+    "question": "Will vasectomy affect my sexual function?",
+    "answer": "NO. Vasectomy does NOT affect: testosterone (testes produce it normally), libido, erections, orgasm, or ejaculate appearance/volume (only 2-5% of semen is sperm \u2014 the rest from prostate/seminal vesicles is unaffected). The only change: semen no longer contains sperm. Source: AUA Vasectomy Guideline, Mayo Clinic, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "follow_up",
+    "question": "Can a vasectomy be reversed?",
+    "answer": "Yes, but success declines with time. PATENCY/PREGNANCY RATES by interval: <3 years: 97%/76%. 3-8 years: 88%/53%. 9-14 years: 79%/44%. >15 years: 71%/30%. Reversal is microsurgical (2-4 hours). IMPORTANT: vasectomy should be considered PERMANENT. Reversal is expensive, rarely covered by insurance, and not guaranteed. Source: AUA, Belker et al., Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from vasectomy?",
+    "answer": "Most men feel normal within 1-2 weeks. Pain/swelling peak at 2-3 days and gradually resolve. Full wound healing: 1-2 weeks. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "wound_care",
+    "question": "How do I care for the incision after vasectomy?",
+    "answer": "Keep clean and dry 48 hours. After 48h: gentle shower, pat dry. Avoid baths/hot tubs/swimming 5-7 days. Snug supportive underwear 48-72h+. Small gauze inside underwear for minor drainage. No-scalpel technique: puncture heals without stitches. Source: Cleveland Clinic, NHS, Mayo Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "follow_up",
+    "question": "What follow-up is needed after vasectomy?",
+    "answer": "Most important: semen analysis at 8-16 weeks (or after 20+ ejaculations) to confirm sterility. Some providers recheck at 6 months. CRITICAL: do not skip this \u2014 unconfirmed vasectomy may fail. Source: AUA Vasectomy Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "complications",
+    "question": "What complications might develop after adult circumcision?",
+    "answer": "COMMON: bleeding (1-5%, most common), infection (1-4%), swelling (universal, peaks 48-72h). LESS COMMON: meatal stenosis (2-3%), wound dehiscence (1-3%), hematoma (1-2%), poor cosmetic result (1-5%). RARE: glans injury (<1%). Source: AUA, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "pain",
+    "question": "How long will pain last after adult circumcision?",
+    "answer": "DAYS 1-7: most significant, especially first 3 days. WEEKS 1-2: moderate discomfort, nocturnal erections can cause significant pain (try emptying bladder before bed). WEEKS 2-4: mild residual sensitivity as glans adjusts. MEDICATION: acetaminophen/ibuprofen first-line. Avoid aspirin 48-72 hours. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "complications",
+    "question": "Is swelling normal after circumcision?",
+    "answer": "Yes. Swelling peaks at 48-72 hours. The glans may appear swollen, shiny, and reddish-purple initially \u2014 this is normal. Resolves over 2-4 weeks, some up to 6 weeks. A swollen band behind the glans is common and resolves. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after circumcision?",
+    "answer": "A small amount of blood at the tip/on toilet paper is possible for the first 24-48 hours from the surgical site. This should be brief and minor. Persistent blood IN the urine stream is NOT typical and should be evaluated. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "pain",
+    "question": "Is it normal to have difficulty urinating after circumcision?",
+    "answer": "Mild difficulty from swelling around the meatus is temporary and resolves as swelling decreases. TIP: urinate in a warm shower. WARNING: persistent difficulty, very thin stream, or inability to urinate \u2014 contact your surgeon (possible meatal stenosis). Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "pain",
+    "question": "Would an erection affect the sutures after circumcision?",
+    "answer": "Erections can cause discomfort and pulling but typically do NOT break sutures. They are designed to withstand natural stretch. TIPS: empty bladder before bed, wear snug underwear. Avoid sexual stimulation for 2 weeks. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "medications",
+    "question": "What medications can I take for pain after circumcision?",
+    "answer": "RECOMMENDED: acetaminophen 500-1000mg every 6-8h and/or ibuprofen 400-600mg every 6-8h with food. AVOID aspirin 48-72 hours. Opioids rarely needed. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "wound_care",
+    "question": "How do I care for the wound after circumcision?",
+    "answer": "Dressing removed 24-48 hours. Apply petroleum jelly (Vaseline) on glans and suture line to prevent sticking to underwear. Gentle warm water cleaning in shower after 24-48h, no soap directly on wound, pat dry gently. No baths/pools/hot tubs 2-3 weeks. Loose clothing. Source: Mayo Clinic, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "activity",
+    "question": "When can I resume activities after circumcision?",
+    "answer": "Desk work: 2-3 days. Light physical work: 1-2 weeks. Heavy exercise/lifting: 4-6 weeks. Sexual activity: 4-6 weeks (must wait until fully healed). Cycling: 4-6 weeks. Swimming/baths: 2-3 weeks. Source: NHS, Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "recovery",
+    "question": "When will stitches dissolve after circumcision?",
+    "answer": "Absorbable sutures dissolve in 2-4 weeks. They may fall off as small hard knots \u2014 normal. Non-absorbable removed at 7-14 days follow-up. Contact surgeon if sutures persist beyond 4 weeks. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from circumcision?",
+    "answer": "Cosmetic healing: 2-3 weeks. Full functional recovery: 4-6 weeks. Scar maturation continues 6-12 months (fades from red/pink to lighter). Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "recovery",
+    "question": "What should I wear after circumcision?",
+    "answer": "Loose-fitting underwear or clothing to reduce friction. Apply petroleum jelly to prevent glans sticking to fabric. Some prefer snug briefs for support \u2014 either works. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "sexual_health",
+    "question": "Will circumcision affect my sexual sensitivity?",
+    "answer": "Large studies (including RCTs) show NO significant adverse effect on sexual pleasure or function. Some men report mildly decreased glans sensitivity over time as glans keratinizes. Men circumcised for phimosis often report improved satisfaction. Consensus: no significant negative impact. Source: AUA, Cleveland Clinic, Tian et al. 2013 meta-analysis."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "fertility",
+    "question": "Is my fertility affected by circumcision?",
+    "answer": "No. Circumcision has no effect on fertility, sperm production, or reproductive function. Source: AUA."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "follow_up",
+    "question": "Will phimosis or balanitis come back after circumcision?",
+    "answer": "PHIMOSIS: cannot recur after complete circumcision (foreskin is removed). BALANITIS: risk reduced ~68% but not impossible from non-foreskin causes (contact dermatitis, yeast). Easily treatable. Source: AUA, Morris et al."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "follow_up",
+    "question": "Do I need follow-up after circumcision?",
+    "answer": "Follow-up at 1-2 weeks to check healing and remove stitches if non-absorbable. Contact doctor sooner for signs of infection, excessive bleeding, or wound opening. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "complications",
+    "question": "What complications might develop after penile prosthesis surgery?",
+    "answer": "INFECTION: without antibiotic coating 3-5%, WITH coating 0.7-1.6% primary (significant improvement). Revision: 5-10% without, 2-3% with. MECHANICAL FAILURE (inflatable): 5-10% at 5 years, 15-25% at 10 years, 30-40% at 15 years. Malleable: >95% at 10 years. HEMATOMA: 2-5%. OTHER: erosion (<2%), perceived penile shortening (15-30% concern). Source: AUA, Cleveland Clinic, Wilson et al."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "pain",
+    "question": "How long will pain last after penile prosthesis surgery?",
+    "answer": "SIGNIFICANT: first 1-2 weeks (opioids needed 3-5 days). MODERATE: weeks 2-4. MILD: 4-6 weeks. CRITICAL WARNING: worsening pain after initial improvement may indicate INFECTION \u2014 contact surgeon immediately. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "complications",
+    "question": "Is swelling of the penis and scrotum normal after penile prosthesis surgery?",
+    "answer": "Yes. Swelling is common and gradually subsides over 2-4 weeks. Ice packs 15-20 min on/off (wrapped) first 48-72 hours. Supportive underwear. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "wound_care",
+    "question": "What does an infected wound look like after penile prosthesis surgery?",
+    "answer": "Increasing redness and swelling, warm/hot skin, purulent (thick yellow/green) or foul-smelling discharge, fever >100.4\u00b0F, severe worsening pain. Prosthesis infection is serious and often requires device removal. Any of these signs \u2014 contact surgeon URGENTLY. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "wound_care",
+    "question": "How can I prevent wound infection after penile prosthesis surgery?",
+    "answer": "Keep site clean and dry. Shower after 48 hours gently, pat dry. Avoid baths/pools/hot tubs 4-6 weeks. Complete all prescribed antibiotics. Avoid heavy activity 4-6 weeks. Supportive underwear. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "activity",
+    "question": "When can I resume activities after penile prosthesis surgery?",
+    "answer": "Light walking: immediately. Desk work: 1-2 weeks. Driving: 1-2 weeks (off opioids). Heavy lifting/strenuous exercise: 4-6 weeks. Cycling: 6-8 weeks. Sexual activity: 6-8 weeks (after surgeon clearance and device training). Source: AUA, Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "recovery",
+    "question": "When will the prosthesis be activated and tested?",
+    "answer": "Typically 4-6 weeks post-op. Some surgeons begin gentle cycling at 2-4 weeks. At activation, your surgeon teaches inflation/deflation. Full proficiency takes several weeks of practice. Daily cycling before attempting intercourse is recommended. Source: AUA, Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after penile prosthesis surgery?",
+    "answer": "Typically 6-8 weeks. Requirements: pain resolved, wound healed, comfortable with device, surgeon clearance. Satisfaction rates: 85-95% patient, 85-90% partner \u2014 highest of any ED treatment. Source: AUA, Cleveland Clinic, Wilson et al."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "fertility",
+    "question": "Will penile prosthesis affect my fertility?",
+    "answer": "No. The prosthesis does NOT affect sperm production, ejaculation pathways, or fertility. Cylinders go in the corpora cavernosa and don't interfere with the urethra or reproductive tract. (Many patients have had prior prostatectomy affecting fertility independently.) Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "follow_up",
+    "question": "Could the prosthesis get infected later?",
+    "answer": "Yes, lifelong low risk. Late infection via hematogenous seeding (bacteria from another site, <1%/year). Common organisms: Staph epidermidis, S. aureus, gram-negatives. Some surgeons recommend prophylactic antibiotics before dental/invasive procedures. If late infection occurs, typically requires explantation. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "follow_up",
+    "question": "Could the prosthesis malfunction?",
+    "answer": "Yes. Inflatable (AMS 700, Coloplast Titan): 5-10% at 5 years, 15-25% at 10 years, 30-40% at 15 years. Common issues: fluid leak, pump failure, tubing kink. Malleable: >95% at 10 years (simpler design). Malfunction requires revision surgery. Source: AUA, Cleveland Clinic, Wilson et al."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from penile prosthesis surgery?",
+    "answer": "Physical recovery: 6-8 weeks. Device activation: 4-6 weeks. Sexual activity: 6-8 weeks. Full comfort and proficiency: 2-3 months. Follow-up: first appointment within 1 week, then per surgeon schedule. Source: AUA, Cleveland Clinic."
+  }
+]

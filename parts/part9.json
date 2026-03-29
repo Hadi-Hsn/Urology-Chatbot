@@ -1,0 +1,122 @@
+[
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "complications",
+    "question": "What complications might develop after testicular biopsy?",
+    "answer": "Testicular biopsy is a minor procedure. COMMON: mild pain (2-5 days), mild swelling (2-5 days), minor bruising (5-10 days). UNCOMMON: infection (1-3%), hematoma (<2%), testicular damage (very rare with proper technique). There is minimal risk to fertility or hormone production. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "pain",
+    "question": "How long will pain last after testicular biopsy?",
+    "answer": "Mild pain for 2-5 days, managed with acetaminophen/ibuprofen. Most men need only OTC pain relief. Ice packs (20 min on/off) for the first 24 hours help. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "activity",
+    "question": "When can I resume activities after testicular biopsy?",
+    "answer": "Desk work: 2-3 days. Physical labor: 1-2 weeks. Strenuous exercise: 1-2 weeks. Sexual activity: 1-2 weeks. Supportive underwear for 3-7 days. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from testicular biopsy?",
+    "answer": "Full recovery: 1-2 weeks. Sutures dissolve in 1-3 weeks. Shower safe after 24 hours, baths after 5-7 days. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "follow_up",
+    "question": "When will I get biopsy results?",
+    "answer": "Results typically take 3-7 business days. Complex analyses (such as for micro-TESE or rare conditions) may take 1-3 weeks. Your doctor will schedule a follow-up to discuss results. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "complications",
+    "question": "What complications might develop after orchiectomy?",
+    "answer": "IMMEDIATE: bleeding/hematoma (2-5%), infection (2-3%), wound dehiscence (<2%). SHORT-TERM: significant bruising (2-4 weeks, may spread extensively), seroma. For RADICAL (inguinal) approach: ilioinguinal nerve injury causing numbness/pain in groin/inner thigh (5-25%). LONG-TERM: chronic pain at incision site (5-10%), phantom testicular pain (rare), hormonal changes (see separate entry). Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "pain",
+    "question": "How long will pain last after orchiectomy?",
+    "answer": "Moderate pain for 3-7 days (may need opioids for 3-5 days). Significant improvement by 1-2 weeks. Mild discomfort up to 4-6 weeks. INGUINAL (radical) approach: incision in groin may cause pulling/discomfort for 4-6 weeks. SCROTAL (simple): typically less painful. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "complications",
+    "question": "Is swelling and bruising normal after orchiectomy?",
+    "answer": "Yes. Swelling: moderate to significant for 2-6 weeks. Bruising: 2-4 weeks, may spread to scrotum, inner thighs, and perineum. This can look alarming but is normal. Scrotal elevation with supportive underwear and ice packs (first 48-72 hours) help. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "activity",
+    "question": "When can I resume normal activities after orchiectomy?",
+    "answer": "Bed rest with scrotal elevation: first 24-48 hours. Walking: day 1-2. Desk work: 1-2 weeks. No lifting >10 lbs: 4-6 weeks. Physical labor: 4-6 weeks. Sexual activity: 3-4 weeks. Strenuous exercise: 4-6 weeks. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from orchiectomy?",
+    "answer": "Physical recovery from surgery: 4-6 weeks. If followed by chemotherapy or radiation for cancer, overall recovery is longer. Sutures: absorbable dissolve 2-6 weeks; non-absorbable staples removed 7-14 days. Shower: 24-48 hours. Baths: 2-4 weeks. Supportive underwear: 2-4 weeks (24/7 first 1-2 weeks, including sleeping). Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "follow_up",
+    "question": "What follow-up is needed after orchiectomy?",
+    "answer": "WOUND: 1-2 weeks (wound check, staple/suture removal). FOR CANCER: tumor markers (AFP, beta-hCG, LDH) at 4-6 weeks, CT scan per staging guidelines, long-term surveillance schedule (every 3-6 months for years 1-2, then less frequently). Pathology results discussed at first follow-up. Source: AUA, EAU, NCCN."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "hormonal",
+    "question": "Will removing one testicle affect my testosterone and hormones?",
+    "answer": "UNILATERAL ORCHIECTOMY: the remaining testicle usually compensates and produces enough testosterone. 85-95% of men maintain normal testosterone levels. 5-15% may develop low testosterone (hypogonadism), especially if the remaining testicle has pre-existing issues. CHECK: testosterone blood test at 3-6 months post-op, then annually. SYMPTOMS OF LOW TESTOSTERONE: fatigue, decreased libido, erectile dysfunction, mood changes, hot flashes, loss of muscle mass. If low, testosterone replacement therapy (TRT) can be prescribed. BILATERAL ORCHIECTOMY: causes surgical castration — testosterone drops to very low levels within 24 hours. TRT is REQUIRED (unless the purpose was androgen deprivation for prostate cancer). TRT options: injections (testosterone cypionate/enanthate every 1-2 weeks), topical gel, patch, or pellets. This is lifelong therapy. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "sexual_health",
+    "question": "Will orchiectomy affect my sexual function?",
+    "answer": "UNILATERAL: 85-90% maintain normal erectile function, libido, and orgasm. BILATERAL WITHOUT TRT: significant erectile dysfunction, markedly decreased libido, inability to ejaculate in most cases. BILATERAL WITH ADEQUATE TRT: most maintain satisfactory sexual function (erections, libido, orgasm). Ejaculate volume may be reduced. A testicular prosthesis (silicone implant) can be placed for cosmetic appearance if desired. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "fertility",
+    "question": "Will orchiectomy affect my fertility?",
+    "answer": "UNILATERAL: the remaining testicle can produce sperm. HOWEVER, in testicular cancer patients, the other testicle often has impaired spermatogenesis — 50-60% have abnormal semen parameters even before orchiectomy. STRONG RECOMMENDATION: bank sperm BEFORE orchiectomy if you desire future children. Post-op semen analysis at 6-12 months for men wanting fertility. BILATERAL: permanent infertility (azoospermia). Sperm banking MUST be done before surgery if fertility is desired. Source: AUA, EAU, NCCN."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "complications",
+    "question": "What complications might develop after orchiopexy?",
+    "answer": "TESTICULAR ATROPHY (most significant risk): primary orchiopexy 2-5%, re-do surgery up to 10-15%, Fowler-Stephens single-stage 10-20%, two-stage 5-10%. TESTICULAR RE-ASCENT/RETRACTION: 2-5%. INFECTION: 1-3%. HEMATOMA: 2-3%. WOUND DEHISCENCE: <2%. LONG-TERM: even after successful orchiopexy, malignancy risk is 2-3x higher than general population (though orchiopexy before age 1-2 reduces risk significantly). Regular testicular self-exams are important. Source: AUA, EAU."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "pain",
+    "question": "How long will pain last after orchiopexy?",
+    "answer": "Mild to moderate pain for 3-7 days. Significant improvement by 1 week. Mild discomfort up to 4 weeks, especially at inguinal incision site. Children and adults: acetaminophen and ibuprofen are first-line. Opioids rarely needed beyond 1-2 days. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "activity",
+    "question": "When can I resume activities after orchiopexy?",
+    "answer": "CHILDREN: no rough play, bicycle riding, or straddle toys for 2-4 weeks. School: 3-7 days. Running/sports: 3-4 weeks. Bathing: sponge baths for 48 hours, then gentle tub baths okay. ADULTS: desk work 3-7 days, physical labor 4-6 weeks, strenuous exercise 4-6 weeks, sexual activity 3-4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "recovery",
+    "question": "How long until full recovery from orchiopexy?",
+    "answer": "Most children return to normal activities within 2-3 weeks, full recovery by 4-6 weeks. Adults similar. Incision healing: 2-4 weeks. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "follow_up",
+    "question": "What follow-up is needed after orchiopexy?",
+    "answer": "1-2 weeks: wound check. 6 weeks: testicular position and size assessment. 6 months: ultrasound to assess testicular viability and position. ANNUALLY through puberty and beyond: testicular exam (malignancy risk remains 2-3x even after successful orchiopexy). Teach testicular self-examination from puberty onward. Source: AUA, EAU."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "fertility",
+    "question": "Will orchiopexy affect fertility?",
+    "answer": "UNILATERAL undescended testis: ~80-90% normal paternity rates if orchiopexy is performed. BILATERAL: fertility is reduced (30-65% paternity rates), with timing of surgery being critical — orchiopexy by age 1-2 gives the best outcomes. Orchiopexy aims to PRESERVE fertility by moving the testicle to the cooler scrotal environment. Delay in treatment is associated with decreased spermatogenic potential. Source: AUA, EAU."
+  }
+]

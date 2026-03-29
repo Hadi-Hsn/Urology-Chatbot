@@ -1,0 +1,140 @@
+[
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "complications",
+    "question": "What complications might develop after a simple prostatectomy?",
+    "answer": "IMMEDIATE: bleeding requiring transfusion (5-15%), UTI (5-10%), wound infection (2-5% open, <2% robotic), DVT/PE (<2%), ileus. SHORT-TERM: catheter discomfort, bladder spasms, urgency/frequency (4-8 weeks). LONG-TERM: retrograde ejaculation (65-80%), urethral stricture/bladder neck contracture (2-5%), stress incontinence (1-3% persistent, 10-20% temporary), ED (5-10%), reoperation (1-3% at 10 years). Simple prostatectomy is typically reserved for prostates >80-100mL. Source: AUA, EAU, Campbell-Walsh Urology."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "catheter",
+    "question": "How long do I need to keep the catheter after simple prostatectomy?",
+    "answer": "The Foley catheter typically remains for 5-7 days (robotic) to 7-10 days (open). Some patients may need up to 14 days. You may also have a suprapubic catheter (tube through lower abdomen into bladder) as backup; it is removed after confirming you can urinate through the urethra. A voiding trial is done before removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "catheter",
+    "question": "What are the instructions for caring for my Foley catheter after simple prostatectomy?",
+    "answer": "HYGIENE: clean catheter site daily with mild soap and water. BAGS: leg bag during the day, larger overnight bag at night. Keep bags below bladder level. Empty when half full. HYDRATION: 2-3 liters daily. SECURING: tape/strap to thigh. SUPRAPUBIC CATHETER (if present): keep surrounding skin clean and dry, clean site daily, report redness/discharge. AVOID: strenuous activity, pulling catheter. CONTACT DOCTOR: if catheter not draining, fever, significant bleeding, or pain. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "catheter",
+    "question": "What are the signs of a catheter infection after simple prostatectomy?",
+    "answer": "SIGNS: cloudy/foul-smelling urine, fever >100.4\u00b0F (38\u00b0C), pain at catheter site, new lower abdominal/flank pain, feeling unwell, thick discharge. NORMAL: mild irritation, trace mucus. URGENT: high fever >101.5\u00b0F with chills or confusion \u2014 seek emergency care (possible urosepsis). Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "catheter",
+    "question": "Is it normal to have urine leak around the Foley catheter after simple prostatectomy?",
+    "answer": "Yes. Bladder spasms cause urine to leak around the catheter. This is common and not a catheter failure. Anticholinergic medication can help. CONCERN: if the bag stops filling entirely while your bladder feels full \u2014 catheter may be blocked. Contact your doctor. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "emergency",
+    "question": "When should I visit the ER while having a catheter after simple prostatectomy?",
+    "answer": "Go to ER for: (1) catheter stops draining and bladder is painful, (2) fever >101.5\u00b0F with chills, (3) severe uncontrolled pain, (4) heavy bleeding with large clots, (5) wound opening or expanding redness/warmth, (6) shortness of breath/chest pain/leg swelling (possible DVT/PE). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after simple prostatectomy?",
+    "answer": "Yes. Pink to red urine for 2-4 weeks is common. May temporarily worsen around weeks 2-3 as healing scab detaches. Drink 2-3L fluid daily. WARNING: heavy or worsening bleeding, large clots. URGENT: inability to urinate \u2014 ER immediately. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "pain",
+    "question": "How long will my pain last after simple prostatectomy?",
+    "answer": "OPEN: incisional pain moderate 1-2 weeks, improving by 2 weeks, mild 4-6 weeks. ROBOTIC: less pain, moderate 3-7 days, mild 2-3 weeks. Urinary discomfort (burning, spasms) 2-4 weeks. Typically need opioids 3-5 days (open) or 1-3 days (robotic), then transition to acetaminophen/ibuprofen. WARNING: worsening pain may indicate complication. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "activity",
+    "question": "When can I resume normal activities after simple prostatectomy?",
+    "answer": "OPEN: bed rest first 24-48h, gentle walking day 1-2, no lifting >10 lbs for 6-8 weeks, desk work 3-4 weeks, physical labor 6-8 weeks, driving 2-4 weeks. ROBOTIC: gentle walking day 1, no lifting >10 lbs for 4-6 weeks, desk work 1-2 weeks, physical labor 4-6 weeks, driving 1-2 weeks. Sexual activity: 4-6 weeks (both). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "sexual_health",
+    "question": "Will simple prostatectomy affect my sexual function?",
+    "answer": "Retrograde ejaculation: 65-80% (similar to TURP). ED: 5-10% new onset. If fertility is desired, discuss sperm banking before surgery. Alternative BPH treatments (UroLift, Rezum) better preserve ejaculation. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from simple prostatectomy?",
+    "answer": "OPEN: hospital 2-4 days, catheter 7-10 days, major activities restricted 6-8 weeks, full recovery 8-12 weeks. ROBOTIC: hospital 1-2 days, catheter 5-7 days, activities restricted 4-6 weeks, full recovery 6-8 weeks. Urinary symptoms improve over 3-6 months. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "wound_care",
+    "question": "How do I care for my incision after simple prostatectomy?",
+    "answer": "OPEN (lower abdominal incision): keep clean and dry, shower 48h post-op (let water run over, pat dry), no scrubbing, no ointments unless directed. Steri-strips fall off 7-14 days. ROBOTIC (small port incisions): same care, typically heal faster. Watch for infection signs: redness, warmth, drainage, opening. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "complications",
+    "question": "What complications might develop after radical prostatectomy?",
+    "answer": "IMMEDIATE: bleeding requiring transfusion (1-5% robotic, 5-15% open), UTI (3-5%), wound infection (1-3%), DVT/PE (1-3%), lymphocele (2-10%), ileus (5-15%). SHORT-TERM: urinary incontinence (very common initially), catheter issues, anastomotic leak (1-5%). LONG-TERM: urinary incontinence (persistent mild 5-20%, moderate-severe 2-5% at 12 months), erectile dysfunction (30-70% depending on nerve-sparing, age, pre-op function), bladder neck contracture (2-5%), urethral stricture (1-3%), inguinal hernia (5-15%). Rates vary with surgeon experience and technique. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "catheter",
+    "question": "How long will I have a catheter after radical prostatectomy?",
+    "answer": "Typically 7-14 days. The catheter allows healing of the anastomosis (connection between bladder and urethra). Removal is at a scheduled office visit. You may have a cystogram (X-ray with dye) to confirm healing before removal. Some surgeons remove at 7-10 days without imaging; others prefer imaging at 10-14 days. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "pain",
+    "question": "Is urinary incontinence normal after radical prostatectomy?",
+    "answer": "Yes, incontinence is very common and a major quality-of-life concern. NORMAL TIMELINE: immediately after catheter removal \u2014 almost all men have some incontinence. Weeks 1-4: 3-5 pads/day. Months 1-3: gradual improvement, 1-3 pads. Months 3-6: significant improvement, 0-1 pads. Month 6-12: most achieve good continence (0-1 safety pad). By 12 months: 80-95% acceptable continence. KEY: Kegel exercises are CRITICAL \u2014 start before surgery if possible, resume 2-4 weeks after catheter removal. 5-20% may have persistent mild stress incontinence. 2-5% may need sling or artificial sphincter. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "sexual_health",
+    "question": "Will radical prostatectomy affect my erections?",
+    "answer": "ED is the most common long-term side effect. RATES: bilateral nerve-sparing: 30-50% ED; unilateral: 50-70%; non-nerve-sparing: 70-90%+. Age matters (<60: better; >70: worse). RECOVERY: erections may start returning 3-18 months, maximum at 18-24 months (some improvement up to 36-48 months). PENILE REHABILITATION: your surgeon may recommend early PDE5 inhibitors (sildenafil/tadalafil), vacuum devices, or injection therapy to promote blood flow. Orgasm is still possible without erections, though you will have dry orgasms. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "sexual_health",
+    "question": "Will I still ejaculate after radical prostatectomy?",
+    "answer": "No. After radical prostatectomy you will not produce ejaculate because the prostate and seminal vesicles (which produce 90%+ of semen) are removed. You will have dry orgasms \u2014 orgasm sensation without fluid. This is permanent. You may still feel orgasm pleasure, though it may feel different initially. Some men report small amounts of pre-ejaculatory fluid. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "fertility",
+    "question": "Will radical prostatectomy affect my fertility?",
+    "answer": "Yes, radical prostatectomy causes permanent infertility because the prostate and seminal vesicles are removed and the vas deferens are cut. There is no ejaculate. If you wish to have biological children, you MUST bank sperm BEFORE surgery. After surgery, sperm retrieval (micro-TESE) is possible but requires a separate procedure and IVF/ICSI. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from radical prostatectomy?",
+    "answer": "PHYSICAL: hospital 1-2 days (robotic) or 2-4 days (open), catheter 7-14 days, desk work 2-4 weeks, full activities 6-8 weeks. CONTINENCE: 3-12 months. ERECTILE FUNCTION: 6-24+ months. ONCOLOGIC: first PSA at 6-8 weeks (should be undetectable <0.1 ng/mL), then every 3-6 months for 5 years, then annually. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "follow_up",
+    "question": "What follow-up do I need after radical prostatectomy for cancer?",
+    "answer": "CRITICAL: PSA blood test at 6-8 weeks, then every 3-6 months for 2-5 years, then every 6-12 months for years 5-10, then annually. PSA should be undetectable (<0.1 ng/mL). Two consecutive rising values suggests biochemical recurrence \u2014 report to oncology team. Additional treatment (radiation, hormone therapy) may be recommended. Pathology results discussed at first follow-up. Source: AUA, EAU, NCCN."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "activity",
+    "question": "When can I resume normal activities after radical prostatectomy?",
+    "answer": "ROBOTIC: walking day 1, stairs day 2-3, desk work 2-3 weeks, driving 1-2 weeks (off opioids), light exercise 3-4 weeks, heavy lifting (>10 lbs) after 6 weeks, strenuous exercise 6-8 weeks. OPEN: similar but add 1-2 weeks to each. Swimming/baths: after catheter out and incisions healed (3-4 weeks). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "medications",
+    "question": "What pain medications should I take after radical prostatectomy?",
+    "answer": "ROBOTIC: opioids for 2-5 days, then acetaminophen 500-1000mg every 6-8h + ibuprofen 400mg every 8h. OPEN: opioids 5-7 days. Stool softener (docusate) from day 1. Tamsulosin may be prescribed for urination after catheter removal. Kegel exercises per surgeon's protocol. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "emergency",
+    "question": "When should I seek emergency care after radical prostatectomy?",
+    "answer": "GO TO ER FOR: (1) fever >101.5\u00b0F with chills, (2) inability to urinate after catheter removal, (3) heavy bleeding, (4) severe abdominal pain/distension/vomiting (possible ileus), (5) shortness of breath, chest pain, or leg swelling (possible DVT/PE \u2014 especially important first 4 weeks), (6) wound opening with drainage, (7) catheter not draining or accidentally pulled out. Source: AUA, Cleveland Clinic."
+  }
+]

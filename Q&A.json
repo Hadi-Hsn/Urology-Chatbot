@@ -1,0 +1,1808 @@
+[
+  {
+    "procedure": "TURP",
+    "category": "complications",
+    "question": "What complications might develop after TURP surgery?",
+    "answer": "IMMEDIATE: bleeding requiring transfusion (2-5%), urinary tract infection (3-5%), urinary retention (4-7%), bladder perforation (<1%), TUR syndrome (<1% with bipolar TURP, 1-2% with monopolar). SHORT-TERM: dysuria/burning (2-4 weeks), urgency/frequency (4-8 weeks), hematuria up to 6 weeks. LONG-TERM: retrograde ejaculation (65-75%, most common), erectile dysfunction (5-10%), bladder neck contracture or urethral stricture (3-7%), stress urinary incontinence (1-3% persistent; up to 30-40% temporary urgency incontinence for weeks). Reoperation rate approximately 6% at 8 years. Source: AUA, EAU, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "fever",
+    "question": "At what temperature is a fever dangerous after TURP?",
+    "answer": "Temperature above 100.4°F (38°C): call your surgeon's office. Temperature above 101.5°F (38.6°C) or any fever with chills, rigors, foul-smelling urine, or worsening pain requires URGENT evaluation — this may indicate urosepsis, a potentially life-threatening infection. Do not wait. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "fever",
+    "question": "Should I be alarmed if I am having fever or chills after TURP?",
+    "answer": "Yes. NORMAL: slight temperature elevation up to 100°F (37.8°C) in the first 24-48 hours from surgical stress. WARNING SIGN: temperature above 100.4°F (38°C) with or without chills — contact your surgeon. URGENT: high fever above 101.5°F (38.6°C) with shaking chills, confusion, rapid heartbeat, or feeling very unwell — go to the emergency room immediately. Source: AUA, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after TURP?",
+    "answer": "Yes, blood in the urine (hematuria) is expected after TURP. NORMAL: urine may appear pink to light red for 2-4 weeks. You may notice intermittent episodes of darker red blood, especially with increased activity, bowel movements, or straining. Small clots may occasionally pass. Around weeks 2-3, you may see a temporary increase in bleeding as the surgical scab (eschar) sloughs off — this is normal. WARNING SIGN: large blood clots making it difficult to urinate, urine turning consistently dark red, or needing to urinate frequently with only small amounts passing. URGENT: inability to urinate due to clot blockage — go to the emergency room. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "bleeding",
+    "question": "When is the blood in urine expected to resolve after TURP?",
+    "answer": "Most blood in the urine clears within 2-4 weeks. Intermittent mild pink-tinged urine can occur for up to 6 weeks, particularly after physical activity or bowel straining. A temporary increase in bleeding around weeks 2-3 is common as the healing scab detaches. Drink plenty of water (2-3 liters/day) to keep urine dilute and help flush any clots. If bleeding is persistently heavy, worsening, or contains large clots, contact your surgeon. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "bleeding",
+    "question": "What should I do if I see blood clots in urine after TURP?",
+    "answer": "Small blood clots are common in the first 1-2 weeks. WHAT TO DO: increase your fluid intake significantly (3+ liters/day), avoid straining or heavy lifting, take stool softeners to prevent constipation. WARNING SIGN: clots that make it difficult or painful to urinate, or clots that seem to be increasing. URGENT: complete inability to urinate (urinary retention from clot blockage) — go to the emergency room immediately. You may need bladder irrigation. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "emergency",
+    "question": "What should I do if I cannot urinate after TURP?",
+    "answer": "Inability to urinate after TURP is a MEDICAL EMERGENCY. This can be caused by blood clot blockage, swelling, or urinary retention. Go to the emergency room immediately. Do not wait. While waiting, do not force yourself to urinate. You may need a catheter placed or bladder irrigation to remove clots. If you already have a catheter and it stops draining, try flushing it gently as instructed, reposition yourself, and ensure the bag is below your bladder. If it still does not drain, seek emergency care. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it normal to have difficulty urinating after TURP?",
+    "answer": "Yes, some difficulty is common initially. NORMAL: weak stream, urgency, frequency, and mild straining can occur for 4-8 weeks as the prostate cavity heals and swelling resolves. After catheter removal, urgency and frequency typically improve over days to weeks. WARNING: persistent inability to start a stream, progressively weakening stream over weeks (could indicate urethral stricture or bladder neck contracture), or significant straining. Contact your surgeon if symptoms worsen rather than improve. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it normal to have a burning sensation when urinating after TURP?",
+    "answer": "Yes, burning during urination (dysuria) is very common after TURP. NORMAL: burning typically lasts 2-4 weeks. It may be worse at the start of urination. TIPS: drink plenty of water to dilute urine, avoid caffeine, alcohol, and spicy foods which can irritate the bladder. WARNING: if burning is very severe, worsening after the first week, or accompanied by fever or foul-smelling/cloudy urine, this may indicate a urinary tract infection — contact your doctor. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it normal to urinate frequently after TURP?",
+    "answer": "Yes, urinary frequency and urgency are among the most common symptoms after TURP. NORMAL: frequency (every 1-2 hours) and urgency can last 4-8 weeks, sometimes up to 3 months. These gradually improve as the prostate cavity heals. Some patients experience temporary urge incontinence. TIPS: avoid caffeine and alcohol, do pelvic floor (Kegel) exercises, practice bladder training by gradually lengthening intervals between voids. WARNING: if frequency is accompanied by fever, pain, or worsening over time, contact your doctor. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it normal to have bladder spasms after TURP?",
+    "answer": "Yes, bladder spasms are common after TURP, especially while the catheter is in place. NORMAL: sudden intense urge to urinate or cramping in the lower abdomen. Spasms can cause urine to leak around the catheter. They usually decrease significantly after catheter removal and gradually resolve over 2-4 weeks. TREATMENT: anticholinergic medications (oxybutynin or tolterodine) can help. WARNING: severe constant spasms unresponsive to medication, or spasms with no urine output (catheter blockage). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "catheter",
+    "question": "How long do I need to keep the catheter after TURP?",
+    "answer": "After TURP, the urinary catheter (Foley catheter) typically remains for 1-3 days. Most patients have it removed before discharge or at a follow-up within 48-72 hours. The catheter allows drainage while the prostate heals. Patients with larger prostates or more bleeding may need the catheter for up to 5-7 days. Your surgeon will decide when it is safe to remove based on urine clarity and healing. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "catheter",
+    "question": "What are the instructions for caring for my Foley catheter after TURP?",
+    "answer": "DAILY CARE: clean the catheter entry site with mild soap and water once daily. Secure the catheter to your thigh with tape or a strap to prevent pulling. BAG MANAGEMENT: use a leg bag during the day (secure to thigh), switch to a larger overnight drainage bag at night. Always keep the bag below bladder level. Empty when half to two-thirds full. HYDRATION: drink 2-3 liters of water daily. DO NOT pull on the catheter or remove it yourself. CONTACT DOCTOR IF: catheter stops draining, persistent leaking, fever, or pain. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "catheter",
+    "question": "What are the signs of a catheter-associated infection after TURP?",
+    "answer": "Signs include: cloudy or foul-smelling urine, fever above 100.4°F (38°C), persistent pain or burning at the catheter site, new lower abdominal or flank pain, blood in urine that is worsening, and feeling generally unwell. NORMAL: mild mucus or minor irritation around the catheter. WARNING: thick purulent (pus-like) discharge, worsening pain, or fever — contact your doctor promptly. URGENT: high fever with chills, confusion, or rapid heartbeat — seek emergency care (possible urosepsis). Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "catheter",
+    "question": "Is it normal to have urine leak around the Foley catheter after TURP?",
+    "answer": "Yes, leaking around the catheter is common and usually caused by bladder spasms. The bladder contracts involuntarily and pushes urine around the catheter rather than through it. This is NOT a sign of catheter malfunction. TIPS: do not try to block or clamp the catheter, anticholinergic medications can help reduce spasms, stay well-hydrated. If leaking is constant and the catheter bag is not filling at all, contact your doctor — the catheter may be blocked. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "emergency",
+    "question": "When should I visit the ER while having a Foley catheter after TURP?",
+    "answer": "Go to the emergency room if you experience: (1) catheter stops draining and bladder feels full or painful, (2) high fever above 101.5°F (38.6°C) or fever with chills/rigors, (3) severe pain not controlled by medications, (4) heavy bleeding with large clots blocking the catheter, (5) signs of severe infection — confusion, rapid heartbeat, feeling very unwell, (6) catheter accidentally pulled out with bleeding. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "How long will my pain last after TURP?",
+    "answer": "NORMAL TIMELINE: days 1-3 mild to moderate discomfort (bladder spasms, urethral burning), improving significantly by day 3-5. After catheter removal, burning during urination typically lasts 2-4 weeks. Pelvic discomfort may persist mildly for 2-4 weeks. Most patients need only over-the-counter pain relief after the first few days. WARNING: pain that worsens after initially improving, severe pain not responding to medication, or pain with fever — contact your surgeon. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it fine to be constipated after TURP? What should I do?",
+    "answer": "Constipation is common after TURP due to anesthesia, opioid pain meds, reduced activity, and dehydration. It is important to manage because straining can increase bleeding. TREATMENT: start a stool softener (docusate sodium 100mg twice daily) immediately, increase fiber (25-30g/day), drink 2-3 liters of fluids daily, walk regularly. Use MiraLAX (polyethylene glycol) if stool softeners are insufficient. Avoid straining. Contact your doctor if no bowel movement in 3+ days despite these measures. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "medications",
+    "question": "What medications should I take for pain after TURP?",
+    "answer": "FIRST-LINE: acetaminophen (Tylenol) 500-1000mg every 6-8 hours (max 3000mg/day) and/or ibuprofen (Advil) 400-600mg every 6-8 hours with food (if not contraindicated). SHORT-TERM: your surgeon may prescribe opioids for the first 2-3 days. BLADDER SPASMS: anticholinergic medications (oxybutynin, tolterodine). STOOL SOFTENER: docusate sodium to prevent constipation. NOTE: aspirin and some NSAIDs may increase bleeding risk — follow your surgeon's specific instructions. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "medications",
+    "question": "What should I do if pain persists even with medications after TURP?",
+    "answer": "If pain is not controlled: (1) ensure medications are taken on schedule rather than waiting for severe pain, (2) try alternating acetaminophen and ibuprofen if approved by surgeon, (3) use ice packs on the lower abdomen/perineum, (4) contact your surgeon if pain is worsening or not improving. WARNING: persistent or worsening pain after the first week could indicate infection, clot retention, or another complication. Do not increase opioid doses without medical guidance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "medications",
+    "question": "When can I resume my blood-thinning medications after TURP?",
+    "answer": "This varies by medication and must be coordinated with both your surgeon and prescribing doctor. GENERAL GUIDANCE: aspirin 81mg: typically 2-4 weeks after TURP (higher bleeding risk than many surgeries). Warfarin (Coumadin): usually 24-48 hours with INR monitoring. DOACs (apixaban, rivarelbanan): often 48-72 hours. Clopidogrel (Plavix): typically 7-14 days. DO NOT stop or restart blood thinners without specific instructions from your doctors. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "diet",
+    "question": "How much water should I be drinking after TURP?",
+    "answer": "Drink at least 2-3 liters (8-12 glasses) of water daily for the first 4-6 weeks. Adequate hydration keeps urine dilute (reducing burning), helps flush blood and clots, and prevents infections. TIPS: spread intake throughout the day, reduce fluids 2-3 hours before bedtime to minimize nighttime urination, avoid excessive caffeine and alcohol as these irritate the bladder. If your urine looks dark yellow, drink more. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "diet",
+    "question": "Can I drink alcohol after TURP?",
+    "answer": "Avoid alcohol for at least 2-4 weeks. Alcohol acts as a bladder irritant (worsening urgency and frequency), has blood-thinning properties (increases bleeding risk), can interact dangerously with pain medications (especially opioids), and causes dehydration. After 2-4 weeks, gradually reintroduce moderate alcohol if recovery is going well, but stop if it worsens urinary symptoms. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "activity",
+    "question": "How soon can I resume regular activities after TURP?",
+    "answer": "TIMELINE: Week 1: rest at home, gentle walking, no lifting over 5-10 lbs. Weeks 2-4: gradually increase walking, light household tasks, avoid straining and lifting over 10 lbs. Weeks 4-6: most normal activities can resume if bleeding has stopped. 6+ weeks: full unrestricted activity. IMPORTANT: avoid any activity that increases abdominal pressure (heavy lifting, straining, vigorous exercise) for at least 4-6 weeks, as this can reopen the healing prostate bed and cause bleeding. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "activity",
+    "question": "When can I go back to exercising after TURP?",
+    "answer": "Avoid strenuous exercise for 4-6 weeks. SAFE EARLY (weeks 1-2): gentle walking. WEEKS 3-4: brisk walking, light stretching. WEEKS 4-6: gradually reintroduce moderate exercise — stationary bike, light weights, swimming (once catheter sites healed). AVOID UNTIL 6 WEEKS: heavy weightlifting, running/jogging, road cycling, contact sports, sit-ups, rowing. If you notice blood in urine after exercise, reduce intensity and rest. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "activity",
+    "question": "When can I go back to work after TURP?",
+    "answer": "SEDENTARY WORK (desk job): most return in 1-2 weeks. LIGHT PHYSICAL WORK: 2-4 weeks. HEAVY PHYSICAL LABOR (lifting, construction): 4-6 weeks minimum. If you have continued bleeding, fatigue, or urinary symptoms, take additional time. Discuss with your surgeon before returning to physically demanding jobs. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "activity",
+    "question": "When can I drive after TURP?",
+    "answer": "Most patients can resume driving 1-2 weeks after TURP, once they are off opioid pain medications, can perform an emergency stop without pain, and feel comfortable sitting. Do not drive while taking narcotic pain medications. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after TURP?",
+    "answer": "Most surgeons recommend waiting 4-6 weeks. This allows the prostate bed to heal fully and reduces bleeding risk. When you resume, be aware that retrograde ejaculation (semen going into the bladder instead of out) occurs in 65-75% of men — this is harmless but usually permanent. Erections and orgasm sensation are generally preserved. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "sexual_health",
+    "question": "Is it normal to not see ejaculate after TURP?",
+    "answer": "Yes. Retrograde ejaculation (dry orgasm) occurs in 65-75% of men after TURP. During orgasm, semen travels backward into the bladder because the bladder neck has been opened by surgery. This is harmless — semen passes with your next urination. You still feel orgasm. This is usually permanent. If fertility is a concern, discuss with your urologist before TURP. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "sexual_health",
+    "question": "Will TURP affect my erections?",
+    "answer": "The risk of new erectile dysfunction after TURP is approximately 5-10%. This is more likely in men who already had some degree of ED before surgery. Most men maintain their pre-operative erectile function. If ED occurs, it is often temporary and may improve over 6-12 months. ED treatments (sildenafil/Viagra, tadalafil/Cialis) remain effective after TURP. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from TURP?",
+    "answer": "TIMELINE: 1-2 weeks: catheter removed, initial recovery. 2-4 weeks: most bleeding resolves, gradual return to light activities. 4-6 weeks: most patients feel significantly better and resume normal activities. 6-12 weeks: urinary symptoms continue improving. 3-6 months: full symptom improvement in most patients. Maximum benefit is typically seen at 3-6 months, with some continued improvement up to 12 months. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "recovery",
+    "question": "When can I shower or bathe after TURP?",
+    "answer": "You can shower 24 hours after surgery (or after catheter removal). Use gentle soap and water, pat the area dry. Avoid baths, hot tubs, swimming pools, and saunas for 2-4 weeks to reduce infection risk. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "follow_up",
+    "question": "Do I need follow-up after TURP? When?",
+    "answer": "Yes. TYPICAL SCHEDULE: 1-3 days: catheter removal (if not removed at discharge). 2-4 weeks: first post-operative visit. 6-12 weeks: urinary flow rate test (uroflowmetry) and symptom assessment. 3-6 months: follow-up to assess maximum improvement. Long-term: annual check-up recommended, including PSA monitoring if appropriate. Contact your surgeon sooner if concerning symptoms develop. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "fertility",
+    "question": "Is my fertility affected by TURP?",
+    "answer": "Yes, TURP significantly affects fertility. Retrograde ejaculation occurs in 65-75% of men, meaning sperm goes into the bladder instead of being ejaculated, making natural conception very difficult. If you plan to have children, discuss this BEFORE the procedure. Sperm banking is recommended. Alternatives that better preserve ejaculatory function include UroLift, Rezum, and Aquablation. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "complications",
+    "question": "What is TUR syndrome and should I be worried?",
+    "answer": "TUR syndrome is a rare complication caused by the body absorbing too much irrigation fluid during monopolar TURP. Symptoms include confusion, nausea, vomiting, visual changes, and in severe cases seizures or cardiac issues. It occurs in 1-2% of monopolar TURP cases. Good news: TUR syndrome is extremely rare (<0.1%) with modern bipolar TURP, which uses saline irrigation. Your surgical team monitors for this during the procedure. Source: AUA, EAU, BJU International."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "complications",
+    "question": "What complications might develop after the UroLift procedure?",
+    "answer": "Common: dysuria/burning (30-50% first 2 weeks), urgency/frequency (25-40% for 2-4 weeks), hematuria (blood in urine, 20-40% for 1-2 weeks), pelvic pain/discomfort (15-30% for 1-2 weeks). Uncommon: urinary tract infection (3-5%), urinary retention (2-5%), implant encrustation (<2%), need for retreatment (13-14% at 5 years). Rare: implant migration (<1%). Key advantage: retrograde ejaculation rate is near 0% (compared to 65-75% with TURP), and ED rates are very low (<1%). Source: AUA, Roehrborn et al. (L.I.F.T. study), Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "catheter",
+    "question": "Will I need a catheter after UroLift?",
+    "answer": "Most patients do NOT need a catheter after UroLift, which is one of its advantages. About 30-40% of patients may have a catheter placed briefly (overnight to a few days) if there is significant swelling or urinary retention after the procedure. If your doctor places a catheter, it is typically removed within 1-3 days. Source: AUA, Cleveland Clinic, NeoTract (manufacturer data)."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after UroLift?",
+    "answer": "Yes. NORMAL: pink to light red urine for 1-2 weeks is common. Blood may increase briefly with activity or bowel movements. WARNING: heavy bleeding, large clots, or blood making it difficult to urinate. URGENT: inability to urinate — seek emergency care. Drink plenty of fluids (2-3 liters/day) to keep urine dilute. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after UroLift?",
+    "answer": "Yes, burning (dysuria) affects 30-50% of patients and typically lasts 1-2 weeks. TIPS: drink extra water, avoid caffeine and alcohol, acetaminophen or ibuprofen can help. WARNING: if burning persists beyond 2-3 weeks or is accompanied by fever/cloudy urine, contact your doctor — this may indicate a UTI. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "pain",
+    "question": "Is it normal to urinate frequently after UroLift?",
+    "answer": "Yes, urgency and frequency are common for 2-4 weeks due to inflammation from the implants. This gradually improves. TIPS: avoid bladder irritants (caffeine, alcohol, spicy foods), pelvic floor exercises can help. Contact your doctor if symptoms worsen or don't improve after 4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "activity",
+    "question": "How soon can I resume regular activities after UroLift?",
+    "answer": "UroLift has one of the fastest recoveries of BPH procedures. Most patients return to normal activities within 2-4 days. Light activities same day or next day, no heavy lifting (>10 lbs) for 2 weeks, strenuous exercise after 2 weeks. Some patients return to work within 2-3 days. Source: AUA, Cleveland Clinic, NeoTract."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "activity",
+    "question": "When can I go back to work after UroLift?",
+    "answer": "Most patients can return to desk work within 2-3 days. Light physical work within 1 week. Heavy physical labor after 2 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after UroLift?",
+    "answer": "Most surgeons recommend waiting 1-2 weeks. The key advantage of UroLift is that it preserves sexual function. Retrograde ejaculation rate is near 0% (vs 65-75% with TURP). Erectile dysfunction risk is <1%. Ejaculatory function is preserved in essentially all patients. This makes UroLift particularly suitable for men who want to preserve sexual function. Source: AUA, Roehrborn et al. (L.I.F.T. study), Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "sexual_health",
+    "question": "Is it normal to see blood in ejaculate after UroLift?",
+    "answer": "Yes, blood in the semen (hematospermia) can occur for a few weeks after UroLift as part of normal healing. This is harmless and temporary, typically resolving within 2-4 weeks. If it persists beyond 6 weeks, consult your doctor. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "follow_up",
+    "question": "What happens if the UroLift implants need to be removed?",
+    "answer": "UroLift implants are designed to be permanent, but they can be removed if necessary. Removal involves cutting the suture thread and retrieving the urethral end-piece (tab) with a grasper during a cystoscopy. The capsular tab outside the prostate capsule remains in place. This makes UroLift reversible and does not prevent future BPH treatments. Source: AUA, Cleveland Clinic, NeoTract."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "follow_up",
+    "question": "Will the UroLift implants interfere with having an MRI?",
+    "answer": "UroLift implants are MR Conditional, meaning MRI is safe under specific conditions: magnetic field strength up to 3.0 Tesla, spatial gradient up to 4000 Gauss/cm, and specific absorption rate limits. In practice, this covers virtually all standard clinical MRI scanners. Inform the MRI technician that you have UroLift implants. Carry your implant card. Source: AUA, NeoTract (manufacturer guidelines)."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "follow_up",
+    "question": "Will the UroLift implants affect a digital rectal exam (DRE)?",
+    "answer": "No. UroLift implants are placed on the anterior (front) side of the prostate to hold open the urethra. A DRE examines the posterior (back) side of the prostate. The implants do not interfere with DRE accuracy for prostate cancer screening. Source: AUA, NeoTract."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "follow_up",
+    "question": "If UroLift doesn't work, can I still have other treatments like TURP or laser?",
+    "answer": "Yes. One advantage of UroLift is that it does not burn or remove prostate tissue, so all other BPH treatment options remain available if needed. You can undergo TURP, laser therapy (HoLEP, GreenLight), Rezum, or other procedures. About 13-14% of patients may need retreatment within 5 years. Source: AUA, Cleveland Clinic, Roehrborn et al."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from UroLift?",
+    "answer": "TIMELINE: Days 1-3: mild discomfort, urgency, some burning. Week 1-2: most irritative symptoms improve. Week 2-4: most patients feel back to normal. Most patients notice improvement in urinary flow within 2 weeks. Maximum benefit typically seen by 4-6 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "UroLift",
+    "category": "medications",
+    "question": "What medications should I take for pain after UroLift?",
+    "answer": "First-line: acetaminophen (Tylenol) 500-1000mg every 6-8 hours and/or ibuprofen (Advil) 400-600mg every 6-8 hours with food. Most patients do not need prescription pain medications. Your doctor may also prescribe an alpha-blocker (tamsulosin) or anticholinergic to help with urinary symptoms during recovery. Avoid aspirin for 1-2 weeks unless advised otherwise. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "complications",
+    "question": "What complications might develop after the Rezum procedure?",
+    "answer": "Common: dysuria (50-75% for 2-4 weeks), urgency/frequency (60-80% for 2-4 weeks), hematuria (30-50% for 1-3 weeks), urinary retention requiring catheter (most patients need catheter for 3-7 days). Uncommon: UTI (3-7%), gross hematuria requiring intervention (<2%), epididymitis (<1%). Rare: urethral injury (<1%). Ejaculatory preservation: 90-97% of patients maintain normal ejaculation. ED risk: very low (<1% new onset). Source: AUA, McVary et al. (first RCT), Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "catheter",
+    "question": "How long do I need to keep the Foley catheter after the Rezum procedure?",
+    "answer": "Most patients need a catheter for 3-7 days after Rezum. The steam treatment causes prostate swelling that peaks around days 3-5, temporarily blocking urine flow. Some patients may need the catheter for up to 2 weeks, particularly if the prostate is large (>80cc). Your doctor will arrange catheter removal based on your individual healing. You may have a voiding trial (catheter is removed and you attempt to urinate) to confirm you can void before going home without it. Source: AUA, Cleveland Clinic, BAUS."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "catheter",
+    "question": "What are the care instructions for my catheter after Rezum?",
+    "answer": "HYGIENE: clean insertion site daily with mild soap and water. BAGS: use a leg bag during the day (secure to thigh), switch to larger overnight bag before bed. Always keep bag below bladder level. HYDRATION: drink 2-3 liters of water daily. SECURING: tape or strap catheter to thigh to prevent pulling. ACTIVITY: gentle walking is fine, avoid strenuous activity. DO NOT: pull on catheter, try to remove it yourself, or clamp it. CONTACT DOCTOR: if catheter stops draining, persistent leaking, fever, severe pain. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "catheter",
+    "question": "What are the signs of a catheter infection after the Rezum procedure?",
+    "answer": "WARNING SIGNS: cloudy or foul-smelling urine, fever above 100.4°F (38°C), increasing pain around catheter, new lower abdominal pain, feeling generally unwell, thick purulent discharge around catheter. NORMAL: mild mucus around catheter, mild irritation at insertion site. URGENT: fever >101.5°F with chills, confusion — seek emergency care. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "catheter",
+    "question": "Is it normal to have urine leak around the Foley catheter after the Rezum procedure?",
+    "answer": "Yes. Bladder spasms commonly cause urine to leak around the catheter. This is not a catheter malfunction. Spasms are more common with Rezum because the swollen prostate can irritate the bladder. Medications (anticholinergics like oxybutynin) can help. CONCERN: if the bag is not filling at all AND you feel bladder fullness — the catheter may be blocked. Contact your doctor. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "emergency",
+    "question": "When should I visit the ER while having the Foley catheter after the Rezum procedure?",
+    "answer": "Go to the ER for: (1) catheter completely stops draining and bladder feels full/painful, (2) high fever >101.5°F (38.6°C) or fever with chills, (3) severe pain not controlled by medications, (4) significant bleeding with large clots blocking catheter, (5) catheter accidentally pulled out. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after Rezum?",
+    "answer": "Yes. Pink to red urine is common for 1-3 weeks. May be intermittent and increase slightly with activity. Drink plenty of water (2-3L/day). WARNING: persistent dark red urine, large clots, difficulty urinating. URGENT: inability to urinate — seek medical care immediately. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "sexual_health",
+    "question": "Is it normal to see blood in ejaculate after the Rezum procedure?",
+    "answer": "Yes, blood in semen (hematospermia) is normal during healing and may last several weeks to a couple of months. This is harmless and resolves as the prostate tissue heals. If it persists beyond 2-3 months, mention it at your follow-up. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "sexual_health",
+    "question": "Will Rezum affect my ejaculation?",
+    "answer": "One of Rezum's key advantages is ejaculatory preservation. Clinical studies show 90-97% of men maintain normal ejaculation after Rezum, compared to only 25-35% after TURP. Erectile function is also well-preserved with <1% new ED. This makes Rezum an excellent option for men who prioritize preserving sexual function. Source: AUA, McVary et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after Rezum?",
+    "answer": "Yes, dysuria (burning) is the most common symptom after Rezum, affecting 50-75% of patients. It typically lasts 2-4 weeks as the treated prostate tissue heals. TIPS: drink plenty of water, avoid caffeine/alcohol, use acetaminophen or ibuprofen. WARNING: if burning worsens after the first week or is accompanied by fever/cloudy urine, contact your doctor — possible UTI. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from Rezum?",
+    "answer": "TIMELINE: Week 1-2: catheter period, most discomfort. Week 2-4: after catheter removal, irritative symptoms gradually improve. Month 1-3: progressive improvement in urinary flow and symptoms. Month 3-6: maximum benefit usually achieved. Most patients notice significant improvement by 3 months. Benefits continue to improve up to 6 months. 5-year durability data shows 90%+ of patients avoid surgical retreatment. Source: AUA, McVary et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Rezum",
+    "category": "activity",
+    "question": "When can I resume normal activities after Rezum?",
+    "answer": "While catheter is in place: gentle walking, no strenuous activity, no heavy lifting. After catheter removal: light activities within a few days. Desk work: 3-5 days after catheter removal. Strenuous exercise: 2-4 weeks after procedure. Sexual activity: 2-4 weeks. Most patients feel close to normal within 2-3 weeks after catheter removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "iTind",
+    "category": "complications",
+    "question": "What are the expected symptoms while the iTind device is in place?",
+    "answer": "While the iTind device is in place (5-7 days), expect: mild to moderate pelvic discomfort/pressure, increased urgency and frequency of urination, mild burning during urination, occasional light blood in urine, and difficulty sleeping due to discomfort. These symptoms are expected because the device is actively reshaping the prostate tissue. Pain medications (acetaminophen, ibuprofen, and sometimes a short opioid course) can help manage discomfort. Symptoms resolve significantly after device removal. Source: AUA, Porpiglia et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "iTind",
+    "category": "recovery",
+    "question": "How long should the iTind device remain in place?",
+    "answer": "The iTind device remains in place for 5-7 days. During this time, the nitinol (shape-memory alloy) struts expand to create incisions in the prostatic tissue at the bladder neck and lateral lobes, widening the urethral channel. The device does ALL its work during this period and is then completely removed, leaving no permanent implant behind. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "iTind",
+    "category": "recovery",
+    "question": "How is the iTind device removed?",
+    "answer": "Removal is performed in a clinical setting (office or outpatient), typically taking 5-10 minutes. A flexible cystoscope is used to visualize the device, which is then collapsed and withdrawn through the urethra. Light sedation or local anesthesia may be used. Most patients tolerate removal well with minimal discomfort. After removal, you may experience mild burning for a few days. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "iTind",
+    "category": "follow_up",
+    "question": "Can I undergo an MRI while having the iTind device in place?",
+    "answer": "No. The iTind device is made of nitinol (a nickel-titanium alloy). While nitinol is generally MR Conditional, you should NOT undergo MRI while the device is implanted (during the 5-7 day treatment period). After the device is removed, there are NO restrictions on MRI or any other imaging, as nothing remains in your body. Source: Medi-Tate (manufacturer guidelines)."
+  },
+  {
+    "procedure": "iTind",
+    "category": "follow_up",
+    "question": "How many iTind treatments do I need?",
+    "answer": "Typically only ONE treatment is needed. Clinical studies show sustained symptom improvement at 3 years. The reshaping of the prostatic tissue during the 5-7 day treatment period provides lasting relief. However, some patients may need retreatment if symptoms return, and all other BPH treatment options remain available since iTind leaves no permanent implant. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "iTind",
+    "category": "sexual_health",
+    "question": "Is it normal to see blood in ejaculate after iTind?",
+    "answer": "Yes, temporary hematospermia (blood in semen) can occur after iTind due to the urethral manipulation during device placement and the tissue remodeling. This should resolve within a few weeks after device removal. iTind is designed to preserve ejaculatory function — clinical data shows very low rates of retrograde ejaculation. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "iTind",
+    "category": "follow_up",
+    "question": "Can I still have other BPH treatments if iTind doesn't work?",
+    "answer": "Yes. One of iTind's advantages is that it leaves NO permanent implant in your body after removal. This means all other BPH treatments (TURP, laser therapy, UroLift, Rezum, etc.) remain fully available if further treatment is needed. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "iTind",
+    "category": "activity",
+    "question": "When can I resume normal activities after iTind?",
+    "answer": "WHILE DEVICE IS IN PLACE (5-7 days): rest recommended, light walking, no strenuous activity, no sexual activity, avoid heavy lifting. AFTER REMOVAL: light activities within 2-3 days, most patients return to work within 3-5 days, strenuous exercise after 1-2 weeks, sexual activity after 1-2 weeks. Full symptom improvement gradually develops over 4-12 weeks after removal. Source: AUA, Porpiglia et al."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "complications",
+    "question": "What complications might develop after Aquablation?",
+    "answer": "COMMON: hematuria (very common, 2-4 weeks — Aquablation has slightly higher early bleeding than TURP because the waterjet does not cauterize), bladder spasms, urgency/frequency (4-8 weeks). LESS COMMON: bleeding requiring cauterization or transfusion (5-10% may need cauterization), UTI (3-5%), urinary retention (3-5%). RARE: urethral stricture (<2%), bladder neck contracture (<2%). KEY ADVANTAGE: significantly lower retrograde ejaculation (10-15%) compared to TURP (65-75%), especially in prostates >50mL. Effective for very large prostates (80-150mL+). Source: AUA, Gilling et al. (WATER/WATER II trials), Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "catheter",
+    "question": "How long will I have a catheter after Aquablation?",
+    "answer": "Typically 1-3 days. You may also have continuous bladder irrigation (CBI) for the first 12-24 hours to wash out blood clots. The irrigation is stopped once urine clears, then the Foley catheter is removed. For very large prostates, the catheter may stay up to 5-7 days. Source: Gilling et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after Aquablation?",
+    "answer": "Yes, and bleeding may be more noticeable than some other BPH procedures. NORMAL: pink to dark red urine for 2-4 weeks. You may have continuous bladder irrigation in the hospital. Around weeks 2-3, bleeding may temporarily increase as the scab sloughs off. WARNING: large clots, difficulty urinating. URGENT: inability to urinate — go to the ER. Drink 2-3L fluid daily. Source: AUA, Gilling et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "sexual_health",
+    "question": "Will Aquablation affect my ejaculation?",
+    "answer": "Aquablation has lower retrograde ejaculation rates (10-15%) than TURP (65-75%). In the WATER trial, ejaculatory function was preserved in about 90% of men with prostates 30-80mL. For larger prostates (>80mL, WATER II), about 75-85% maintain ejaculatory function. Erectile function: no significant negative impact (<2% new ED). This makes Aquablation a good choice for preserving sexual function while treating moderate-to-large prostates. Source: AUA, Gilling et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from Aquablation?",
+    "answer": "TIMELINE: Days 1-3: hospital stay with catheter and possible irrigation. Weeks 1-4: burning, frequency, urgency gradually improve. Weeks 4-8: significant improvement. Month 3-6: maximum improvement. Recovery is generally similar to TURP. Desk work: 1-2 weeks. Strenuous activity: 4-6 weeks. Sexual activity: 4-6 weeks. Source: AUA, Gilling et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after Aquablation?",
+    "answer": "Yes, burning (dysuria) is common for 2-4 weeks as the healing cavity is similar to TURP. Drink plenty of water, avoid caffeine/alcohol, use acetaminophen/ibuprofen. WARNING: worsening burning after the first week with fever/cloudy urine may indicate UTI — contact your doctor. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "activity",
+    "question": "When can I resume normal activities after Aquablation?",
+    "answer": "Week 1: rest, gentle walking. Weeks 2-4: light activities, desk work after 1-2 weeks. Weeks 4-6: gradually resume strenuous exercise and heavy lifting. Sexual activity: 4-6 weeks. Avoid activities increasing abdominal pressure for 4-6 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "follow_up",
+    "question": "Do I need follow-up after Aquablation?",
+    "answer": "Yes. Catheter removal: 1-3 days. Post-op visit: 2-4 weeks. Flow test/symptom assessment: 6-12 weeks. Follow-up at 3-6 months for maximum improvement. Annual follow-up recommended. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "complications",
+    "question": "What complications might develop after GreenLight PVP?",
+    "answer": "COMMON: dysuria/burning (40-60%, 2-4 weeks), urgency/frequency (30-50%, 4-8 weeks), hematuria (20-40%, 1-3 weeks). LESS COMMON: UTI (3-7%), urinary retention after catheter removal (5-10%), bladder neck contracture (<5%), urethral stricture (2-4%). LONG-TERM: retrograde ejaculation (25-45%), ED (3-9%). Retreatment rate: 7-12% at 5 years. KEY ADVANTAGE: safe for patients on blood thinners. Source: AUA, EAU, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "catheter",
+    "question": "Will I need a catheter after GreenLight PVP?",
+    "answer": "Most patients need a catheter for 12-48 hours. Some may go home without a catheter the same day. Others may need 2-3 days. A voiding trial determines when you can urinate adequately. GreenLight often allows earlier catheter removal than TURP. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after GreenLight PVP?",
+    "answer": "Yes, burning/dysuria is common and can last 1-4 weeks. TIPS: increase fluid intake to 2-3 liters/day, avoid caffeine, alcohol, and spicy foods. Use acetaminophen/ibuprofen. WARNING: if burning persists beyond 4 weeks, worsens, or comes with fever, it could indicate infection. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after GreenLight PVP?",
+    "answer": "GreenLight PVP typically has less bleeding than TURP because the laser cauterizes as it vaporizes (key advantage for patients on blood thinners). NORMAL: light pink urine for 1-2 weeks. WARNING: heavy bleeding, large clots. URGENT: inability to urinate — ER. Drink 2-3L daily. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "sexual_health",
+    "question": "Will GreenLight PVP affect my sexual function?",
+    "answer": "Retrograde ejaculation: 25-45% (varies by study; less than TURP in some reports). ED: 3-9% new onset. If preserving ejaculation is a top priority, discuss alternatives like UroLift or Rezum with your surgeon. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from GreenLight PVP?",
+    "answer": "TIMELINE: Same day to 1-2 days: catheter removal. Weeks 1-2: burning and frequency improve. Weeks 2-4: most symptoms resolve. Month 1-3: progressive improvement. Month 3-6: maximum benefit. Desk work: 2-5 days. Strenuous exercise: 2-4 weeks. Sexual activity: 2-4 weeks. Often faster recovery than TURP. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "activity",
+    "question": "When can I resume normal activities after GreenLight PVP?",
+    "answer": "Light activities: same day or next day. Walking: immediately. Desk work: 2-5 days. Strenuous exercise/heavy lifting: 2-4 weeks. Sexual activity: 2-4 weeks. Driving: once off opioids (2-5 days). Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "medications",
+    "question": "Can I stay on blood thinners during GreenLight PVP?",
+    "answer": "One of GreenLight PVP's major advantages is that it can be safely performed on patients taking blood thinners (aspirin, warfarin, clopidogrel, DOACs). The laser cauterizes blood vessels as it works, resulting in less bleeding than TURP. Many patients can continue anticoagulation without interruption, though your surgeon and cardiologist will coordinate the plan. Source: AUA, EAU, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "complications",
+    "question": "What complications might develop after HoLEP?",
+    "answer": "COMMON: dysuria (30-50%, 2-4 weeks), urgency/frequency (40-60%, 4-8 weeks), stress urinary incontinence (10-20% temporary, resolves by 3-6 months, persistent in 1-2%), mild hematuria (1-2 weeks). LESS COMMON: UTI (3-5%), retention after catheter removal (2-5%), bladder injury from morcellation (<1%), bladder neck contracture (1-3%). LONG-TERM: retrograde ejaculation (75-90%, higher than TURP), ED (3-10%). KEY ADVANTAGE: gold standard for very large prostates (>80-100mL), lowest retreatment rate (1-2% at 10 years), most complete tissue removal. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "catheter",
+    "question": "How long will I have a catheter after HoLEP?",
+    "answer": "Most patients have a catheter for 1-2 days (often removed morning after surgery). This is shorter than TURP in many cases. Patients with very large prostates may need 2-3 days. Continuous bladder irrigation is rarely needed with HoLEP (another advantage over TURP). Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "pain",
+    "question": "Is urinary incontinence normal after HoLEP?",
+    "answer": "TEMPORARY stress incontinence (leaking with coughing, sneezing, lifting) affects 10-20% of men, particularly in the first few weeks. This is more common with HoLEP than TURP because enucleation extends close to the external sphincter. NORMAL: most regain full continence within 1-3 months. By 6 months, 98-99% are continent. KEY: Kegel exercises (pelvic floor strengthening) started 2-4 weeks post-op significantly help. WARNING: persistent incontinence >6 months affects only 1-2%. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after HoLEP?",
+    "answer": "Mild hematuria is expected for 1-2 weeks. HoLEP typically has LESS bleeding than TURP because the holmium laser provides excellent hemostasis. TUR syndrome is impossible with HoLEP (saline irrigation). WARNING: heavy bleeding, large clots, inability to urinate. Drink 2-3L fluid daily. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "sexual_health",
+    "question": "Will HoLEP affect my ejaculation and sexual function?",
+    "answer": "Retrograde ejaculation: 75-90% (higher than TURP because HoLEP enucleates more completely). This is the main sexual side effect. ED: 3-10%, not significantly different from TURP. Orgasm sensation is preserved. If preserving ejaculation is important, discuss UroLift or Rezum. However, HoLEP provides the most durable results with the lowest retreatment rate. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from HoLEP?",
+    "answer": "TIMELINE: Day 1: catheter removed. Weeks 1-2: burning, urgency, mild incontinence. Weeks 2-6: symptoms gradually improve with Kegel exercises. Month 1-3: significant improvement. Month 3-6: maximum benefit, most temporary incontinence resolved. Hospital stay: 1-2 nights. Desk work: 1-2 weeks. Strenuous exercise: 4-6 weeks. Sexual activity: 4-6 weeks. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "activity",
+    "question": "When can I resume normal activities after HoLEP?",
+    "answer": "Light walking: immediately. Desk work: 1-2 weeks. Light exercise: 2-3 weeks. Strenuous exercise/heavy lifting: 4-6 weeks. Sexual activity: 4-6 weeks. Driving: 1-2 weeks (off opioids). Swimming/bathing: 2-4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "follow_up",
+    "question": "Do I need follow-up after HoLEP?",
+    "answer": "Yes. Catheter removal: day 1-2. First visit: 2-4 weeks. Flow test/symptom assessment: 6-12 weeks. 3-6 month follow-up. Tissue removed during HoLEP is sent for pathological analysis (advantage — can detect incidental prostate cancer in 5-10% of cases). Annual check-ups recommended. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "complications",
+    "question": "What complications might develop after a simple prostatectomy?",
+    "answer": "IMMEDIATE: bleeding requiring transfusion (5-15%), UTI (5-10%), wound infection (2-5% open, <2% robotic), DVT/PE (<2%), ileus. SHORT-TERM: catheter discomfort, bladder spasms, urgency/frequency (4-8 weeks). LONG-TERM: retrograde ejaculation (65-80%), urethral stricture/bladder neck contracture (2-5%), stress incontinence (1-3% persistent, 10-20% temporary), ED (5-10%), reoperation (1-3% at 10 years). Simple prostatectomy is typically reserved for prostates >80-100mL. Source: AUA, EAU, Campbell-Walsh Urology."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "catheter",
+    "question": "How long do I need to keep the catheter after simple prostatectomy?",
+    "answer": "The Foley catheter typically remains for 5-7 days (robotic) to 7-10 days (open). Some patients may need up to 14 days. You may also have a suprapubic catheter (tube through lower abdomen into bladder) as backup; it is removed after confirming you can urinate through the urethra. A voiding trial is done before removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "catheter",
+    "question": "What are the instructions for caring for my Foley catheter after simple prostatectomy?",
+    "answer": "HYGIENE: clean catheter site daily with mild soap and water. BAGS: leg bag during the day, larger overnight bag at night. Keep bags below bladder level. Empty when half full. HYDRATION: 2-3 liters daily. SECURING: tape/strap to thigh. SUPRAPUBIC CATHETER (if present): keep surrounding skin clean and dry, clean site daily, report redness/discharge. AVOID: strenuous activity, pulling catheter. CONTACT DOCTOR: if catheter not draining, fever, significant bleeding, or pain. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "catheter",
+    "question": "What are the signs of a catheter infection after simple prostatectomy?",
+    "answer": "SIGNS: cloudy/foul-smelling urine, fever >100.4°F (38°C), pain at catheter site, new lower abdominal/flank pain, feeling unwell, thick discharge. NORMAL: mild irritation, trace mucus. URGENT: high fever >101.5°F with chills or confusion — seek emergency care (possible urosepsis). Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "catheter",
+    "question": "Is it normal to have urine leak around the Foley catheter after simple prostatectomy?",
+    "answer": "Yes. Bladder spasms cause urine to leak around the catheter. This is common and not a catheter failure. Anticholinergic medication can help. CONCERN: if the bag stops filling entirely while your bladder feels full — catheter may be blocked. Contact your doctor. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "emergency",
+    "question": "When should I visit the ER while having a catheter after simple prostatectomy?",
+    "answer": "Go to ER for: (1) catheter stops draining and bladder is painful, (2) fever >101.5°F with chills, (3) severe uncontrolled pain, (4) heavy bleeding with large clots, (5) wound opening or expanding redness/warmth, (6) shortness of breath/chest pain/leg swelling (possible DVT/PE). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after simple prostatectomy?",
+    "answer": "Yes. Pink to red urine for 2-4 weeks is common. May temporarily worsen around weeks 2-3 as healing scab detaches. Drink 2-3L fluid daily. WARNING: heavy or worsening bleeding, large clots. URGENT: inability to urinate — ER immediately. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "pain",
+    "question": "How long will my pain last after simple prostatectomy?",
+    "answer": "OPEN: incisional pain moderate 1-2 weeks, improving by 2 weeks, mild 4-6 weeks. ROBOTIC: less pain, moderate 3-7 days, mild 2-3 weeks. Urinary discomfort (burning, spasms) 2-4 weeks. Typically need opioids 3-5 days (open) or 1-3 days (robotic), then transition to acetaminophen/ibuprofen. WARNING: worsening pain may indicate complication. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "activity",
+    "question": "When can I resume normal activities after simple prostatectomy?",
+    "answer": "OPEN: bed rest first 24-48h, gentle walking day 1-2, no lifting >10 lbs for 6-8 weeks, desk work 3-4 weeks, physical labor 6-8 weeks, driving 2-4 weeks. ROBOTIC: gentle walking day 1, no lifting >10 lbs for 4-6 weeks, desk work 1-2 weeks, physical labor 4-6 weeks, driving 1-2 weeks. Sexual activity: 4-6 weeks (both). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "sexual_health",
+    "question": "Will simple prostatectomy affect my sexual function?",
+    "answer": "Retrograde ejaculation: 65-80% (similar to TURP). ED: 5-10% new onset. If fertility is desired, discuss sperm banking before surgery. Alternative BPH treatments (UroLift, Rezum) better preserve ejaculation. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from simple prostatectomy?",
+    "answer": "OPEN: hospital 2-4 days, catheter 7-10 days, major activities restricted 6-8 weeks, full recovery 8-12 weeks. ROBOTIC: hospital 1-2 days, catheter 5-7 days, activities restricted 4-6 weeks, full recovery 6-8 weeks. Urinary symptoms improve over 3-6 months. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Simple Prostatectomy",
+    "category": "wound_care",
+    "question": "How do I care for my incision after simple prostatectomy?",
+    "answer": "OPEN (lower abdominal incision): keep clean and dry, shower 48h post-op (let water run over, pat dry), no scrubbing, no ointments unless directed. Steri-strips fall off 7-14 days. ROBOTIC (small port incisions): same care, typically heal faster. Watch for infection signs: redness, warmth, drainage, opening. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "complications",
+    "question": "What complications might develop after radical prostatectomy?",
+    "answer": "IMMEDIATE: bleeding requiring transfusion (1-5% robotic, 5-15% open), UTI (3-5%), wound infection (1-3%), DVT/PE (1-3%), lymphocele (2-10%), ileus (5-15%). SHORT-TERM: urinary incontinence (very common initially), catheter issues, anastomotic leak (1-5%). LONG-TERM: urinary incontinence (persistent mild 5-20%, moderate-severe 2-5% at 12 months), erectile dysfunction (30-70% depending on nerve-sparing, age, pre-op function), bladder neck contracture (2-5%), urethral stricture (1-3%), inguinal hernia (5-15%). Rates vary with surgeon experience and technique. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "catheter",
+    "question": "How long will I have a catheter after radical prostatectomy?",
+    "answer": "Typically 7-14 days. The catheter allows healing of the anastomosis (connection between bladder and urethra). Removal is at a scheduled office visit. You may have a cystogram (X-ray with dye) to confirm healing before removal. Some surgeons remove at 7-10 days without imaging; others prefer imaging at 10-14 days. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "pain",
+    "question": "Is urinary incontinence normal after radical prostatectomy?",
+    "answer": "Yes, incontinence is very common and a major quality-of-life concern. NORMAL TIMELINE: immediately after catheter removal — almost all men have some incontinence. Weeks 1-4: 3-5 pads/day. Months 1-3: gradual improvement, 1-3 pads. Months 3-6: significant improvement, 0-1 pads. Month 6-12: most achieve good continence (0-1 safety pad). By 12 months: 80-95% acceptable continence. KEY: Kegel exercises are CRITICAL — start before surgery if possible, resume 2-4 weeks after catheter removal. 5-20% may have persistent mild stress incontinence. 2-5% may need sling or artificial sphincter. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "sexual_health",
+    "question": "Will radical prostatectomy affect my erections?",
+    "answer": "ED is the most common long-term side effect. RATES: bilateral nerve-sparing: 30-50% ED; unilateral: 50-70%; non-nerve-sparing: 70-90%+. Age matters (<60: better; >70: worse). RECOVERY: erections may start returning 3-18 months, maximum at 18-24 months (some improvement up to 36-48 months). PENILE REHABILITATION: your surgeon may recommend early PDE5 inhibitors (sildenafil/tadalafil), vacuum devices, or injection therapy to promote blood flow. Orgasm is still possible without erections, though you will have dry orgasms. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "sexual_health",
+    "question": "Will I still ejaculate after radical prostatectomy?",
+    "answer": "No. After radical prostatectomy you will not produce ejaculate because the prostate and seminal vesicles (which produce 90%+ of semen) are removed. You will have dry orgasms — orgasm sensation without fluid. This is permanent. You may still feel orgasm pleasure, though it may feel different initially. Some men report small amounts of pre-ejaculatory fluid. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "fertility",
+    "question": "Will radical prostatectomy affect my fertility?",
+    "answer": "Yes, radical prostatectomy causes permanent infertility because the prostate and seminal vesicles are removed and the vas deferens are cut. There is no ejaculate. If you wish to have biological children, you MUST bank sperm BEFORE surgery. After surgery, sperm retrieval (micro-TESE) is possible but requires a separate procedure and IVF/ICSI. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from radical prostatectomy?",
+    "answer": "PHYSICAL: hospital 1-2 days (robotic) or 2-4 days (open), catheter 7-14 days, desk work 2-4 weeks, full activities 6-8 weeks. CONTINENCE: 3-12 months. ERECTILE FUNCTION: 6-24+ months. ONCOLOGIC: first PSA at 6-8 weeks (should be undetectable <0.1 ng/mL), then every 3-6 months for 5 years, then annually. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "follow_up",
+    "question": "What follow-up do I need after radical prostatectomy for cancer?",
+    "answer": "CRITICAL: PSA blood test at 6-8 weeks, then every 3-6 months for 2-5 years, then every 6-12 months for years 5-10, then annually. PSA should be undetectable (<0.1 ng/mL). Two consecutive rising values suggests biochemical recurrence — report to oncology team. Additional treatment (radiation, hormone therapy) may be recommended. Pathology results discussed at first follow-up. Source: AUA, EAU, NCCN."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "activity",
+    "question": "When can I resume normal activities after radical prostatectomy?",
+    "answer": "ROBOTIC: walking day 1, stairs day 2-3, desk work 2-3 weeks, driving 1-2 weeks (off opioids), light exercise 3-4 weeks, heavy lifting (>10 lbs) after 6 weeks, strenuous exercise 6-8 weeks. OPEN: similar but add 1-2 weeks to each. Swimming/baths: after catheter out and incisions healed (3-4 weeks). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "medications",
+    "question": "What pain medications should I take after radical prostatectomy?",
+    "answer": "ROBOTIC: opioids for 2-5 days, then acetaminophen 500-1000mg every 6-8h + ibuprofen 400mg every 8h. OPEN: opioids 5-7 days. Stool softener (docusate) from day 1. Tamsulosin may be prescribed for urination after catheter removal. Kegel exercises per surgeon's protocol. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Prostatectomy",
+    "category": "emergency",
+    "question": "When should I seek emergency care after radical prostatectomy?",
+    "answer": "GO TO ER FOR: (1) fever >101.5°F with chills, (2) inability to urinate after catheter removal, (3) heavy bleeding, (4) severe abdominal pain/distension/vomiting (possible ileus), (5) shortness of breath, chest pain, or leg swelling (possible DVT/PE — especially important first 4 weeks), (6) wound opening with drainage, (7) catheter not draining or accidentally pulled out. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "complications",
+    "question": "What complications might develop after radical cystectomy?",
+    "answer": "Radical cystectomy is a major surgery with significant complication rates. EARLY (within 30 days): overall 30-day complication rate 30-65%. Ileus/bowel obstruction (10-20%, most common), UTI/pyelonephritis (5-15%), wound infection/dehiscence (3-10%), urine leak from diversion (3-10%), DVT/PE (2-5%), bleeding requiring transfusion (10-20%), sepsis (2-5%), small bowel obstruction (3-5%). LATE: urinary tract infection (recurrent, 15-30%), metabolic acidosis from bowel segment (common with ileal conduit/neobladder), vitamin B12 deficiency (5-10% long-term, need monitoring), kidney stones (5-10%), ureteroenteric stricture (3-10%), parastomal hernia (5-25% for ileal conduit), neobladder-specific issues (urinary retention, incontinence). 90-day mortality: 2-5%. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "recovery",
+    "question": "What is the typical recovery timeline after radical cystectomy?",
+    "answer": "HOSPITAL: 5-10 days (open) or 4-7 days (robotic). BOWEL RECOVERY: ileus is common — flatus typically returns by day 3-5, and diet is advanced from clear liquids to regular. STENTS: ureteral stents emerge from the stoma (ileal conduit) or through a catheter (neobladder); removed at 2-3 weeks. DRAINS: surgical drains removed when output is low (usually 5-10 days). CATHETER (neobladder): Foley stays 2-4 weeks to allow healing. HOME RECOVERY: light activities week 2-4, desk work 4-6 weeks, heavy lifting/strenuous activity 8-12 weeks, full recovery 3-6 months. Many patients take 3-6 months to feel truly back to normal. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "diet",
+    "question": "What dietary changes should I expect after radical cystectomy?",
+    "answer": "INITIAL: clear liquids advancing to regular diet as bowel function returns (may take 3-7 days). POST-DISCHARGE: eat small frequent meals (5-6 per day rather than 3 large), stay well hydrated (2-3 liters/day minimum to maintain urine output), limit high-fat/greasy foods initially. LONG-TERM: metabolic monitoring needed — the bowel segment used for urinary diversion absorbs electrolytes from urine, potentially causing metabolic acidosis. May need sodium bicarbonate supplements. Vitamin B12 supplementation if ileum used (check levels annually after year 3). Avoid excessive salt. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "complications",
+    "question": "What types of urinary diversion are there after radical cystectomy?",
+    "answer": "THREE MAIN TYPES: (1) ILEAL CONDUIT (most common, ~70%): a segment of intestine creates a tube from ureters to a stoma on your abdomen. Urine drains continuously into an external pouch/bag. Pros: simpler surgery, lower complication rate. Cons: external bag, body image concerns. (2) CONTINENT CUTANEOUS DIVERSION (Indiana pouch, ~5%): internal pouch made from bowel, catheterized through a stoma every 4-6 hours. No external bag. Pros: no visible bag. Cons: must self-catheterize, higher revision rate. (3) ORTHOTOPIC NEOBLADDER (~25%): new bladder made from bowel, connected to urethra. You urinate through your natural urethra. Pros: most natural. Cons: not all patients are candidates, nighttime incontinence (20-40%), retention may require self-catheterization (10-20%), longer learning curve. Your surgeon recommends based on cancer location, kidney function, body habitus, motivation, and manual dexterity. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "recovery",
+    "question": "How do I care for my ileal conduit stoma?",
+    "answer": "BASICS: the stoma is the small, pink/red, moist piece of intestine on your abdomen through which urine drains. POUCH CARE: empty pouch when 1/3 to 1/2 full, change entire pouch system every 3-7 days (or sooner if leaking), clean skin around stoma with warm water (no soap residue), use stoma paste/barrier ring to protect skin, measure stoma at each change (it shrinks over first 6-8 weeks). NIGHTTIME: connect pouch to a larger overnight drainage bag. SKIN CARE: redness, irritation, rash around stoma = contact your stoma nurse (ET nurse) — may need barrier products adjusted. A stoma nurse (wound/ostomy/continence nurse) will teach you all of this before discharge. NORMAL: stoma may bleed slightly when wiped (normal), mucus in urine (from bowel lining, normal). CONCERNING: stoma turning dark purple/black (ischemia, seek immediate care), no urine output for 4+ hours, signs of blockage. Source: AUA, Cleveland Clinic, WOCN Society."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "recovery",
+    "question": "How do I manage a neobladder?",
+    "answer": "A neobladder is a new bladder made from your intestine. LEARNING TO URINATE: the neobladder has no sensation of fullness like your natural bladder. You must urinate on a schedule — every 2-3 hours during the day and set alarms at night initially (every 3-4 hours). To void, sit down and relax your pelvic floor, gently increase abdominal pressure (bear down/Valsalva). NIGHTTIME INCONTINENCE: affects 20-40% and may be managed with absorbent underwear, bed pads, or timed voids. SELF-CATHETERIZATION: 10-20% of neobladder patients need intermittent self-catheterization to empty completely. Your surgeon will teach you. MUCUS: the intestinal lining produces mucus — this appears in your urine and is normal. Drink plenty of fluids to prevent mucus plugging. IRRIGATE: you may need to irrigate the neobladder with saline if mucus accumulates. It takes 3-6 months to gain reasonable control and up to 12 months for optimal function. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "sexual_health",
+    "question": "How will radical cystectomy affect my sexual function?",
+    "answer": "MEN: the prostate and seminal vesicles are removed along with the bladder. ED rates: 50-70% (even with nerve-sparing, which is attempted when oncologically safe). Dry orgasm (no ejaculate) is universal. Fertility is affected (sperm banking before surgery is recommended). Nerve recovery may take 12-24 months. Penile rehabilitation similar to radical prostatectomy. WOMEN: the uterus, cervix, anterior vaginal wall, and sometimes ovaries are removed. Vaginal shortening may affect intercourse. Decreased vaginal lubrication. Lubricants and vaginal dilators may be recommended. Discuss reconstruction options. BOTH: sexual counseling is an important part of recovery. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "emergency",
+    "question": "When should I seek emergency care after radical cystectomy?",
+    "answer": "GO TO ER FOR: (1) fever >101.5 degrees F with chills (urosepsis risk is high), (2) no urine output from stoma for 4+ hours or no urine from neobladder catheter, (3) severe abdominal pain/distension/vomiting (possible bowel obstruction), (4) stoma turning dark purple/black, (5) heavy bleeding from stoma or urine, (6) wound opening/drainage, (7) shortness of breath/chest pain/leg swelling (DVT/PE), (8) inability to pass gas or have bowel movements for 3+ days with bloating. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "follow_up",
+    "question": "What follow-up is needed after radical cystectomy for cancer?",
+    "answer": "ONCOLOGIC: CT scan of chest/abdomen/pelvis at 3-6 months, then every 6-12 months for 2-5 years, then annually. Urine cytology if applicable. Blood work (BMP, B12 level) every 6-12 months to monitor for metabolic issues and nutritional deficiencies from bowel use. Renal function monitoring. URINARY DIVERSION: stoma check-ups (ileal conduit), voiding function assessment (neobladder). IMAGING: annual renal ultrasound to monitor for hydronephrosis. Regular stoma clinic visits. Source: AUA, EAU, NCCN, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "activity",
+    "question": "When can I resume normal activities after radical cystectomy?",
+    "answer": "TIMELINE: Weeks 1-2: rest, gentle walking (start in hospital), no lifting >5 lbs. Weeks 2-4: gradually increase walking distance, light household tasks. Weeks 4-8: light activities, desk work usually possible by week 4-6. Weeks 8-12: gradually resume heavier activities, driving when comfortable and off opioids (usually 3-4 weeks). 12+ weeks: full unrestricted activity. Swimming: after stoma is healed and with waterproof pouch covers (ileal conduit) or after incisions healed (neobladder). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "medications",
+    "question": "What medications will I need after radical cystectomy?",
+    "answer": "PAIN: opioids tapered over 1-2 weeks, transition to acetaminophen/ibuprofen. BOWEL: stool softeners (docusate), simethicone for gas. DVT PREVENTION: low-molecular-weight heparin injections for 4 weeks post-op (very important). METABOLIC: sodium bicarbonate tablets if metabolic acidosis develops. VITAMINS: B12 injections/supplements long-term if terminal ileum used. OTHERS: proton pump inhibitor short-term, alpha-blockers if needed for voiding (neobladder). Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Radical Cystectomy",
+    "category": "fever",
+    "question": "At what temperature is a fever dangerous after radical cystectomy?",
+    "answer": "Temperature above 100.4 degrees F (38 degrees C): call your surgeon. Temperature above 101.5 degrees F (38.6 degrees C) or any fever with chills, confusion, rapid heart rate: URGENT — seek emergency care immediately. Urosepsis is a significant risk after cystectomy because bacteria can enter the bloodstream through the urinary diversion. Do not delay. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "complications",
+    "question": "What complications might develop after ureteroscopy?",
+    "answer": "IMMEDIATE: pain/discomfort (very common), hematuria (universal, 1-2 weeks), UTI (2-5%), ureteral injury/perforation (1-3%), stone fragment migration (<2%), urinary retention (<2%). SHORT-TERM: stent-related symptoms if stent placed (flank pain, urgency, frequency, hematuria). LONG-TERM (rare): ureteral stricture (1-3%), persistent fragments requiring repeat procedure (5-10% for larger stones). Success rate: 85-95% for ureteral stones, 70-90% for kidney stones. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "fever",
+    "question": "At what temperature is a fever dangerous after ureteroscopy?",
+    "answer": "Above 100.4°F (38°C): call your surgeon promptly. Above 101.5°F (38.6°C) or any fever with chills: seek EMERGENCY care immediately. Post-ureteroscopy fever may indicate UTI or urosepsis. Risk is higher if the kidney was infected behind an obstructing stone. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "fever",
+    "question": "Should I be alarmed if I have fever or chills after ureteroscopy?",
+    "answer": "Yes. NORMAL: mild elevation up to 100°F (37.8°C) first 24 hours. WARNING: above 100.4°F — call surgeon. URGENT: >101.5°F, shaking chills, rigors, confusion, rapid heartbeat — ER immediately. Urosepsis requires urgent IV antibiotics. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to vomit after ureteroscopy?",
+    "answer": "Occasional nausea/vomiting in the first 24 hours is common from anesthesia and pain meds. Stay hydrated with small sips. Anti-nausea medication (ondansetron/Zofran) may help. WARNING: persistent vomiting beyond 24 hours, inability to keep fluids down, vomiting with fever or severe pain — contact your doctor. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after ureteroscopy?",
+    "answer": "Yes. NORMAL: pink to reddish urine for 1-7 days, up to 2 weeks with a stent. Blood may increase with activity. Drink 2-3L water daily. WARNING: heavy bleeding with large clots, dark red urine not improving with fluids. URGENT: inability to urinate due to clots — seek emergency care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "bleeding",
+    "question": "When is blood in urine expected to resolve after ureteroscopy?",
+    "answer": "WITHOUT stent: typically 2-5 days, up to 1 week. WITH stent: may continue intermittently the entire time the stent is in place. Activity, bowel movements, and end of urination can temporarily worsen hematuria. Drink 2-3L/day. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "bleeding",
+    "question": "What should I do if I see blood clots in urine after ureteroscopy?",
+    "answer": "Small clots can occur normally. Increase fluid intake (3+ liters/day), avoid strenuous activity. WARNING: large clots making it difficult to urinate. URGENT: complete inability to urinate — seek emergency care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "emergency",
+    "question": "What should I do if I cannot urinate after ureteroscopy?",
+    "answer": "This is a MEDICAL EMERGENCY. May be caused by swelling, blood clots, or stone fragments. Go to the ER immediately. You may need a catheter or additional intervention. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to have difficulty urinating after ureteroscopy?",
+    "answer": "Some difficulty is common for the first 1-3 days from urethral irritation and swelling. NORMAL: slight hesitancy, weak stream. With a stent you may feel urgency but have difficulty initiating. TIPS: try warm shower, relax, don't force. WARNING: persistent inability to start a stream — contact your doctor. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after ureteroscopy?",
+    "answer": "Yes, burning (dysuria) is very common for 3-7 days. With a stent, burning may persist until removal. TIPS: drink plenty of water, avoid caffeine/alcohol, take phenazopyridine (AZO/Pyridium, turns urine orange) if prescribed. WARNING: worsening after first week with fever/cloudy urine = possible UTI. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to urinate frequently after ureteroscopy?",
+    "answer": "Yes, especially with a ureteral stent. A stent can cause significant urgency and frequency (every 30-60 minutes) that persists until removal. Without a stent, frequency improves within 3-5 days. TIPS: tamsulosin reduces stent symptoms, stay hydrated, avoid caffeine. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to have bladder spasms after ureteroscopy?",
+    "answer": "Yes. The stent tip in the bladder can irritate the bladder wall, causing sudden cramping/urgency. TREATMENT: anticholinergics (oxybutynin), tamsulosin, acetaminophen/ibuprofen. Spasms resolve after stent removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is flank and groin pain normal after ureteroscopy?",
+    "answer": "Yes. NORMAL: mild to moderate flank and groin pain for days to 2 weeks. With a stent, flank pain during urination (urine reflux up the stent) is very common. TIPS: ibuprofen, tamsulosin. WARNING: severe flank pain with fever = possible infection or obstruction — seek urgent care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "How long will pain last after ureteroscopy?",
+    "answer": "WITHOUT STENT: most pain resolves within 3-7 days. WITH STENT: discomfort persists until removal (1-2 weeks). Some tolerate stents well; others find them very uncomfortable. After stent removal, most symptoms resolve within 24-48 hours. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it fine to be constipated after ureteroscopy?",
+    "answer": "Constipation is common from anesthesia and opioids. Straining can increase pain and bleeding. TREATMENT: docusate 100mg twice daily, fiber 25-30g/day, fluids 2-3L/day, walk regularly. Contact doctor if no bowel movement in 3+ days. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "medications",
+    "question": "What medications should I take for pain after ureteroscopy?",
+    "answer": "FIRST-LINE: ibuprofen 400-600mg every 6-8h with food (excellent for ureteral pain) + acetaminophen 500-1000mg. Opioids for 2-3 days if needed. STENT SYMPTOMS: tamsulosin 0.4mg daily (significantly reduces stent pain), oxybutynin for spasms, phenazopyridine (AZO) for burning. Stool softener with opioids. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "medications",
+    "question": "What should I do if pain persists despite medications after ureteroscopy?",
+    "answer": "Contact your surgeon. Persistent severe pain may indicate obstruction (stone fragment blocking ureter), stent malposition, infection, or ureteral injury. Do NOT increase opioids without medical guidance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "medications",
+    "question": "When can I resume blood-thinning medications after ureteroscopy?",
+    "answer": "Aspirin 81mg: typically 24-48 hours. Warfarin: 24-48 hours with INR monitoring. DOACs: 24-48 hours. Clopidogrel: 5-7 days. Always follow your surgeon's specific instructions. Source: AUA, EAU."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "How much water should I drink after ureteroscopy?",
+    "answer": "At least 2-3 liters (8-12 glasses) daily. This flushes stone fragments, dilutes urine (less pain/burning), prevents clots, and reduces infection risk. Long-term for stone prevention: 2.5-3L/day. Urine should be pale yellow to clear. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Can I drink alcohol after ureteroscopy?",
+    "answer": "Avoid for 48-72 hours and while on opioids (dangerous interaction). Alcohol dehydrates and worsens burning. After a few days, moderate alcohol is okay if well and off prescription pain meds. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "activity",
+    "question": "How soon can I resume activities after ureteroscopy?",
+    "answer": "Light activities: same day or next day. Walking: immediately. Desk work: 1-3 days. Light exercise: 1 week. Strenuous exercise: 1-2 weeks (or after stent removal). Sexual activity: 1-2 weeks. Driving: once off opioids (1-3 days). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "activity",
+    "question": "When can I go back to work after ureteroscopy?",
+    "answer": "Desk work: 1-3 days. Physical/manual labor: 1-2 weeks (stent discomfort can limit physical work). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after ureteroscopy?",
+    "answer": "Once bleeding resolves and you are comfortable, typically 1-2 weeks. With a stent, intercourse is safe but may cause temporary flank discomfort or blood in urine. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "follow_up",
+    "question": "Do I need follow-up after ureteroscopy?",
+    "answer": "Yes. STENT REMOVAL: if placed, MUST be removed (typically 1-2 weeks, sometimes up to 4-6 weeks). DO NOT forget your stent — a forgotten stent causes serious complications (encrustation, infection, kidney damage). IMAGING: follow-up at 2-6 weeks to confirm stone clearance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "pain",
+    "question": "How long should a ureteral stent stay in place?",
+    "answer": "Typically 1-2 weeks for routine ureteroscopy, but can range from 3 days to 6 weeks. Longer for ureteral swelling/injury, large stones, pregnancy, or awaiting further treatment. Stents left >3 months risk encrustation, infection, and difficult removal. NEVER forget your stent — always attend removal appointments. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "recovery",
+    "question": "How is a ureteral stent removed?",
+    "answer": "TWO METHODS: (1) PULL STRING: if a string hangs from the urethra, the doctor removes it by gently pulling — takes seconds, mild discomfort. (2) CYSTOSCOPY: a small flexible scope is inserted under local anesthetic, the stent is grasped and removed — takes 1-2 minutes. Most patients feel relief within hours. You may have frequency/burning for 24-48 hours after removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "complications",
+    "question": "What are common stent-related symptoms?",
+    "answer": "Urgency and frequency (60-80%), flank pain during/after urination from urine reflux (50-70%), hematuria (25-50%), bladder pain/spasms (30-40%), kidney area pain (20-40%). MANAGEMENT: tamsulosin 0.4mg daily (most effective), anticholinergics for spasms, ibuprofen/acetaminophen, adequate hydration. ALL symptoms resolve after stent removal. Source: AUA, Joshi et al. (Stent Symptom Questionnaire), Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "follow_up",
+    "question": "Will I need another surgery after stent placement?",
+    "answer": "Possibly. The stent must be removed. Additional surgery may be needed if stone fragments remain, the stent was placed to relieve obstruction pending definitive treatment, a stricture develops, or new stones form. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "follow_up",
+    "question": "What is a ureteral stent exchange?",
+    "answer": "Replacing an old stent with a new one. Needed when a stent must remain long-term (chronic obstruction, cancer, pregnancy). Stents are exchanged every 3-6 months to prevent encrustation, blockage, and infection. Done as outpatient under local anesthesia. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Can I get another kidney stone after removal?",
+    "answer": "Yes. Stone recurrence is common: about 50% form another within 5-10 years without prevention. With proper dietary changes and medical management, recurrence can be reduced by 50%+. Stone analysis, metabolic workup (24-hour urine), and dietary modifications are important. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Are there medications to prevent kidney stones?",
+    "answer": "Yes, depending on stone type: CALCIUM OXALATE (most common, 70-80%): potassium citrate, thiazide diuretics. URIC ACID (5-10%): potassium citrate, allopurinol. STRUVITE: treat underlying UTI. CYSTINE: potassium citrate, tiopronin. A 24-hour urine collection guides choices. Source: AUA Medical Management of Stones Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "How much water should I drink daily to prevent kidney stones?",
+    "answer": "Enough to produce at least 2.5 liters of urine daily. This typically means 3+ liters (about 100 oz) of fluid. Water is best. Urine should be pale yellow to clear. This single intervention reduces recurrence by 40-50%. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Can I drink coffee, tea, or soft drinks after kidney stones?",
+    "answer": "COFFEE/TEA: moderate consumption (2-3 cups/day) is associated with LOWER stone risk — the fluid volume outweighs oxalate content. CITRUS (lemonade, OJ): beneficial — citrate inhibits stones. SOFT DRINKS: limit sugar-sweetened drinks (increase risk). Cola may increase risk. ALCOHOL: beer/wine in moderation slightly lower risk (fluid volume). Water is best, coffee/tea fine, citrus helpful, limit sugary drinks. Source: AUA, Ferraro et al. (CJASN), Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "What foods should I avoid to prevent kidney stones?",
+    "answer": "For calcium oxalate stones (most common): LIMIT sodium (<2300mg/day), animal protein (6-8 oz/day), high-oxalate foods in excess (spinach, rhubarb, beets, nuts, chocolate). DO NOT restrict calcium — adequate calcium (1000-1200mg/day from food) PREVENTS stones by binding oxalate in the gut. Increase fruits, vegetables, citrus. Source: AUA Stone Guideline, Cleveland Clinic, NIDDK."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Should I take extra vitamins or supplements after kidney stones?",
+    "answer": "CAUTION: some increase risk. AVOID/LIMIT: vitamin C >1000mg/day (converts to oxalate, increases risk 40%), calcium supplements (better from food; take with meals if needed). HELPFUL: potassium citrate (prescription), vitamin D only if deficient. HERBAL: no strong evidence for prevention. Always consult your doctor before starting supplements. Source: AUA Stone Guideline, Cleveland Clinic, Thomas et al. (JAMA Internal Medicine)."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "complications",
+    "question": "What complications might develop after ESWL?",
+    "answer": "COMMON: hematuria (blood in urine, nearly universal for 1-3 days), bruising/skin redness at treatment site (common), flank pain as fragments pass (common, days to weeks). LESS COMMON: steinstrasse (stone fragment 'street' blocking ureter, 2-5%), UTI (2-4%), need for ureteral stent placement (5-10%), need for repeat ESWL or ureteroscopy (15-30% for stones >10mm). RARE: subcapsular renal hematoma (perirenal hematoma, <1% clinically significant but up to 4% on imaging), hypertension (long-term risk debated but generally not considered significant), kidney damage (very rare with modern machines). SUCCESS RATES: 70-90% for stones <10mm, 50-70% for 10-20mm, lower for >20mm or lower pole stones. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "fever",
+    "question": "At what temperature is a fever dangerous after ESWL?",
+    "answer": "Temperature above 100.4°F (38°C): call your doctor. Temperature above 101.5°F (38.6°C) or fever with chills: seek URGENT care. Fever after ESWL may indicate UTI or obstruction by stone fragments with secondary infection. This requires prompt antibiotic treatment. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "fever",
+    "question": "Should I be alarmed if I am having fever or chills after ESWL?",
+    "answer": "Yes. NORMAL: slight temperature elevation first 24 hours from procedure stress. WARNING: fever above 100.4°F — call doctor. URGENT: fever >101.5°F with chills, rigors, or feeling very unwell — emergency care needed (possible infected hydronephrosis if fragments block ureter). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it fine to have vomiting after ESWL?",
+    "answer": "Occasional nausea/vomiting in the first 24 hours is common from anesthesia/sedation. TIPS: small sips of clear fluids, anti-nausea medication. WARNING: persistent vomiting beyond 24 hours, especially with fever or severe pain — contact your doctor. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after ESWL?",
+    "answer": "Yes, blood in urine is nearly universal after ESWL and typically lasts 1-3 days. The shock waves cause minor kidney bruising. NORMAL: pink to light red urine for 1-3 days. TIPS: drink 2-3 liters of water daily. WARNING: heavy bleeding with clots lasting more than a few days. URGENT: inability to urinate due to clots — seek emergency care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "bleeding",
+    "question": "When is the blood in urine expected to resolve after ESWL?",
+    "answer": "Usually within 1-3 days, occasionally up to 1 week. If a stent was placed alongside ESWL, blood may persist until stent removal. Drink plenty of fluids to help clear it. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "bleeding",
+    "question": "What should I do if I see blood clots in urine after ESWL?",
+    "answer": "Small clots can occur. Increase fluid intake, avoid strenuous activity. CONCERNING: significant clots making it difficult to urinate. URGENT: inability to urinate — seek emergency care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "emergency",
+    "question": "What should I do if I cannot urinate after ESWL?",
+    "answer": "This is a MEDICAL EMERGENCY. Stone fragments may be blocking the ureter. Go to the ER immediately. You may need a ureteral stent or catheter placement. Do not wait. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it normal to have difficulty urinating after ESWL?",
+    "answer": "Mild difficulty can occur from swelling or passing fragments. If it persists, contact your doctor. URGENT: complete inability to urinate — ER immediately. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it normal to have a burning sensation when urinating after ESWL?",
+    "answer": "Mild burning can occur for 1-3 days, especially as gritty stone fragments pass. Drink plenty of water. WARNING: persistent burning beyond 3-5 days with cloudy/foul-smelling urine may indicate UTI. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it normal to urinate frequently after ESWL?",
+    "answer": "Yes, frequency can occur as fragments pass and irritate the urinary tract. If a stent was placed, frequency will persist until removal. Should improve within a few days to a week (without stent). Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it normal to have bladder spasms after ESWL?",
+    "answer": "Spasms can occur as stone fragments pass into the bladder. This is normal and temporary. Medications (anticholinergics, tamsulosin) can help. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is having flank and groin pain normal after ESWL?",
+    "answer": "Yes, very common. Flank pain occurs as stone fragments travel down the ureter (renal colic). This can be moderate to severe and come in waves. NORMAL: episodic pain lasting days to weeks as fragments pass. TIPS: ibuprofen is excellent for renal colic, tamsulosin helps fragment passage, use heating pad. WARNING: severe unrelenting pain with fever — seek urgent care (possible obstruction with infection). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "How long will my pain last after ESWL?",
+    "answer": "Flank/treatment site soreness: 1-3 days. Pain from passing stone fragments: days to several weeks depending on stone burden. Some fragments pass painlessly, others cause colicky episodes. After all fragments pass, pain resolves. If significant fragments remain at follow-up, additional treatment may be needed. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "pain",
+    "question": "Is it fine to be constipated after ESWL? What should I do?",
+    "answer": "Constipation can occur from pain medications. Use stool softeners, increase fiber and fluids, walk regularly. Avoid straining. Contact doctor if no bowel movement in 3+ days. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "wound_care",
+    "question": "Is it normal to have redness and bruising over the treatment area after ESWL?",
+    "answer": "Yes. Skin redness and bruising (ecchymosis) at the shock wave entry site (usually the flank/back) is a common and expected side effect. It typically resolves within 5-10 days, similar to any bruise. The bruising reflects the shock wave path through the skin. No specific treatment needed — it heals on its own. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "medications",
+    "question": "What medications should I take for pain after ESWL?",
+    "answer": "FIRST-LINE: ibuprofen 400-600mg every 6-8 hours (excellent for renal colic) + acetaminophen. Opioids for short-term if needed. MEDICAL EXPULSIVE THERAPY: tamsulosin 0.4mg daily (helps relax ureter and aid fragment passage — AUA recommends for distal ureteral stones, may help after ESWL). Stool softener if using opioids. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "medications",
+    "question": "What should I do if pain persists even with medications after ESWL?",
+    "answer": "Contact your doctor. Persistent severe pain may indicate: steinstrasse (column of stone fragments blocking ureter), ureteral obstruction, or infection. You may need imaging and possibly a stent or ureteroscopy. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "medications",
+    "question": "When can I resume my blood-thinning medications after ESWL?",
+    "answer": "CRITICAL: blood thinners are usually stopped BEFORE ESWL (ESWL causes kidney bruising). Aspirin 81mg: typically resume 3-7 days post-ESWL. Warfarin/DOACs: 24-72 hours depending on bleeding and kidney hematoma risk. Clopidogrel: 5-7 days. ALWAYS follow your surgeon's specific instructions and coordinate with the doctor who prescribes the blood thinner. Some surgeons avoid ESWL entirely in patients on blood thinners. Source: AUA, EAU."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "diet",
+    "question": "How much water should I drink after ESWL?",
+    "answer": "Drink 2-3 liters (8-12 glasses) daily to help flush stone fragments. More is better in the first few weeks. Long-term: aim for enough to produce 2.5+ liters of urine daily to prevent new stones. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "diet",
+    "question": "Can I drink alcohol after ESWL?",
+    "answer": "Avoid alcohol for 48 hours post-procedure and while on pain medications. After that, moderate alcohol is generally acceptable if feeling well. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "activity",
+    "question": "How soon can I resume regular activities after ESWL?",
+    "answer": "Light activities: within 1-2 days. Most people feel well enough for desk work within 1-3 days. Strenuous exercise: avoid for 1-2 weeks. Driving: once off opioids (1-2 days). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "activity",
+    "question": "When can I go back to work after ESWL?",
+    "answer": "Most patients return to desk work within 1-3 days. Physical labor: 1-2 weeks. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after ESWL?",
+    "answer": "Once comfortable, typically 1-2 weeks. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "activity",
+    "question": "Are there any activity limitations after ESWL?",
+    "answer": "Avoid heavy lifting and strenuous activity for 1-2 weeks. Gentle walking is encouraged to help stone fragment passage. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from ESWL?",
+    "answer": "Most patients feel recovered within 1-2 weeks. However, stone fragments may continue passing for several weeks. Full stone clearance may take 4-12 weeks depending on stone size and burden. Follow-up imaging confirms clearance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "follow_up",
+    "question": "Do I need follow-up after ESWL?",
+    "answer": "Yes. Follow-up imaging (KUB X-ray, ultrasound, or CT) typically at 2-4 weeks and possibly again at 6-12 weeks to confirm all fragments have passed. Your doctor may check imaging sooner if you have persistent symptoms. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "follow_up",
+    "question": "Will there be any imaging after the ESWL procedure?",
+    "answer": "Yes. Imaging is essential to confirm stone clearance. KUB X-ray or ultrasound is usually done at 2-4 weeks. If fragments remain, additional imaging and possibly repeat ESWL or ureteroscopy may be needed. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "How long does it take to pass stones after ESWL?",
+    "answer": "Small fragments (<4mm) usually pass within days to 2 weeks. Larger fragments (4-6mm) may take 2-6 weeks. Fragments >6mm may not pass on their own. Drinking plenty of water and walking regularly help. Tamsulosin (medical expulsive therapy) may facilitate passage. Follow-up imaging confirms clearance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "Can stone fragments pass without causing pain after ESWL?",
+    "answer": "Yes. Small fragments (sand-like, <2mm) may pass painlessly. You may notice gritty particles in your urine. Larger fragments may cause colicky pain as they travel down the ureter. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "Should I save stone fragments after ESWL?",
+    "answer": "YES! Save any stone fragments you pass by straining your urine through a filter/strainer (your doctor should provide one). Bring fragments to your follow-up appointment. Stone analysis determines composition (calcium oxalate, uric acid, etc.) and guides prevention strategies to reduce recurrence. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "recovery",
+    "question": "How effective is ESWL at treating kidney stones?",
+    "answer": "Success rates depend on stone size, location, and composition. <10mm: 70-90% stone-free (best results). 10-20mm: 50-70%. >20mm: generally NOT recommended (ureteroscopy or PCNL preferred). LOWER POLE stones: 30-60% (less effective due to gravity — fragments have difficulty clearing). HARD STONES (calcium oxalate monohydrate, cystine, brushite): lower success rates. BEST CANDIDATES: stones <15mm in upper/mid kidney or proximal ureter, soft stones (uric acid, calcium oxalate dihydrate), BMI <30. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "follow_up",
+    "question": "What if ESWL doesn't work?",
+    "answer": "If significant fragments remain after ESWL, options include: (1) repeat ESWL (up to 2-3 sessions total), (2) ureteroscopy with laser lithotripsy (higher success rate), (3) PCNL for large residual burden. Your doctor will recommend based on fragment size, location, and your symptoms. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "ESWL",
+    "category": "complications",
+    "question": "How serious is the radiation dose from X-ray during ESWL?",
+    "answer": "The radiation dose from fluoroscopy used during ESWL is low — typically equivalent to a few X-rays (1-5 mSv range). For context, a standard CT scan of the abdomen is about 10 mSv, and natural background radiation is ~3 mSv/year. The dose is considered safe for occasional procedures. If you need multiple ESWL sessions, discuss cumulative radiation with your doctor. Some centers use ultrasound guidance to reduce radiation. Source: AUA, Cleveland Clinic, ACR."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "complications",
+    "question": "What complications might develop after PCNL?",
+    "answer": "COMMON: hematuria (universal, 1-2 weeks), flank pain (from nephrostomy tube and surgery), fever (10-15%, requiring evaluation). LESS COMMON: bleeding requiring transfusion (5-10%), UTI/sepsis (2-5%), pleural injury (pneumothorax/hydrothorax 2-5%, especially for upper pole access), residual stone fragments requiring second-look procedure (10-20%). RARE: bowel injury (<1%), significant renal hemorrhage requiring embolization (0.5-1.5%), renal loss (<0.1%). PCNL is the gold standard for large kidney stones (>20mm), staghorn calculi, and complex lower pole stones. Stone-free rate: 75-90%. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "catheter",
+    "question": "What tubes will I have after PCNL?",
+    "answer": "You will likely have: (1) NEPHROSTOMY TUBE: drains urine from kidney directly through your back/flank — typically removed 1-5 days post-op after clamping trial. (2) FOLEY CATHETER: drains urine from bladder — typically removed 1-2 days. (3) URETERAL STENT (possibly): placed internally, removed at follow-up 1-2 weeks later. Some surgeons do 'tubeless PCNL' (no nephrostomy tube) for select patients. Care: keep tubes secure, clean insertion sites daily, keep drainage bags below kidney/bladder level, report fever, increased pain, or tube dislodgment. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from PCNL?",
+    "answer": "HOSPITAL: 1-3 days (occasionally longer). NEPHROSTOMY TUBE: removed 1-5 days (may be removed before discharge or at follow-up). STENT: removed 1-2 weeks at follow-up. RETURN TO DESK WORK: 1-2 weeks. STRENUOUS ACTIVITY: 4-6 weeks. FULL RECOVERY: 4-6 weeks. Flank incision site may be sore for 2-4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "activity",
+    "question": "When can I resume normal activities after PCNL?",
+    "answer": "Gentle walking: day 1. Desk work: 1-2 weeks. Light exercise: 2-3 weeks. Heavy lifting/strenuous exercise: 4-6 weeks. Sexual activity: 2-4 weeks. Driving: 1-2 weeks (off opioids). Swimming/baths: after tubes removed and incision healed (2-3 weeks). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "emergency",
+    "question": "When should I seek emergency care after PCNL?",
+    "answer": "GO TO ER FOR: (1) fever >101.5°F with chills (infection/sepsis), (2) heavy bleeding from nephrostomy site or in urine, (3) nephrostomy tube falls out in first 48 hours (tract may not yet be mature), (4) severe shortness of breath or chest pain (possible pneumothorax from upper pole access, or DVT/PE), (5) severe abdominal pain, (6) inability to urinate after catheter removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "PCNL",
+    "category": "follow_up",
+    "question": "What follow-up is needed after PCNL?",
+    "answer": "TUBES: nephrostomy tube removal 1-5 days, ureteral stent removal 1-2 weeks. IMAGING: CT or X-ray at 1-4 weeks to assess for residual fragments. If fragments remain, a 'second look' nephroscopy through the same tract may be done. STONE ANALYSIS: fragments are sent for analysis — critical for prevention planning. METABOLIC WORKUP: 24-hour urine collection at 6-8 weeks. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "complications",
+    "question": "What complications might develop after hydrocele surgery?",
+    "answer": "IMMEDIATE: infection (1-5%), hematoma (up to 5%), swelling (universal — scrotum may temporarily be larger than pre-op). SHORT-TERM: bruising (1-3 weeks, may extend to perineum/inner thigh), seroma (fluid collection). LONG-TERM: recurrence (1-2% with excisional hydrocelectomy, up to 5-9% with plication techniques per EAU), chronic pain (rare), testicular atrophy (<1%), wound healing issues. Source: AUA, EAU, Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "fever",
+    "question": "Is it normal to have a fever after hydrocele surgery?",
+    "answer": "NORMAL: slight temperature elevation (up to 100°F/37.8°C) in first 24-48 hours from surgical stress. WARNING: temperature above 100.4°F (38°C) — call your surgeon. URGENT: fever above 101.5°F (38.6°C) with chills or worsening pain — seek emergency care. Fever may indicate wound infection or systemic infection requiring antibiotics. Source: Cleveland Clinic, NHS, AUA."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "fever",
+    "question": "Should I be alarmed if I am having chills after hydrocele surgery?",
+    "answer": "Chills can be a sign of systemic infection and require prompt medical attention. If chills are accompanied by fever above 100.4°F, wound redness, or drainage, contact your surgeon immediately. If fever is above 101.5°F with shaking chills — go to the emergency room. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "pain",
+    "question": "Is having testicular or scrotal pain normal after hydrocele surgery?",
+    "answer": "Yes. NORMAL: moderate pain for 2-7 days (peak days 1-3), significant improvement by 1-2 weeks, mild residual discomfort up to 4-6 weeks. MANAGEMENT: acetaminophen 500-1000mg every 6-8 hours + ibuprofen 400-600mg every 6-8 hours with food, ice packs 20 min on/20 off for first 48-72 hours, scrotal elevation with supportive underwear. WARNING: severe pain that worsens after initial improvement, or pain with firmness/swelling (possible hematoma). Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "complications",
+    "question": "Is scrotal swelling normal after hydrocele surgery?",
+    "answer": "Yes. NORMAL: swelling peaks at 2-4 days post-op and gradually resolves over 4-8 weeks. Some mild swelling may persist up to 3 months. The scrotum may initially look larger than before surgery — this is temporary. TIPS: scrotal elevation with supportive underwear, ice packs first 48-72 hours. WARNING: rapidly increasing swelling with severe pain may indicate a hematoma (blood collection) — contact your surgeon promptly. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "complications",
+    "question": "Is bruising normal after hydrocele surgery?",
+    "answer": "Yes. Bruising lasting 1-3 weeks is normal. It can be extensive, spreading to the perineum, inner thighs, and even the lower penis. Color progression (purple → green → yellow) over days to weeks is the normal healing pattern. This looks alarming but is not dangerous. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "wound_care",
+    "question": "Is it normal to see yellow fluid from the scrotum after hydrocele surgery?",
+    "answer": "NORMAL: small amounts of clear-to-yellowish (serous) drainage from the incision for 2-5 days. This is normal wound healing fluid. CONCERNING: thick, cloudy, purulent (pus-like), or foul-smelling drainage at any time may indicate infection — contact your surgeon. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "wound_care",
+    "question": "Is it normal to see bloody fluid from the scrotum after hydrocele surgery?",
+    "answer": "NORMAL: light blood-tinged drainage for the first 24-48 hours. CONCERNING: increasing drainage after 48 hours, or persistent bloody drainage beyond 7 days. Heavy or pulsatile bleeding — apply gentle pressure and seek medical attention. Source: Mayo Clinic, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "wound_care",
+    "question": "What does an infected wound look like after hydrocele surgery?",
+    "answer": "Signs of wound infection: increasing redness/warmth spreading beyond 1 cm from incision edges, purulent (thick yellow/green) or foul-smelling discharge, fever above 100.4°F (38°C), increasing pain after initial improvement (pain should be getting better not worse), red streaking from wound toward groin (lymphangitis — seek immediate care). WHEN TO CALL: any of these signs warrant contacting your surgeon. Source: Mayo Clinic, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "wound_care",
+    "question": "How can I prevent wound infection after hydrocele surgery?",
+    "answer": "Keep incision clean and dry for 24-48 hours. After 48 hours, gently clean daily with mild soap and water, pat dry. Apply clean dressing as directed. Do not apply ointments/creams unless instructed. Avoid baths/pools/hot tubs until wound fully healed (2-4 weeks). Wear clean, supportive underwear. Wash hands before touching the area. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "pain",
+    "question": "How long will my pain last after hydrocele surgery?",
+    "answer": "Moderate pain typically lasts about 1 week. Mild discomfort may persist for several more weeks. Most patients transition from prescription pain medication to over-the-counter by day 3-5. Scrotal support and ice packs significantly help comfort. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "pain",
+    "question": "Is it fine to be constipated after hydrocele surgery?",
+    "answer": "Constipation is common from anesthesia and opioid pain medications. IMPORTANT: straining can increase scrotal swelling and pain. TREATMENT: docusate sodium (stool softener) 100mg twice daily, high-fiber diet (25-30g/day), drink 2-2.5 liters daily, walk regularly. MiraLAX if stool softeners insufficient. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "medications",
+    "question": "What medications should I take for pain after hydrocele surgery?",
+    "answer": "FIRST-LINE: acetaminophen 500-1000mg every 6-8 hours + ibuprofen 400-600mg every 6-8 hours with food (can alternate). SHORT-TERM: opioids if needed (2-3 days). AVOID: aspirin for 1-2 weeks (bleeding risk). Always take stool softeners with opioids. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "medications",
+    "question": "How long can I use ice packs after hydrocele surgery?",
+    "answer": "Use ice packs for the first 48-72 hours: 20 minutes on, 20 minutes off. Always wrap ice in a cloth or towel — never directly on skin. Ice reduces swelling and pain significantly. After 72 hours, ice is less beneficial but can still be used for comfort. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "medications",
+    "question": "When can I resume blood-thinning medications after hydrocele surgery?",
+    "answer": "Aspirin 81mg: typically 24-48 hours post-op. Warfarin/DOACs: 24-48 hours. Clopidogrel: 5-7 days. Always confirm with BOTH your surgeon and the prescribing physician. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "diet",
+    "question": "How much water should I drink after hydrocele surgery?",
+    "answer": "2-2.5 liters (8-10 glasses) daily. Extra hydration is especially important if taking opioid pain medications (to help prevent constipation). Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "diet",
+    "question": "Can I drink alcohol after hydrocele surgery?",
+    "answer": "Avoid alcohol for 48-72 hours post-op (anesthesia interaction). Do NOT drink alcohol while taking opioid pain medications (dangerous interaction). Moderate alcohol after 1-2 weeks when off prescription pain meds. Source: NHS, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "activity",
+    "question": "How soon can I resume regular activities after hydrocele surgery?",
+    "answer": "TIMELINE: First 24-48 hours: bed rest with scrotal elevation. Day 1+: walking. Weeks 1-2: light activities, no strenuous exertion. Weeks 4-6: no heavy lifting >10 lbs or strenuous exercise. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "activity",
+    "question": "When can I go back to working out after hydrocele surgery?",
+    "answer": "No strenuous exercise, heavy lifting (>10 lbs), or groin-straining activities for 4-6 weeks. Light walking is encouraged from day 1. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "activity",
+    "question": "When can I go back to work after hydrocele surgery?",
+    "answer": "Sedentary/desk work: 1-2 weeks. Physical/manual labor: 4-6 weeks. Source: NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after hydrocele surgery?",
+    "answer": "Abstain for 2-4 weeks to allow healing. Some sources recommend 2-3 weeks (Cleveland Clinic), others 4 weeks (Mayo Clinic). Follow your surgeon's specific guidance. Resume when comfortable. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from hydrocele surgery?",
+    "answer": "Most patients feel significantly better by 2-3 weeks. Full recovery: 4-6 weeks. Complete swelling resolution may take up to 8-12 weeks. Source: Cleveland Clinic, NHS, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "recovery",
+    "question": "When can I shower or bathe after hydrocele surgery?",
+    "answer": "Shower: 24-48 hours post-op (let water run over incision, don't scrub, pat dry). Avoid baths, pools, hot tubs: 2-4 weeks until wound is fully healed. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "recovery",
+    "question": "When will stitches be removed after hydrocele surgery?",
+    "answer": "Dissolvable sutures: dissolve on their own in 2-4 weeks. Non-absorbable sutures: removed at follow-up (7-14 days). Steri-Strips/tape: fall off in 7-10 days — don't peel them early. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "recovery",
+    "question": "What should I wear after hydrocele surgery?",
+    "answer": "Wear snug, supportive underwear (briefs, not boxers) or an athletic supporter (jockstrap) for 1-4 weeks. This provides scrotal support, reduces swelling, and improves comfort. Wear 24/7 initially, including while sleeping, for the first 1-2 weeks. Source: Cleveland Clinic, NHS, Mayo Clinic."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "follow_up",
+    "question": "Do I need follow-up after hydrocele surgery?",
+    "answer": "Yes. First visit: 1-2 weeks (wound check, suture removal if needed). Second visit: 4-6 weeks (healing assessment). Contact surgeon sooner if concerning symptoms develop. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "follow_up",
+    "question": "Will the hydrocele come back after surgery?",
+    "answer": "Recurrence is uncommon: 1-2% with excisional hydrocelectomy (most common technique), 5-9% with plication techniques (Lord's plication). If recurrence occurs, repeat surgery can be performed. Source: Mayo Clinic, EAU."
+  },
+  {
+    "procedure": "Hydrocele Surgery",
+    "category": "fertility",
+    "question": "Is my fertility affected by hydrocele surgery?",
+    "answer": "Fertility is rarely affected. The risk of damage to the vas deferens or epididymis is <1%. In some cases, a large hydrocele can impair fertility by raising scrotal temperature, so surgery may actually improve fertility. Source: AUA, UrologyHealth.org."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "complications",
+    "question": "What complications might develop after varicocele repair?",
+    "answer": "VARIES BY TECHNIQUE. MICROSURGICAL SUBINGUINAL (gold standard): hydrocele formation 0.4-1%, recurrence 0.4-2%, testicular artery injury <1%, infection 1-3%, hematoma 2-3%. INGUINAL (non-micro): hydrocele 3-7%, recurrence 5-15%, artery injury 1-5%. LAPAROSCOPIC: hydrocele 5-10%, recurrence 3-7%. RETROPERITONEAL: hydrocele 7-10%, recurrence 10-15%. Other: chronic pain (5-10%), testicular atrophy (<1% microsurgical). Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "pain",
+    "question": "How long will scrotal pain last after varicocele repair?",
+    "answer": "Significant pain: 3-7 days (mild to moderate). Mild discomfort: 1-2 weeks. Pain is typically less than hydrocele surgery. Microsurgical approach may have less pain than open inguinal. MANAGEMENT: acetaminophen + ibuprofen, ice packs first 48 hours, scrotal support. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "complications",
+    "question": "Is scrotal swelling normal after varicocele repair?",
+    "answer": "Yes, some swelling for 1-2 weeks. IMPORTANT: complete resolution of the pre-operative varicocele swelling (the \"bag of worms\" feeling) takes 3-6 months as the dilated veins thrombose, scar, and are reabsorbed. A firm or hard area above the testicle is normal — this represents the ligated veins. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "activity",
+    "question": "When can I resume normal activities after varicocele repair?",
+    "answer": "MICROSURGICAL: light activities 2-3 days, desk work 3-5 days, strenuous exercise 2-3 weeks, full recovery 2-3 weeks. OTHER APPROACHES: light activities 5-7 days, desk work 1 week, strenuous exercise 3-4 weeks, full recovery 3-4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after varicocele repair?",
+    "answer": "Microsurgical: 1-2 weeks. Other approaches: 2-3 weeks. Resume when comfortable. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "follow_up",
+    "question": "What follow-up is needed after varicocele repair?",
+    "answer": "WOUND CHECK: 1-2 weeks. FERTILITY patients: semen analysis at 3-4 months and 6 months post-op (spermatogenesis takes ~72-74 days). Ultrasound if recurrence suspected. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "fertility",
+    "question": "Will varicocele repair improve my fertility?",
+    "answer": "LIKELY YES: 60-80% of men show improvement in at least one semen parameter after varicocelectomy. Average improvements: sperm concentration increases by 9.7-12 million/mL, motility increases 9-11 percentage points. TIME: initial improvement at 3-4 months, maximum at 6-12 months (spermatogenesis cycle ≈72-74 days). Spontaneous pregnancy rates: 30-50% within 1-2 years. Microsurgical approach has the best fertility outcomes. Source: AUA Best Practice Statement on Varicocele, EAU."
+  },
+  {
+    "procedure": "Varicocele Repair",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from varicocele repair?",
+    "answer": "Microsurgical: 2-3 weeks. Open inguinal/laparoscopic: 3-4 weeks. Full varicocele resolution (vein reabsorption): 3-6 months. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "complications",
+    "question": "What complications might develop after testicular biopsy?",
+    "answer": "Testicular biopsy is a minor procedure. COMMON: mild pain (2-5 days), mild swelling (2-5 days), minor bruising (5-10 days). UNCOMMON: infection (1-3%), hematoma (<2%), testicular damage (very rare with proper technique). There is minimal risk to fertility or hormone production. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "pain",
+    "question": "How long will pain last after testicular biopsy?",
+    "answer": "Mild pain for 2-5 days, managed with acetaminophen/ibuprofen. Most men need only OTC pain relief. Ice packs (20 min on/off) for the first 24 hours help. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "activity",
+    "question": "When can I resume activities after testicular biopsy?",
+    "answer": "Desk work: 2-3 days. Physical labor: 1-2 weeks. Strenuous exercise: 1-2 weeks. Sexual activity: 1-2 weeks. Supportive underwear for 3-7 days. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from testicular biopsy?",
+    "answer": "Full recovery: 1-2 weeks. Sutures dissolve in 1-3 weeks. Shower safe after 24 hours, baths after 5-7 days. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Testicular Biopsy",
+    "category": "follow_up",
+    "question": "When will I get biopsy results?",
+    "answer": "Results typically take 3-7 business days. Complex analyses (such as for micro-TESE or rare conditions) may take 1-3 weeks. Your doctor will schedule a follow-up to discuss results. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "complications",
+    "question": "What complications might develop after orchiectomy?",
+    "answer": "IMMEDIATE: bleeding/hematoma (2-5%), infection (2-3%), wound dehiscence (<2%). SHORT-TERM: significant bruising (2-4 weeks, may spread extensively), seroma. For RADICAL (inguinal) approach: ilioinguinal nerve injury causing numbness/pain in groin/inner thigh (5-25%). LONG-TERM: chronic pain at incision site (5-10%), phantom testicular pain (rare), hormonal changes (see separate entry). Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "pain",
+    "question": "How long will pain last after orchiectomy?",
+    "answer": "Moderate pain for 3-7 days (may need opioids for 3-5 days). Significant improvement by 1-2 weeks. Mild discomfort up to 4-6 weeks. INGUINAL (radical) approach: incision in groin may cause pulling/discomfort for 4-6 weeks. SCROTAL (simple): typically less painful. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "complications",
+    "question": "Is swelling and bruising normal after orchiectomy?",
+    "answer": "Yes. Swelling: moderate to significant for 2-6 weeks. Bruising: 2-4 weeks, may spread to scrotum, inner thighs, and perineum. This can look alarming but is normal. Scrotal elevation with supportive underwear and ice packs (first 48-72 hours) help. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "activity",
+    "question": "When can I resume normal activities after orchiectomy?",
+    "answer": "Bed rest with scrotal elevation: first 24-48 hours. Walking: day 1-2. Desk work: 1-2 weeks. No lifting >10 lbs: 4-6 weeks. Physical labor: 4-6 weeks. Sexual activity: 3-4 weeks. Strenuous exercise: 4-6 weeks. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from orchiectomy?",
+    "answer": "Physical recovery from surgery: 4-6 weeks. If followed by chemotherapy or radiation for cancer, overall recovery is longer. Sutures: absorbable dissolve 2-6 weeks; non-absorbable staples removed 7-14 days. Shower: 24-48 hours. Baths: 2-4 weeks. Supportive underwear: 2-4 weeks (24/7 first 1-2 weeks, including sleeping). Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "follow_up",
+    "question": "What follow-up is needed after orchiectomy?",
+    "answer": "WOUND: 1-2 weeks (wound check, staple/suture removal). FOR CANCER: tumor markers (AFP, beta-hCG, LDH) at 4-6 weeks, CT scan per staging guidelines, long-term surveillance schedule (every 3-6 months for years 1-2, then less frequently). Pathology results discussed at first follow-up. Source: AUA, EAU, NCCN."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "hormonal",
+    "question": "Will removing one testicle affect my testosterone and hormones?",
+    "answer": "UNILATERAL ORCHIECTOMY: the remaining testicle usually compensates and produces enough testosterone. 85-95% of men maintain normal testosterone levels. 5-15% may develop low testosterone (hypogonadism), especially if the remaining testicle has pre-existing issues. CHECK: testosterone blood test at 3-6 months post-op, then annually. SYMPTOMS OF LOW TESTOSTERONE: fatigue, decreased libido, erectile dysfunction, mood changes, hot flashes, loss of muscle mass. If low, testosterone replacement therapy (TRT) can be prescribed. BILATERAL ORCHIECTOMY: causes surgical castration — testosterone drops to very low levels within 24 hours. TRT is REQUIRED (unless the purpose was androgen deprivation for prostate cancer). TRT options: injections (testosterone cypionate/enanthate every 1-2 weeks), topical gel, patch, or pellets. This is lifelong therapy. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "sexual_health",
+    "question": "Will orchiectomy affect my sexual function?",
+    "answer": "UNILATERAL: 85-90% maintain normal erectile function, libido, and orgasm. BILATERAL WITHOUT TRT: significant erectile dysfunction, markedly decreased libido, inability to ejaculate in most cases. BILATERAL WITH ADEQUATE TRT: most maintain satisfactory sexual function (erections, libido, orgasm). Ejaculate volume may be reduced. A testicular prosthesis (silicone implant) can be placed for cosmetic appearance if desired. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiectomy",
+    "category": "fertility",
+    "question": "Will orchiectomy affect my fertility?",
+    "answer": "UNILATERAL: the remaining testicle can produce sperm. HOWEVER, in testicular cancer patients, the other testicle often has impaired spermatogenesis — 50-60% have abnormal semen parameters even before orchiectomy. STRONG RECOMMENDATION: bank sperm BEFORE orchiectomy if you desire future children. Post-op semen analysis at 6-12 months for men wanting fertility. BILATERAL: permanent infertility (azoospermia). Sperm banking MUST be done before surgery if fertility is desired. Source: AUA, EAU, NCCN."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "complications",
+    "question": "What complications might develop after orchiopexy?",
+    "answer": "TESTICULAR ATROPHY (most significant risk): primary orchiopexy 2-5%, re-do surgery up to 10-15%, Fowler-Stephens single-stage 10-20%, two-stage 5-10%. TESTICULAR RE-ASCENT/RETRACTION: 2-5%. INFECTION: 1-3%. HEMATOMA: 2-3%. WOUND DEHISCENCE: <2%. LONG-TERM: even after successful orchiopexy, malignancy risk is 2-3x higher than general population (though orchiopexy before age 1-2 reduces risk significantly). Regular testicular self-exams are important. Source: AUA, EAU."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "pain",
+    "question": "How long will pain last after orchiopexy?",
+    "answer": "Mild to moderate pain for 3-7 days. Significant improvement by 1 week. Mild discomfort up to 4 weeks, especially at inguinal incision site. Children and adults: acetaminophen and ibuprofen are first-line. Opioids rarely needed beyond 1-2 days. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "activity",
+    "question": "When can I resume activities after orchiopexy?",
+    "answer": "CHILDREN: no rough play, bicycle riding, or straddle toys for 2-4 weeks. School: 3-7 days. Running/sports: 3-4 weeks. Bathing: sponge baths for 48 hours, then gentle tub baths okay. ADULTS: desk work 3-7 days, physical labor 4-6 weeks, strenuous exercise 4-6 weeks, sexual activity 3-4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "recovery",
+    "question": "How long until full recovery from orchiopexy?",
+    "answer": "Most children return to normal activities within 2-3 weeks, full recovery by 4-6 weeks. Adults similar. Incision healing: 2-4 weeks. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "follow_up",
+    "question": "What follow-up is needed after orchiopexy?",
+    "answer": "1-2 weeks: wound check. 6 weeks: testicular position and size assessment. 6 months: ultrasound to assess testicular viability and position. ANNUALLY through puberty and beyond: testicular exam (malignancy risk remains 2-3x even after successful orchiopexy). Teach testicular self-examination from puberty onward. Source: AUA, EAU."
+  },
+  {
+    "procedure": "Orchiopexy",
+    "category": "fertility",
+    "question": "Will orchiopexy affect fertility?",
+    "answer": "UNILATERAL undescended testis: ~80-90% normal paternity rates if orchiopexy is performed. BILATERAL: fertility is reduced (30-65% paternity rates), with timing of surgery being critical — orchiopexy by age 1-2 gives the best outcomes. Orchiopexy aims to PRESERVE fertility by moving the testicle to the cooler scrotal environment. Delay in treatment is associated with decreased spermatogenic potential. Source: AUA, EAU."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "complications",
+    "question": "What complications might develop after vasectomy?",
+    "answer": "COMMON: pain/discomfort (mild, 2-7 days), swelling/bruising (1-2 weeks). LESS COMMON: hematoma (1-6%, lower with no-scalpel 1-2%), infection (1-4%), sperm granuloma (symptomatic 2-3%), epididymitis (1-3%). LONG-TERM: post-vasectomy pain syndrome (PVPS — significant chronic pain needing treatment 1-2%, mild discomfort up to 5-15%). RARE: failed vasectomy/recanalization (0.03-1%). Source: AUA Vasectomy Guideline, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "fever",
+    "question": "At what temperature is a fever concerning after vasectomy?",
+    "answer": "Above 100.4°F (38°C): contact your doctor. Fever with redness, swelling, or warmth at incision may indicate infection. URGENT: fever >101°F with chills — seek prompt care. Source: AUA, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "pain",
+    "question": "Is scrotal pain and swelling normal after vasectomy?",
+    "answer": "Yes. NORMAL: mild to moderate pain for 2-7 days, swelling and bruising 1-2 weeks. Peak discomfort days 2-3. MANAGEMENT: ibuprofen 400-600mg every 6-8h (preferred), acetaminophen, ice packs 15-20 min on/off for 48-72 hours (frozen peas work well), snug supportive underwear, rest. WARNING: rapidly increasing swelling, severe pain, or growing hard lump (possible hematoma) — contact surgeon. Source: AUA Vasectomy Guideline, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "medications",
+    "question": "What pain medications should I take after vasectomy?",
+    "answer": "FIRST-LINE: ibuprofen 400-600mg every 6-8h with food (preferred — also reduces inflammation). Acetaminophen 500-1000mg as supplement. AVOID: aspirin for 48-72 hours. Opioids rarely needed. Source: AUA Vasectomy Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "medications",
+    "question": "How long can I use ice packs after vasectomy?",
+    "answer": "15-20 minutes on, 15-20 off, for the first 48-72 hours. Frozen peas make excellent conforming ice packs. Always wrap in cloth. After 72 hours, use as needed. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "activity",
+    "question": "How soon can I resume activities after vasectomy?",
+    "answer": "Rest and ice: first 24-48 hours. Light walking: immediately. Desk work: 1-3 days. Light physical activity: 3-5 days. Strenuous exercise/heavy lifting: 1-2 weeks. Swimming/baths: 5-7 days. Driving: 2-3 days when comfortable. Source: AUA, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after vasectomy?",
+    "answer": "Most doctors recommend waiting at least 7 days. CRITICAL: you are NOT sterile immediately. You MUST use contraception until semen analysis confirms zero sperm (azoospermia). This requires at least 20 ejaculations AND 8-16 weeks, then a lab semen analysis. Do NOT assume sterility without confirmed test. Source: AUA Vasectomy Guideline, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "sexual_health",
+    "question": "When am I considered sterile after vasectomy?",
+    "answer": "After semen analysis shows azoospermia (zero sperm). TIMING: at least 8-16 weeks AND 20+ ejaculations. AUA accepts a single azoospermic sample. Until confirmed, use birth control. About 1 in 2000 vasectomies fail due to late recanalization even after confirmed azoospermia (0.03-0.05%). Source: AUA Vasectomy Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "sexual_health",
+    "question": "Will vasectomy affect my sexual function?",
+    "answer": "NO. Vasectomy does NOT affect: testosterone (testes produce it normally), libido, erections, orgasm, or ejaculate appearance/volume (only 2-5% of semen is sperm — the rest from prostate/seminal vesicles is unaffected). The only change: semen no longer contains sperm. Source: AUA Vasectomy Guideline, Mayo Clinic, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "follow_up",
+    "question": "Can a vasectomy be reversed?",
+    "answer": "Yes, but success declines with time. PATENCY/PREGNANCY RATES by interval: <3 years: 97%/76%. 3-8 years: 88%/53%. 9-14 years: 79%/44%. >15 years: 71%/30%. Reversal is microsurgical (2-4 hours). IMPORTANT: vasectomy should be considered PERMANENT. Reversal is expensive, rarely covered by insurance, and not guaranteed. Source: AUA, Belker et al., Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from vasectomy?",
+    "answer": "Most men feel normal within 1-2 weeks. Pain/swelling peak at 2-3 days and gradually resolve. Full wound healing: 1-2 weeks. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "wound_care",
+    "question": "How do I care for the incision after vasectomy?",
+    "answer": "Keep clean and dry 48 hours. After 48h: gentle shower, pat dry. Avoid baths/hot tubs/swimming 5-7 days. Snug supportive underwear 48-72h+. Small gauze inside underwear for minor drainage. No-scalpel technique: puncture heals without stitches. Source: Cleveland Clinic, NHS, Mayo Clinic."
+  },
+  {
+    "procedure": "Vasectomy",
+    "category": "follow_up",
+    "question": "What follow-up is needed after vasectomy?",
+    "answer": "Most important: semen analysis at 8-16 weeks (or after 20+ ejaculations) to confirm sterility. Some providers recheck at 6 months. CRITICAL: do not skip this — unconfirmed vasectomy may fail. Source: AUA Vasectomy Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "complications",
+    "question": "What complications might develop after adult circumcision?",
+    "answer": "COMMON: bleeding (1-5%, most common), infection (1-4%), swelling (universal, peaks 48-72h). LESS COMMON: meatal stenosis (2-3%), wound dehiscence (1-3%), hematoma (1-2%), poor cosmetic result (1-5%). RARE: glans injury (<1%). Source: AUA, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "pain",
+    "question": "How long will pain last after adult circumcision?",
+    "answer": "DAYS 1-7: most significant, especially first 3 days. WEEKS 1-2: moderate discomfort, nocturnal erections can cause significant pain (try emptying bladder before bed). WEEKS 2-4: mild residual sensitivity as glans adjusts. MEDICATION: acetaminophen/ibuprofen first-line. Avoid aspirin 48-72 hours. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "complications",
+    "question": "Is swelling normal after circumcision?",
+    "answer": "Yes. Swelling peaks at 48-72 hours. The glans may appear swollen, shiny, and reddish-purple initially — this is normal. Resolves over 2-4 weeks, some up to 6 weeks. A swollen band behind the glans is common and resolves. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after circumcision?",
+    "answer": "A small amount of blood at the tip/on toilet paper is possible for the first 24-48 hours from the surgical site. This should be brief and minor. Persistent blood IN the urine stream is NOT typical and should be evaluated. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "pain",
+    "question": "Is it normal to have difficulty urinating after circumcision?",
+    "answer": "Mild difficulty from swelling around the meatus is temporary and resolves as swelling decreases. TIP: urinate in a warm shower. WARNING: persistent difficulty, very thin stream, or inability to urinate — contact your surgeon (possible meatal stenosis). Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "pain",
+    "question": "Would an erection affect the sutures after circumcision?",
+    "answer": "Erections can cause discomfort and pulling but typically do NOT break sutures. They are designed to withstand natural stretch. TIPS: empty bladder before bed, wear snug underwear. Avoid sexual stimulation for 2 weeks. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "medications",
+    "question": "What medications can I take for pain after circumcision?",
+    "answer": "RECOMMENDED: acetaminophen 500-1000mg every 6-8h and/or ibuprofen 400-600mg every 6-8h with food. AVOID aspirin 48-72 hours. Opioids rarely needed. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "wound_care",
+    "question": "How do I care for the wound after circumcision?",
+    "answer": "Dressing removed 24-48 hours. Apply petroleum jelly (Vaseline) on glans and suture line to prevent sticking to underwear. Gentle warm water cleaning in shower after 24-48h, no soap directly on wound, pat dry gently. No baths/pools/hot tubs 2-3 weeks. Loose clothing. Source: Mayo Clinic, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "activity",
+    "question": "When can I resume activities after circumcision?",
+    "answer": "Desk work: 2-3 days. Light physical work: 1-2 weeks. Heavy exercise/lifting: 4-6 weeks. Sexual activity: 4-6 weeks (must wait until fully healed). Cycling: 4-6 weeks. Swimming/baths: 2-3 weeks. Source: NHS, Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "recovery",
+    "question": "When will stitches dissolve after circumcision?",
+    "answer": "Absorbable sutures dissolve in 2-4 weeks. They may fall off as small hard knots — normal. Non-absorbable removed at 7-14 days follow-up. Contact surgeon if sutures persist beyond 4 weeks. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from circumcision?",
+    "answer": "Cosmetic healing: 2-3 weeks. Full functional recovery: 4-6 weeks. Scar maturation continues 6-12 months (fades from red/pink to lighter). Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "recovery",
+    "question": "What should I wear after circumcision?",
+    "answer": "Loose-fitting underwear or clothing to reduce friction. Apply petroleum jelly to prevent glans sticking to fabric. Some prefer snug briefs for support — either works. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "sexual_health",
+    "question": "Will circumcision affect my sexual sensitivity?",
+    "answer": "Large studies (including RCTs) show NO significant adverse effect on sexual pleasure or function. Some men report mildly decreased glans sensitivity over time as glans keratinizes. Men circumcised for phimosis often report improved satisfaction. Consensus: no significant negative impact. Source: AUA, Cleveland Clinic, Tian et al. 2013 meta-analysis."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "fertility",
+    "question": "Is my fertility affected by circumcision?",
+    "answer": "No. Circumcision has no effect on fertility, sperm production, or reproductive function. Source: AUA."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "follow_up",
+    "question": "Will phimosis or balanitis come back after circumcision?",
+    "answer": "PHIMOSIS: cannot recur after complete circumcision (foreskin is removed). BALANITIS: risk reduced ~68% but not impossible from non-foreskin causes (contact dermatitis, yeast). Easily treatable. Source: AUA, Morris et al."
+  },
+  {
+    "procedure": "Circumcision",
+    "category": "follow_up",
+    "question": "Do I need follow-up after circumcision?",
+    "answer": "Follow-up at 1-2 weeks to check healing and remove stitches if non-absorbable. Contact doctor sooner for signs of infection, excessive bleeding, or wound opening. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "complications",
+    "question": "What complications might develop after penile prosthesis surgery?",
+    "answer": "INFECTION: without antibiotic coating 3-5%, WITH coating 0.7-1.6% primary (significant improvement). Revision: 5-10% without, 2-3% with. MECHANICAL FAILURE (inflatable): 5-10% at 5 years, 15-25% at 10 years, 30-40% at 15 years. Malleable: >95% at 10 years. HEMATOMA: 2-5%. OTHER: erosion (<2%), perceived penile shortening (15-30% concern). Source: AUA, Cleveland Clinic, Wilson et al."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "pain",
+    "question": "How long will pain last after penile prosthesis surgery?",
+    "answer": "SIGNIFICANT: first 1-2 weeks (opioids needed 3-5 days). MODERATE: weeks 2-4. MILD: 4-6 weeks. CRITICAL WARNING: worsening pain after initial improvement may indicate INFECTION — contact surgeon immediately. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "complications",
+    "question": "Is swelling of the penis and scrotum normal after penile prosthesis surgery?",
+    "answer": "Yes. Swelling is common and gradually subsides over 2-4 weeks. Ice packs 15-20 min on/off (wrapped) first 48-72 hours. Supportive underwear. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "wound_care",
+    "question": "What does an infected wound look like after penile prosthesis surgery?",
+    "answer": "Increasing redness and swelling, warm/hot skin, purulent (thick yellow/green) or foul-smelling discharge, fever >100.4°F, severe worsening pain. Prosthesis infection is serious and often requires device removal. Any of these signs — contact surgeon URGENTLY. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "wound_care",
+    "question": "How can I prevent wound infection after penile prosthesis surgery?",
+    "answer": "Keep site clean and dry. Shower after 48 hours gently, pat dry. Avoid baths/pools/hot tubs 4-6 weeks. Complete all prescribed antibiotics. Avoid heavy activity 4-6 weeks. Supportive underwear. Source: Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "activity",
+    "question": "When can I resume activities after penile prosthesis surgery?",
+    "answer": "Light walking: immediately. Desk work: 1-2 weeks. Driving: 1-2 weeks (off opioids). Heavy lifting/strenuous exercise: 4-6 weeks. Cycling: 6-8 weeks. Sexual activity: 6-8 weeks (after surgeon clearance and device training). Source: AUA, Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "recovery",
+    "question": "When will the prosthesis be activated and tested?",
+    "answer": "Typically 4-6 weeks post-op. Some surgeons begin gentle cycling at 2-4 weeks. At activation, your surgeon teaches inflation/deflation. Full proficiency takes several weeks of practice. Daily cycling before attempting intercourse is recommended. Source: AUA, Cleveland Clinic, Mayo Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after penile prosthesis surgery?",
+    "answer": "Typically 6-8 weeks. Requirements: pain resolved, wound healed, comfortable with device, surgeon clearance. Satisfaction rates: 85-95% patient, 85-90% partner — highest of any ED treatment. Source: AUA, Cleveland Clinic, Wilson et al."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "fertility",
+    "question": "Will penile prosthesis affect my fertility?",
+    "answer": "No. The prosthesis does NOT affect sperm production, ejaculation pathways, or fertility. Cylinders go in the corpora cavernosa and don't interfere with the urethra or reproductive tract. (Many patients have had prior prostatectomy affecting fertility independently.) Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "follow_up",
+    "question": "Could the prosthesis get infected later?",
+    "answer": "Yes, lifelong low risk. Late infection via hematogenous seeding (bacteria from another site, <1%/year). Common organisms: Staph epidermidis, S. aureus, gram-negatives. Some surgeons recommend prophylactic antibiotics before dental/invasive procedures. If late infection occurs, typically requires explantation. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "follow_up",
+    "question": "Could the prosthesis malfunction?",
+    "answer": "Yes. Inflatable (AMS 700, Coloplast Titan): 5-10% at 5 years, 15-25% at 10 years, 30-40% at 15 years. Common issues: fluid leak, pump failure, tubing kink. Malleable: >95% at 10 years (simpler design). Malfunction requires revision surgery. Source: AUA, Cleveland Clinic, Wilson et al."
+  },
+  {
+    "procedure": "Penile Prosthesis",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from penile prosthesis surgery?",
+    "answer": "Physical recovery: 6-8 weeks. Device activation: 4-6 weeks. Sexual activity: 6-8 weeks. Full comfort and proficiency: 2-3 months. Follow-up: first appointment within 1 week, then per surgeon schedule. Source: AUA, Cleveland Clinic."
+  }
+]

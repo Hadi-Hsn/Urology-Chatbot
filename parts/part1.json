@@ -1,0 +1,212 @@
+[
+  {
+    "procedure": "TURP",
+    "category": "complications",
+    "question": "What complications might develop after TURP surgery?",
+    "answer": "IMMEDIATE: bleeding requiring transfusion (2-5%), urinary tract infection (3-5%), urinary retention (4-7%), bladder perforation (<1%), TUR syndrome (<1% with bipolar TURP, 1-2% with monopolar). SHORT-TERM: dysuria/burning (2-4 weeks), urgency/frequency (4-8 weeks), hematuria up to 6 weeks. LONG-TERM: retrograde ejaculation (65-75%, most common), erectile dysfunction (5-10%), bladder neck contracture or urethral stricture (3-7%), stress urinary incontinence (1-3% persistent; up to 30-40% temporary urgency incontinence for weeks). Reoperation rate approximately 6% at 8 years. Source: AUA, EAU, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "fever",
+    "question": "At what temperature is a fever dangerous after TURP?",
+    "answer": "Temperature above 100.4\u00b0F (38\u00b0C): call your surgeon's office. Temperature above 101.5\u00b0F (38.6\u00b0C) or any fever with chills, rigors, foul-smelling urine, or worsening pain requires URGENT evaluation \u2014 this may indicate urosepsis, a potentially life-threatening infection. Do not wait. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "fever",
+    "question": "Should I be alarmed if I am having fever or chills after TURP?",
+    "answer": "Yes. NORMAL: slight temperature elevation up to 100\u00b0F (37.8\u00b0C) in the first 24-48 hours from surgical stress. WARNING SIGN: temperature above 100.4\u00b0F (38\u00b0C) with or without chills \u2014 contact your surgeon. URGENT: high fever above 101.5\u00b0F (38.6\u00b0C) with shaking chills, confusion, rapid heartbeat, or feeling very unwell \u2014 go to the emergency room immediately. Source: AUA, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after TURP?",
+    "answer": "Yes, blood in the urine (hematuria) is expected after TURP. NORMAL: urine may appear pink to light red for 2-4 weeks. You may notice intermittent episodes of darker red blood, especially with increased activity, bowel movements, or straining. Small clots may occasionally pass. Around weeks 2-3, you may see a temporary increase in bleeding as the surgical scab (eschar) sloughs off \u2014 this is normal. WARNING SIGN: large blood clots making it difficult to urinate, urine turning consistently dark red, or needing to urinate frequently with only small amounts passing. URGENT: inability to urinate due to clot blockage \u2014 go to the emergency room. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "bleeding",
+    "question": "When is the blood in urine expected to resolve after TURP?",
+    "answer": "Most blood in the urine clears within 2-4 weeks. Intermittent mild pink-tinged urine can occur for up to 6 weeks, particularly after physical activity or bowel straining. A temporary increase in bleeding around weeks 2-3 is common as the healing scab detaches. Drink plenty of water (2-3 liters/day) to keep urine dilute and help flush any clots. If bleeding is persistently heavy, worsening, or contains large clots, contact your surgeon. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "bleeding",
+    "question": "What should I do if I see blood clots in urine after TURP?",
+    "answer": "Small blood clots are common in the first 1-2 weeks. WHAT TO DO: increase your fluid intake significantly (3+ liters/day), avoid straining or heavy lifting, take stool softeners to prevent constipation. WARNING SIGN: clots that make it difficult or painful to urinate, or clots that seem to be increasing. URGENT: complete inability to urinate (urinary retention from clot blockage) \u2014 go to the emergency room immediately. You may need bladder irrigation. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "emergency",
+    "question": "What should I do if I cannot urinate after TURP?",
+    "answer": "Inability to urinate after TURP is a MEDICAL EMERGENCY. This can be caused by blood clot blockage, swelling, or urinary retention. Go to the emergency room immediately. Do not wait. While waiting, do not force yourself to urinate. You may need a catheter placed or bladder irrigation to remove clots. If you already have a catheter and it stops draining, try flushing it gently as instructed, reposition yourself, and ensure the bag is below your bladder. If it still does not drain, seek emergency care. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it normal to have difficulty urinating after TURP?",
+    "answer": "Yes, some difficulty is common initially. NORMAL: weak stream, urgency, frequency, and mild straining can occur for 4-8 weeks as the prostate cavity heals and swelling resolves. After catheter removal, urgency and frequency typically improve over days to weeks. WARNING: persistent inability to start a stream, progressively weakening stream over weeks (could indicate urethral stricture or bladder neck contracture), or significant straining. Contact your surgeon if symptoms worsen rather than improve. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it normal to have a burning sensation when urinating after TURP?",
+    "answer": "Yes, burning during urination (dysuria) is very common after TURP. NORMAL: burning typically lasts 2-4 weeks. It may be worse at the start of urination. TIPS: drink plenty of water to dilute urine, avoid caffeine, alcohol, and spicy foods which can irritate the bladder. WARNING: if burning is very severe, worsening after the first week, or accompanied by fever or foul-smelling/cloudy urine, this may indicate a urinary tract infection \u2014 contact your doctor. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it normal to urinate frequently after TURP?",
+    "answer": "Yes, urinary frequency and urgency are among the most common symptoms after TURP. NORMAL: frequency (every 1-2 hours) and urgency can last 4-8 weeks, sometimes up to 3 months. These gradually improve as the prostate cavity heals. Some patients experience temporary urge incontinence. TIPS: avoid caffeine and alcohol, do pelvic floor (Kegel) exercises, practice bladder training by gradually lengthening intervals between voids. WARNING: if frequency is accompanied by fever, pain, or worsening over time, contact your doctor. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it normal to have bladder spasms after TURP?",
+    "answer": "Yes, bladder spasms are common after TURP, especially while the catheter is in place. NORMAL: sudden intense urge to urinate or cramping in the lower abdomen. Spasms can cause urine to leak around the catheter. They usually decrease significantly after catheter removal and gradually resolve over 2-4 weeks. TREATMENT: anticholinergic medications (oxybutynin or tolterodine) can help. WARNING: severe constant spasms unresponsive to medication, or spasms with no urine output (catheter blockage). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "catheter",
+    "question": "How long do I need to keep the catheter after TURP?",
+    "answer": "After TURP, the urinary catheter (Foley catheter) typically remains for 1-3 days. Most patients have it removed before discharge or at a follow-up within 48-72 hours. The catheter allows drainage while the prostate heals. Patients with larger prostates or more bleeding may need the catheter for up to 5-7 days. Your surgeon will decide when it is safe to remove based on urine clarity and healing. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "catheter",
+    "question": "What are the instructions for caring for my Foley catheter after TURP?",
+    "answer": "DAILY CARE: clean the catheter entry site with mild soap and water once daily. Secure the catheter to your thigh with tape or a strap to prevent pulling. BAG MANAGEMENT: use a leg bag during the day (secure to thigh), switch to a larger overnight drainage bag at night. Always keep the bag below bladder level. Empty when half to two-thirds full. HYDRATION: drink 2-3 liters of water daily. DO NOT pull on the catheter or remove it yourself. CONTACT DOCTOR IF: catheter stops draining, persistent leaking, fever, or pain. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "catheter",
+    "question": "What are the signs of a catheter-associated infection after TURP?",
+    "answer": "Signs include: cloudy or foul-smelling urine, fever above 100.4\u00b0F (38\u00b0C), persistent pain or burning at the catheter site, new lower abdominal or flank pain, blood in urine that is worsening, and feeling generally unwell. NORMAL: mild mucus or minor irritation around the catheter. WARNING: thick purulent (pus-like) discharge, worsening pain, or fever \u2014 contact your doctor promptly. URGENT: high fever with chills, confusion, or rapid heartbeat \u2014 seek emergency care (possible urosepsis). Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "catheter",
+    "question": "Is it normal to have urine leak around the Foley catheter after TURP?",
+    "answer": "Yes, leaking around the catheter is common and usually caused by bladder spasms. The bladder contracts involuntarily and pushes urine around the catheter rather than through it. This is NOT a sign of catheter malfunction. TIPS: do not try to block or clamp the catheter, anticholinergic medications can help reduce spasms, stay well-hydrated. If leaking is constant and the catheter bag is not filling at all, contact your doctor \u2014 the catheter may be blocked. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "emergency",
+    "question": "When should I visit the ER while having a Foley catheter after TURP?",
+    "answer": "Go to the emergency room if you experience: (1) catheter stops draining and bladder feels full or painful, (2) high fever above 101.5\u00b0F (38.6\u00b0C) or fever with chills/rigors, (3) severe pain not controlled by medications, (4) heavy bleeding with large clots blocking the catheter, (5) signs of severe infection \u2014 confusion, rapid heartbeat, feeling very unwell, (6) catheter accidentally pulled out with bleeding. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "How long will my pain last after TURP?",
+    "answer": "NORMAL TIMELINE: days 1-3 mild to moderate discomfort (bladder spasms, urethral burning), improving significantly by day 3-5. After catheter removal, burning during urination typically lasts 2-4 weeks. Pelvic discomfort may persist mildly for 2-4 weeks. Most patients need only over-the-counter pain relief after the first few days. WARNING: pain that worsens after initially improving, severe pain not responding to medication, or pain with fever \u2014 contact your surgeon. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "pain",
+    "question": "Is it fine to be constipated after TURP? What should I do?",
+    "answer": "Constipation is common after TURP due to anesthesia, opioid pain meds, reduced activity, and dehydration. It is important to manage because straining can increase bleeding. TREATMENT: start a stool softener (docusate sodium 100mg twice daily) immediately, increase fiber (25-30g/day), drink 2-3 liters of fluids daily, walk regularly. Use MiraLAX (polyethylene glycol) if stool softeners are insufficient. Avoid straining. Contact your doctor if no bowel movement in 3+ days despite these measures. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "medications",
+    "question": "What medications should I take for pain after TURP?",
+    "answer": "FIRST-LINE: acetaminophen (Tylenol) 500-1000mg every 6-8 hours (max 3000mg/day) and/or ibuprofen (Advil) 400-600mg every 6-8 hours with food (if not contraindicated). SHORT-TERM: your surgeon may prescribe opioids for the first 2-3 days. BLADDER SPASMS: anticholinergic medications (oxybutynin, tolterodine). STOOL SOFTENER: docusate sodium to prevent constipation. NOTE: aspirin and some NSAIDs may increase bleeding risk \u2014 follow your surgeon's specific instructions. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "medications",
+    "question": "What should I do if pain persists even with medications after TURP?",
+    "answer": "If pain is not controlled: (1) ensure medications are taken on schedule rather than waiting for severe pain, (2) try alternating acetaminophen and ibuprofen if approved by surgeon, (3) use ice packs on the lower abdomen/perineum, (4) contact your surgeon if pain is worsening or not improving. WARNING: persistent or worsening pain after the first week could indicate infection, clot retention, or another complication. Do not increase opioid doses without medical guidance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "medications",
+    "question": "When can I resume my blood-thinning medications after TURP?",
+    "answer": "This varies by medication and must be coordinated with both your surgeon and prescribing doctor. GENERAL GUIDANCE: aspirin 81mg: typically 2-4 weeks after TURP (higher bleeding risk than many surgeries). Warfarin (Coumadin): usually 24-48 hours with INR monitoring. DOACs (apixaban, rivarelbanan): often 48-72 hours. Clopidogrel (Plavix): typically 7-14 days. DO NOT stop or restart blood thinners without specific instructions from your doctors. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "diet",
+    "question": "How much water should I be drinking after TURP?",
+    "answer": "Drink at least 2-3 liters (8-12 glasses) of water daily for the first 4-6 weeks. Adequate hydration keeps urine dilute (reducing burning), helps flush blood and clots, and prevents infections. TIPS: spread intake throughout the day, reduce fluids 2-3 hours before bedtime to minimize nighttime urination, avoid excessive caffeine and alcohol as these irritate the bladder. If your urine looks dark yellow, drink more. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "diet",
+    "question": "Can I drink alcohol after TURP?",
+    "answer": "Avoid alcohol for at least 2-4 weeks. Alcohol acts as a bladder irritant (worsening urgency and frequency), has blood-thinning properties (increases bleeding risk), can interact dangerously with pain medications (especially opioids), and causes dehydration. After 2-4 weeks, gradually reintroduce moderate alcohol if recovery is going well, but stop if it worsens urinary symptoms. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "activity",
+    "question": "How soon can I resume regular activities after TURP?",
+    "answer": "TIMELINE: Week 1: rest at home, gentle walking, no lifting over 5-10 lbs. Weeks 2-4: gradually increase walking, light household tasks, avoid straining and lifting over 10 lbs. Weeks 4-6: most normal activities can resume if bleeding has stopped. 6+ weeks: full unrestricted activity. IMPORTANT: avoid any activity that increases abdominal pressure (heavy lifting, straining, vigorous exercise) for at least 4-6 weeks, as this can reopen the healing prostate bed and cause bleeding. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "activity",
+    "question": "When can I go back to exercising after TURP?",
+    "answer": "Avoid strenuous exercise for 4-6 weeks. SAFE EARLY (weeks 1-2): gentle walking. WEEKS 3-4: brisk walking, light stretching. WEEKS 4-6: gradually reintroduce moderate exercise \u2014 stationary bike, light weights, swimming (once catheter sites healed). AVOID UNTIL 6 WEEKS: heavy weightlifting, running/jogging, road cycling, contact sports, sit-ups, rowing. If you notice blood in urine after exercise, reduce intensity and rest. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "activity",
+    "question": "When can I go back to work after TURP?",
+    "answer": "SEDENTARY WORK (desk job): most return in 1-2 weeks. LIGHT PHYSICAL WORK: 2-4 weeks. HEAVY PHYSICAL LABOR (lifting, construction): 4-6 weeks minimum. If you have continued bleeding, fatigue, or urinary symptoms, take additional time. Discuss with your surgeon before returning to physically demanding jobs. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "activity",
+    "question": "When can I drive after TURP?",
+    "answer": "Most patients can resume driving 1-2 weeks after TURP, once they are off opioid pain medications, can perform an emergency stop without pain, and feel comfortable sitting. Do not drive while taking narcotic pain medications. Source: NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after TURP?",
+    "answer": "Most surgeons recommend waiting 4-6 weeks. This allows the prostate bed to heal fully and reduces bleeding risk. When you resume, be aware that retrograde ejaculation (semen going into the bladder instead of out) occurs in 65-75% of men \u2014 this is harmless but usually permanent. Erections and orgasm sensation are generally preserved. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "sexual_health",
+    "question": "Is it normal to not see ejaculate after TURP?",
+    "answer": "Yes. Retrograde ejaculation (dry orgasm) occurs in 65-75% of men after TURP. During orgasm, semen travels backward into the bladder because the bladder neck has been opened by surgery. This is harmless \u2014 semen passes with your next urination. You still feel orgasm. This is usually permanent. If fertility is a concern, discuss with your urologist before TURP. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "sexual_health",
+    "question": "Will TURP affect my erections?",
+    "answer": "The risk of new erectile dysfunction after TURP is approximately 5-10%. This is more likely in men who already had some degree of ED before surgery. Most men maintain their pre-operative erectile function. If ED occurs, it is often temporary and may improve over 6-12 months. ED treatments (sildenafil/Viagra, tadalafil/Cialis) remain effective after TURP. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from TURP?",
+    "answer": "TIMELINE: 1-2 weeks: catheter removed, initial recovery. 2-4 weeks: most bleeding resolves, gradual return to light activities. 4-6 weeks: most patients feel significantly better and resume normal activities. 6-12 weeks: urinary symptoms continue improving. 3-6 months: full symptom improvement in most patients. Maximum benefit is typically seen at 3-6 months, with some continued improvement up to 12 months. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "recovery",
+    "question": "When can I shower or bathe after TURP?",
+    "answer": "You can shower 24 hours after surgery (or after catheter removal). Use gentle soap and water, pat the area dry. Avoid baths, hot tubs, swimming pools, and saunas for 2-4 weeks to reduce infection risk. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "TURP",
+    "category": "follow_up",
+    "question": "Do I need follow-up after TURP? When?",
+    "answer": "Yes. TYPICAL SCHEDULE: 1-3 days: catheter removal (if not removed at discharge). 2-4 weeks: first post-operative visit. 6-12 weeks: urinary flow rate test (uroflowmetry) and symptom assessment. 3-6 months: follow-up to assess maximum improvement. Long-term: annual check-up recommended, including PSA monitoring if appropriate. Contact your surgeon sooner if concerning symptoms develop. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "fertility",
+    "question": "Is my fertility affected by TURP?",
+    "answer": "Yes, TURP significantly affects fertility. Retrograde ejaculation occurs in 65-75% of men, meaning sperm goes into the bladder instead of being ejaculated, making natural conception very difficult. If you plan to have children, discuss this BEFORE the procedure. Sperm banking is recommended. Alternatives that better preserve ejaculatory function include UroLift, Rezum, and Aquablation. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "TURP",
+    "category": "complications",
+    "question": "What is TUR syndrome and should I be worried?",
+    "answer": "TUR syndrome is a rare complication caused by the body absorbing too much irrigation fluid during monopolar TURP. Symptoms include confusion, nausea, vomiting, visual changes, and in severe cases seizures or cardiac issues. It occurs in 1-2% of monopolar TURP cases. Good news: TUR syndrome is extremely rare (<0.1%) with modern bipolar TURP, which uses saline irrigation. Your surgical team monitors for this during the procedure. Source: AUA, EAU, BJU International."
+  }
+]

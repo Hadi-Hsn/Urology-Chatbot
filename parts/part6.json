@@ -1,0 +1,212 @@
+[
+  {
+    "procedure": "Ureteroscopy",
+    "category": "complications",
+    "question": "What complications might develop after ureteroscopy?",
+    "answer": "IMMEDIATE: pain/discomfort (very common), hematuria (universal, 1-2 weeks), UTI (2-5%), ureteral injury/perforation (1-3%), stone fragment migration (<2%), urinary retention (<2%). SHORT-TERM: stent-related symptoms if stent placed (flank pain, urgency, frequency, hematuria). LONG-TERM (rare): ureteral stricture (1-3%), persistent fragments requiring repeat procedure (5-10% for larger stones). Success rate: 85-95% for ureteral stones, 70-90% for kidney stones. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "fever",
+    "question": "At what temperature is a fever dangerous after ureteroscopy?",
+    "answer": "Above 100.4\u00b0F (38\u00b0C): call your surgeon promptly. Above 101.5\u00b0F (38.6\u00b0C) or any fever with chills: seek EMERGENCY care immediately. Post-ureteroscopy fever may indicate UTI or urosepsis. Risk is higher if the kidney was infected behind an obstructing stone. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "fever",
+    "question": "Should I be alarmed if I have fever or chills after ureteroscopy?",
+    "answer": "Yes. NORMAL: mild elevation up to 100\u00b0F (37.8\u00b0C) first 24 hours. WARNING: above 100.4\u00b0F \u2014 call surgeon. URGENT: >101.5\u00b0F, shaking chills, rigors, confusion, rapid heartbeat \u2014 ER immediately. Urosepsis requires urgent IV antibiotics. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to vomit after ureteroscopy?",
+    "answer": "Occasional nausea/vomiting in the first 24 hours is common from anesthesia and pain meds. Stay hydrated with small sips. Anti-nausea medication (ondansetron/Zofran) may help. WARNING: persistent vomiting beyond 24 hours, inability to keep fluids down, vomiting with fever or severe pain \u2014 contact your doctor. Source: Cleveland Clinic, AUA."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after ureteroscopy?",
+    "answer": "Yes. NORMAL: pink to reddish urine for 1-7 days, up to 2 weeks with a stent. Blood may increase with activity. Drink 2-3L water daily. WARNING: heavy bleeding with large clots, dark red urine not improving with fluids. URGENT: inability to urinate due to clots \u2014 seek emergency care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "bleeding",
+    "question": "When is blood in urine expected to resolve after ureteroscopy?",
+    "answer": "WITHOUT stent: typically 2-5 days, up to 1 week. WITH stent: may continue intermittently the entire time the stent is in place. Activity, bowel movements, and end of urination can temporarily worsen hematuria. Drink 2-3L/day. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "bleeding",
+    "question": "What should I do if I see blood clots in urine after ureteroscopy?",
+    "answer": "Small clots can occur normally. Increase fluid intake (3+ liters/day), avoid strenuous activity. WARNING: large clots making it difficult to urinate. URGENT: complete inability to urinate \u2014 seek emergency care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "emergency",
+    "question": "What should I do if I cannot urinate after ureteroscopy?",
+    "answer": "This is a MEDICAL EMERGENCY. May be caused by swelling, blood clots, or stone fragments. Go to the ER immediately. You may need a catheter or additional intervention. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to have difficulty urinating after ureteroscopy?",
+    "answer": "Some difficulty is common for the first 1-3 days from urethral irritation and swelling. NORMAL: slight hesitancy, weak stream. With a stent you may feel urgency but have difficulty initiating. TIPS: try warm shower, relax, don't force. WARNING: persistent inability to start a stream \u2014 contact your doctor. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after ureteroscopy?",
+    "answer": "Yes, burning (dysuria) is very common for 3-7 days. With a stent, burning may persist until removal. TIPS: drink plenty of water, avoid caffeine/alcohol, take phenazopyridine (AZO/Pyridium, turns urine orange) if prescribed. WARNING: worsening after first week with fever/cloudy urine = possible UTI. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to urinate frequently after ureteroscopy?",
+    "answer": "Yes, especially with a ureteral stent. A stent can cause significant urgency and frequency (every 30-60 minutes) that persists until removal. Without a stent, frequency improves within 3-5 days. TIPS: tamsulosin reduces stent symptoms, stay hydrated, avoid caffeine. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it normal to have bladder spasms after ureteroscopy?",
+    "answer": "Yes. The stent tip in the bladder can irritate the bladder wall, causing sudden cramping/urgency. TREATMENT: anticholinergics (oxybutynin), tamsulosin, acetaminophen/ibuprofen. Spasms resolve after stent removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is flank and groin pain normal after ureteroscopy?",
+    "answer": "Yes. NORMAL: mild to moderate flank and groin pain for days to 2 weeks. With a stent, flank pain during urination (urine reflux up the stent) is very common. TIPS: ibuprofen, tamsulosin. WARNING: severe flank pain with fever = possible infection or obstruction \u2014 seek urgent care. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "How long will pain last after ureteroscopy?",
+    "answer": "WITHOUT STENT: most pain resolves within 3-7 days. WITH STENT: discomfort persists until removal (1-2 weeks). Some tolerate stents well; others find them very uncomfortable. After stent removal, most symptoms resolve within 24-48 hours. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "pain",
+    "question": "Is it fine to be constipated after ureteroscopy?",
+    "answer": "Constipation is common from anesthesia and opioids. Straining can increase pain and bleeding. TREATMENT: docusate 100mg twice daily, fiber 25-30g/day, fluids 2-3L/day, walk regularly. Contact doctor if no bowel movement in 3+ days. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "medications",
+    "question": "What medications should I take for pain after ureteroscopy?",
+    "answer": "FIRST-LINE: ibuprofen 400-600mg every 6-8h with food (excellent for ureteral pain) + acetaminophen 500-1000mg. Opioids for 2-3 days if needed. STENT SYMPTOMS: tamsulosin 0.4mg daily (significantly reduces stent pain), oxybutynin for spasms, phenazopyridine (AZO) for burning. Stool softener with opioids. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "medications",
+    "question": "What should I do if pain persists despite medications after ureteroscopy?",
+    "answer": "Contact your surgeon. Persistent severe pain may indicate obstruction (stone fragment blocking ureter), stent malposition, infection, or ureteral injury. Do NOT increase opioids without medical guidance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "medications",
+    "question": "When can I resume blood-thinning medications after ureteroscopy?",
+    "answer": "Aspirin 81mg: typically 24-48 hours. Warfarin: 24-48 hours with INR monitoring. DOACs: 24-48 hours. Clopidogrel: 5-7 days. Always follow your surgeon's specific instructions. Source: AUA, EAU."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "How much water should I drink after ureteroscopy?",
+    "answer": "At least 2-3 liters (8-12 glasses) daily. This flushes stone fragments, dilutes urine (less pain/burning), prevents clots, and reduces infection risk. Long-term for stone prevention: 2.5-3L/day. Urine should be pale yellow to clear. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Can I drink alcohol after ureteroscopy?",
+    "answer": "Avoid for 48-72 hours and while on opioids (dangerous interaction). Alcohol dehydrates and worsens burning. After a few days, moderate alcohol is okay if well and off prescription pain meds. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "activity",
+    "question": "How soon can I resume activities after ureteroscopy?",
+    "answer": "Light activities: same day or next day. Walking: immediately. Desk work: 1-3 days. Light exercise: 1 week. Strenuous exercise: 1-2 weeks (or after stent removal). Sexual activity: 1-2 weeks. Driving: once off opioids (1-3 days). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "activity",
+    "question": "When can I go back to work after ureteroscopy?",
+    "answer": "Desk work: 1-3 days. Physical/manual labor: 1-2 weeks (stent discomfort can limit physical work). Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "sexual_health",
+    "question": "When can I resume sexual activity after ureteroscopy?",
+    "answer": "Once bleeding resolves and you are comfortable, typically 1-2 weeks. With a stent, intercourse is safe but may cause temporary flank discomfort or blood in urine. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "follow_up",
+    "question": "Do I need follow-up after ureteroscopy?",
+    "answer": "Yes. STENT REMOVAL: if placed, MUST be removed (typically 1-2 weeks, sometimes up to 4-6 weeks). DO NOT forget your stent \u2014 a forgotten stent causes serious complications (encrustation, infection, kidney damage). IMAGING: follow-up at 2-6 weeks to confirm stone clearance. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "pain",
+    "question": "How long should a ureteral stent stay in place?",
+    "answer": "Typically 1-2 weeks for routine ureteroscopy, but can range from 3 days to 6 weeks. Longer for ureteral swelling/injury, large stones, pregnancy, or awaiting further treatment. Stents left >3 months risk encrustation, infection, and difficult removal. NEVER forget your stent \u2014 always attend removal appointments. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "recovery",
+    "question": "How is a ureteral stent removed?",
+    "answer": "TWO METHODS: (1) PULL STRING: if a string hangs from the urethra, the doctor removes it by gently pulling \u2014 takes seconds, mild discomfort. (2) CYSTOSCOPY: a small flexible scope is inserted under local anesthetic, the stent is grasped and removed \u2014 takes 1-2 minutes. Most patients feel relief within hours. You may have frequency/burning for 24-48 hours after removal. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "complications",
+    "question": "What are common stent-related symptoms?",
+    "answer": "Urgency and frequency (60-80%), flank pain during/after urination from urine reflux (50-70%), hematuria (25-50%), bladder pain/spasms (30-40%), kidney area pain (20-40%). MANAGEMENT: tamsulosin 0.4mg daily (most effective), anticholinergics for spasms, ibuprofen/acetaminophen, adequate hydration. ALL symptoms resolve after stent removal. Source: AUA, Joshi et al. (Stent Symptom Questionnaire), Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "follow_up",
+    "question": "Will I need another surgery after stent placement?",
+    "answer": "Possibly. The stent must be removed. Additional surgery may be needed if stone fragments remain, the stent was placed to relieve obstruction pending definitive treatment, a stricture develops, or new stones form. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteral Stent",
+    "category": "follow_up",
+    "question": "What is a ureteral stent exchange?",
+    "answer": "Replacing an old stent with a new one. Needed when a stent must remain long-term (chronic obstruction, cancer, pregnancy). Stents are exchanged every 3-6 months to prevent encrustation, blockage, and infection. Done as outpatient under local anesthesia. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Can I get another kidney stone after removal?",
+    "answer": "Yes. Stone recurrence is common: about 50% form another within 5-10 years without prevention. With proper dietary changes and medical management, recurrence can be reduced by 50%+. Stone analysis, metabolic workup (24-hour urine), and dietary modifications are important. Source: AUA Stone Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Are there medications to prevent kidney stones?",
+    "answer": "Yes, depending on stone type: CALCIUM OXALATE (most common, 70-80%): potassium citrate, thiazide diuretics. URIC ACID (5-10%): potassium citrate, allopurinol. STRUVITE: treat underlying UTI. CYSTINE: potassium citrate, tiopronin. A 24-hour urine collection guides choices. Source: AUA Medical Management of Stones Guideline, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "How much water should I drink daily to prevent kidney stones?",
+    "answer": "Enough to produce at least 2.5 liters of urine daily. This typically means 3+ liters (about 100 oz) of fluid. Water is best. Urine should be pale yellow to clear. This single intervention reduces recurrence by 40-50%. Source: AUA Stone Guideline, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Can I drink coffee, tea, or soft drinks after kidney stones?",
+    "answer": "COFFEE/TEA: moderate consumption (2-3 cups/day) is associated with LOWER stone risk \u2014 the fluid volume outweighs oxalate content. CITRUS (lemonade, OJ): beneficial \u2014 citrate inhibits stones. SOFT DRINKS: limit sugar-sweetened drinks (increase risk). Cola may increase risk. ALCOHOL: beer/wine in moderation slightly lower risk (fluid volume). Water is best, coffee/tea fine, citrus helpful, limit sugary drinks. Source: AUA, Ferraro et al. (CJASN), Cleveland Clinic."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "What foods should I avoid to prevent kidney stones?",
+    "answer": "For calcium oxalate stones (most common): LIMIT sodium (<2300mg/day), animal protein (6-8 oz/day), high-oxalate foods in excess (spinach, rhubarb, beets, nuts, chocolate). DO NOT restrict calcium \u2014 adequate calcium (1000-1200mg/day from food) PREVENTS stones by binding oxalate in the gut. Increase fruits, vegetables, citrus. Source: AUA Stone Guideline, Cleveland Clinic, NIDDK."
+  },
+  {
+    "procedure": "Ureteroscopy",
+    "category": "diet",
+    "question": "Should I take extra vitamins or supplements after kidney stones?",
+    "answer": "CAUTION: some increase risk. AVOID/LIMIT: vitamin C >1000mg/day (converts to oxalate, increases risk 40%), calcium supplements (better from food; take with meals if needed). HELPFUL: potassium citrate (prescription), vitamin D only if deficient. HERBAL: no strong evidence for prevention. Always consult your doctor before starting supplements. Source: AUA Stone Guideline, Cleveland Clinic, Thomas et al. (JAMA Internal Medicine)."
+  }
+]

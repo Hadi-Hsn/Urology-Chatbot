@@ -1,0 +1,146 @@
+[
+  {
+    "procedure": "Aquablation",
+    "category": "complications",
+    "question": "What complications might develop after Aquablation?",
+    "answer": "COMMON: hematuria (very common, 2-4 weeks \u2014 Aquablation has slightly higher early bleeding than TURP because the waterjet does not cauterize), bladder spasms, urgency/frequency (4-8 weeks). LESS COMMON: bleeding requiring cauterization or transfusion (5-10% may need cauterization), UTI (3-5%), urinary retention (3-5%). RARE: urethral stricture (<2%), bladder neck contracture (<2%). KEY ADVANTAGE: significantly lower retrograde ejaculation (10-15%) compared to TURP (65-75%), especially in prostates >50mL. Effective for very large prostates (80-150mL+). Source: AUA, Gilling et al. (WATER/WATER II trials), Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "catheter",
+    "question": "How long will I have a catheter after Aquablation?",
+    "answer": "Typically 1-3 days. You may also have continuous bladder irrigation (CBI) for the first 12-24 hours to wash out blood clots. The irrigation is stopped once urine clears, then the Foley catheter is removed. For very large prostates, the catheter may stay up to 5-7 days. Source: Gilling et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after Aquablation?",
+    "answer": "Yes, and bleeding may be more noticeable than some other BPH procedures. NORMAL: pink to dark red urine for 2-4 weeks. You may have continuous bladder irrigation in the hospital. Around weeks 2-3, bleeding may temporarily increase as the scab sloughs off. WARNING: large clots, difficulty urinating. URGENT: inability to urinate \u2014 go to the ER. Drink 2-3L fluid daily. Source: AUA, Gilling et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "sexual_health",
+    "question": "Will Aquablation affect my ejaculation?",
+    "answer": "Aquablation has lower retrograde ejaculation rates (10-15%) than TURP (65-75%). In the WATER trial, ejaculatory function was preserved in about 90% of men with prostates 30-80mL. For larger prostates (>80mL, WATER II), about 75-85% maintain ejaculatory function. Erectile function: no significant negative impact (<2% new ED). This makes Aquablation a good choice for preserving sexual function while treating moderate-to-large prostates. Source: AUA, Gilling et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from Aquablation?",
+    "answer": "TIMELINE: Days 1-3: hospital stay with catheter and possible irrigation. Weeks 1-4: burning, frequency, urgency gradually improve. Weeks 4-8: significant improvement. Month 3-6: maximum improvement. Recovery is generally similar to TURP. Desk work: 1-2 weeks. Strenuous activity: 4-6 weeks. Sexual activity: 4-6 weeks. Source: AUA, Gilling et al., Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after Aquablation?",
+    "answer": "Yes, burning (dysuria) is common for 2-4 weeks as the healing cavity is similar to TURP. Drink plenty of water, avoid caffeine/alcohol, use acetaminophen/ibuprofen. WARNING: worsening burning after the first week with fever/cloudy urine may indicate UTI \u2014 contact your doctor. Source: Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "activity",
+    "question": "When can I resume normal activities after Aquablation?",
+    "answer": "Week 1: rest, gentle walking. Weeks 2-4: light activities, desk work after 1-2 weeks. Weeks 4-6: gradually resume strenuous exercise and heavy lifting. Sexual activity: 4-6 weeks. Avoid activities increasing abdominal pressure for 4-6 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "Aquablation",
+    "category": "follow_up",
+    "question": "Do I need follow-up after Aquablation?",
+    "answer": "Yes. Catheter removal: 1-3 days. Post-op visit: 2-4 weeks. Flow test/symptom assessment: 6-12 weeks. Follow-up at 3-6 months for maximum improvement. Annual follow-up recommended. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "complications",
+    "question": "What complications might develop after GreenLight PVP?",
+    "answer": "COMMON: dysuria/burning (40-60%, 2-4 weeks), urgency/frequency (30-50%, 4-8 weeks), hematuria (20-40%, 1-3 weeks). LESS COMMON: UTI (3-7%), urinary retention after catheter removal (5-10%), bladder neck contracture (<5%), urethral stricture (2-4%). LONG-TERM: retrograde ejaculation (25-45%), ED (3-9%). Retreatment rate: 7-12% at 5 years. KEY ADVANTAGE: safe for patients on blood thinners. Source: AUA, EAU, NHS, Cleveland Clinic."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "catheter",
+    "question": "Will I need a catheter after GreenLight PVP?",
+    "answer": "Most patients need a catheter for 12-48 hours. Some may go home without a catheter the same day. Others may need 2-3 days. A voiding trial determines when you can urinate adequately. GreenLight often allows earlier catheter removal than TURP. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "pain",
+    "question": "Is it normal to have burning when urinating after GreenLight PVP?",
+    "answer": "Yes, burning/dysuria is common and can last 1-4 weeks. TIPS: increase fluid intake to 2-3 liters/day, avoid caffeine, alcohol, and spicy foods. Use acetaminophen/ibuprofen. WARNING: if burning persists beyond 4 weeks, worsens, or comes with fever, it could indicate infection. Source: AUA, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after GreenLight PVP?",
+    "answer": "GreenLight PVP typically has less bleeding than TURP because the laser cauterizes as it vaporizes (key advantage for patients on blood thinners). NORMAL: light pink urine for 1-2 weeks. WARNING: heavy bleeding, large clots. URGENT: inability to urinate \u2014 ER. Drink 2-3L daily. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "sexual_health",
+    "question": "Will GreenLight PVP affect my sexual function?",
+    "answer": "Retrograde ejaculation: 25-45% (varies by study; less than TURP in some reports). ED: 3-9% new onset. If preserving ejaculation is a top priority, discuss alternatives like UroLift or Rezum with your surgeon. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from GreenLight PVP?",
+    "answer": "TIMELINE: Same day to 1-2 days: catheter removal. Weeks 1-2: burning and frequency improve. Weeks 2-4: most symptoms resolve. Month 1-3: progressive improvement. Month 3-6: maximum benefit. Desk work: 2-5 days. Strenuous exercise: 2-4 weeks. Sexual activity: 2-4 weeks. Often faster recovery than TURP. Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "activity",
+    "question": "When can I resume normal activities after GreenLight PVP?",
+    "answer": "Light activities: same day or next day. Walking: immediately. Desk work: 2-5 days. Strenuous exercise/heavy lifting: 2-4 weeks. Sexual activity: 2-4 weeks. Driving: once off opioids (2-5 days). Source: Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "GreenLight PVP",
+    "category": "medications",
+    "question": "Can I stay on blood thinners during GreenLight PVP?",
+    "answer": "One of GreenLight PVP's major advantages is that it can be safely performed on patients taking blood thinners (aspirin, warfarin, clopidogrel, DOACs). The laser cauterizes blood vessels as it works, resulting in less bleeding than TURP. Many patients can continue anticoagulation without interruption, though your surgeon and cardiologist will coordinate the plan. Source: AUA, EAU, Cleveland Clinic, NHS."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "complications",
+    "question": "What complications might develop after HoLEP?",
+    "answer": "COMMON: dysuria (30-50%, 2-4 weeks), urgency/frequency (40-60%, 4-8 weeks), stress urinary incontinence (10-20% temporary, resolves by 3-6 months, persistent in 1-2%), mild hematuria (1-2 weeks). LESS COMMON: UTI (3-5%), retention after catheter removal (2-5%), bladder injury from morcellation (<1%), bladder neck contracture (1-3%). LONG-TERM: retrograde ejaculation (75-90%, higher than TURP), ED (3-10%). KEY ADVANTAGE: gold standard for very large prostates (>80-100mL), lowest retreatment rate (1-2% at 10 years), most complete tissue removal. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "catheter",
+    "question": "How long will I have a catheter after HoLEP?",
+    "answer": "Most patients have a catheter for 1-2 days (often removed morning after surgery). This is shorter than TURP in many cases. Patients with very large prostates may need 2-3 days. Continuous bladder irrigation is rarely needed with HoLEP (another advantage over TURP). Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "pain",
+    "question": "Is urinary incontinence normal after HoLEP?",
+    "answer": "TEMPORARY stress incontinence (leaking with coughing, sneezing, lifting) affects 10-20% of men, particularly in the first few weeks. This is more common with HoLEP than TURP because enucleation extends close to the external sphincter. NORMAL: most regain full continence within 1-3 months. By 6 months, 98-99% are continent. KEY: Kegel exercises (pelvic floor strengthening) started 2-4 weeks post-op significantly help. WARNING: persistent incontinence >6 months affects only 1-2%. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "bleeding",
+    "question": "Is it normal to see blood in urine after HoLEP?",
+    "answer": "Mild hematuria is expected for 1-2 weeks. HoLEP typically has LESS bleeding than TURP because the holmium laser provides excellent hemostasis. TUR syndrome is impossible with HoLEP (saline irrigation). WARNING: heavy bleeding, large clots, inability to urinate. Drink 2-3L fluid daily. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "sexual_health",
+    "question": "Will HoLEP affect my ejaculation and sexual function?",
+    "answer": "Retrograde ejaculation: 75-90% (higher than TURP because HoLEP enucleates more completely). This is the main sexual side effect. ED: 3-10%, not significantly different from TURP. Orgasm sensation is preserved. If preserving ejaculation is important, discuss UroLift or Rezum. However, HoLEP provides the most durable results with the lowest retreatment rate. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "recovery",
+    "question": "How long until I'm fully recovered from HoLEP?",
+    "answer": "TIMELINE: Day 1: catheter removed. Weeks 1-2: burning, urgency, mild incontinence. Weeks 2-6: symptoms gradually improve with Kegel exercises. Month 1-3: significant improvement. Month 3-6: maximum benefit, most temporary incontinence resolved. Hospital stay: 1-2 nights. Desk work: 1-2 weeks. Strenuous exercise: 4-6 weeks. Sexual activity: 4-6 weeks. Source: AUA, EAU, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "activity",
+    "question": "When can I resume normal activities after HoLEP?",
+    "answer": "Light walking: immediately. Desk work: 1-2 weeks. Light exercise: 2-3 weeks. Strenuous exercise/heavy lifting: 4-6 weeks. Sexual activity: 4-6 weeks. Driving: 1-2 weeks (off opioids). Swimming/bathing: 2-4 weeks. Source: AUA, Cleveland Clinic."
+  },
+  {
+    "procedure": "HoLEP",
+    "category": "follow_up",
+    "question": "Do I need follow-up after HoLEP?",
+    "answer": "Yes. Catheter removal: day 1-2. First visit: 2-4 weeks. Flow test/symptom assessment: 6-12 weeks. 3-6 month follow-up. Tissue removed during HoLEP is sent for pathological analysis (advantage \u2014 can detect incidental prostate cancer in 5-10% of cases). Annual check-ups recommended. Source: AUA, EAU, Cleveland Clinic."
+  }
+]
